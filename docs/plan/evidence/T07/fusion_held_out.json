@@ -1,0 +1,2234 @@
+{
+ "keyword only": {
+  "all": {
+   "n": 104,
+   "hit1": 0.615,
+   "hit5": 0.721,
+   "hit6": 0.731,
+   "hit12": 0.75
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.0
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.167,
+   "hit5": 0.5,
+   "hit6": 0.5,
+   "hit12": 0.583
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.25,
+   "hit5": 0.75,
+   "hit6": 0.833,
+   "hit12": 0.917
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "vector only": {
+  "all": {
+   "n": 104,
+   "hit1": 0.567,
+   "hit5": 0.827,
+   "hit6": 0.837,
+   "hit12": 0.885
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.5
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.5
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 0.917
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.833,
+   "hit6": 0.917,
+   "hit12": 0.917
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "A keyword+vector (now)": {
+  "all": {
+   "n": 104,
+   "hit1": 0.721,
+   "hit5": 0.779,
+   "hit6": 0.788,
+   "hit12": 0.808
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.083
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.75,
+   "hit6": 0.833,
+   "hit12": 0.917
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "B half keyword": {
+  "all": {
+   "n": 104,
+   "hit1": 0.692,
+   "hit5": 0.779,
+   "hit6": 0.788,
+   "hit12": 0.808
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.083
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 0.917
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.833,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.833,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "C keyword+vector per language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.712,
+   "hit5": 0.798,
+   "hit6": 0.808,
+   "hit12": 0.827
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.0
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.375
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.75,
+   "hit6": 0.833,
+   "hit12": 0.917
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "D now + other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.538,
+   "hit5": 0.625,
+   "hit6": 0.654,
+   "hit12": 0.894
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.417
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.625,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 0.875
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.833
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.75,
+   "hit6": 0.833,
+   "hit12": 0.917
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.167,
+   "hit5": 0.333,
+   "hit6": 0.417,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 0.833,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "E now + other language x1.5": {
+  "all": {
+   "n": 104,
+   "hit1": 0.481,
+   "hit5": 0.567,
+   "hit6": 0.606,
+   "hit12": 0.788
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.083,
+   "hit12": 0.583
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.75,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 1.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 0.917
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.25,
+   "hit5": 0.667,
+   "hit6": 0.75,
+   "hit12": 0.917
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.167,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.833
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.583,
+   "hit6": 0.75,
+   "hit12": 0.917
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=2 keyword+vector": {
+  "all": {
+   "n": 104,
+   "hit1": 0.702,
+   "hit5": 0.808,
+   "hit6": 0.827,
+   "hit12": 0.856
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.167,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.125,
+   "hit6": 0.125,
+   "hit12": 0.25
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.417,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.833,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=2 half keyword": {
+  "all": {
+   "n": 104,
+   "hit1": 0.683,
+   "hit5": 0.827,
+   "hit6": 0.846,
+   "hit12": 0.875
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.167,
+   "hit6": 0.167,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.125,
+   "hit6": 0.25,
+   "hit12": 0.375
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.833,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=2 + other language, half": {
+  "all": {
+   "n": 104,
+   "hit1": 0.692,
+   "hit5": 0.856,
+   "hit6": 0.875,
+   "hit12": 0.913
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.167,
+   "hit6": 0.25,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.125,
+   "hit5": 0.5,
+   "hit6": 0.625,
+   "hit12": 0.875
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.417,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.833,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=5 keyword+vector": {
+  "all": {
+   "n": 104,
+   "hit1": 0.712,
+   "hit5": 0.798,
+   "hit6": 0.798,
+   "hit12": 0.856
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.25
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.417,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=5 half keyword": {
+  "all": {
+   "n": 104,
+   "hit1": 0.692,
+   "hit5": 0.817,
+   "hit6": 0.827,
+   "hit12": 0.875
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.167,
+   "hit6": 0.167,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.125,
+   "hit6": 0.125,
+   "hit12": 0.375
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=5 + other language, half": {
+  "all": {
+   "n": 104,
+   "hit1": 0.683,
+   "hit5": 0.846,
+   "hit6": 0.865,
+   "hit12": 0.904
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.167,
+   "hit6": 0.25,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.125,
+   "hit5": 0.375,
+   "hit6": 0.5,
+   "hit12": 0.75
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.417,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=10 keyword+vector": {
+  "all": {
+   "n": 104,
+   "hit1": 0.731,
+   "hit5": 0.788,
+   "hit6": 0.798,
+   "hit12": 0.837
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.167
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.125
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.833,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=10 half keyword": {
+  "all": {
+   "n": 104,
+   "hit1": 0.683,
+   "hit5": 0.798,
+   "hit6": 0.827,
+   "hit12": 0.865
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.167,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.125,
+   "hit6": 0.125,
+   "hit12": 0.375
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=10 + other language, half": {
+  "all": {
+   "n": 104,
+   "hit1": 0.692,
+   "hit5": 0.817,
+   "hit6": 0.846,
+   "hit12": 0.894
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.167,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.125,
+   "hit5": 0.375,
+   "hit6": 0.375,
+   "hit12": 0.75
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.833,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.833,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=20 keyword+vector": {
+  "all": {
+   "n": 104,
+   "hit1": 0.731,
+   "hit5": 0.779,
+   "hit6": 0.779,
+   "hit12": 0.808
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.083
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 0.917
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=20 half keyword": {
+  "all": {
+   "n": 104,
+   "hit1": 0.702,
+   "hit5": 0.788,
+   "hit6": 0.798,
+   "hit12": 0.837
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.125,
+   "hit12": 0.125
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 0.917
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.75,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=20 + other language, half": {
+  "all": {
+   "n": 104,
+   "hit1": 0.644,
+   "hit5": 0.808,
+   "hit6": 0.808,
+   "hit12": 0.894
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.0,
+   "hit6": 0.0,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.125,
+   "hit5": 0.375,
+   "hit6": 0.375,
+   "hit12": 0.75
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 0.917
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=2 places 5-6 other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.702,
+   "hit5": 0.875,
+   "hit6": 0.904,
+   "hit12": 0.923
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.333,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.75,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.417,
+   "hit5": 0.833,
+   "hit6": 0.833,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.833,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=2 place 5 other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.702,
+   "hit5": 0.875,
+   "hit6": 0.885,
+   "hit12": 0.894
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 0.75
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.417,
+   "hit5": 0.833,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.833,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=5 places 5-6 other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.712,
+   "hit5": 0.875,
+   "hit6": 0.904,
+   "hit12": 0.923
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.333,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.75,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.417,
+   "hit5": 0.833,
+   "hit6": 0.833,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=5 place 5 other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.712,
+   "hit5": 0.875,
+   "hit6": 0.885,
+   "hit12": 0.894
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 0.75
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.417,
+   "hit5": 0.833,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=10 places 5-6 other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.731,
+   "hit5": 0.875,
+   "hit6": 0.894,
+   "hit12": 0.904
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.75,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.833,
+   "hit6": 0.833,
+   "hit12": 0.917
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "K=10 place 5 other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.731,
+   "hit5": 0.875,
+   "hit6": 0.875,
+   "hit12": 0.894
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.25
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 0.75
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.583,
+   "hit5": 0.833,
+   "hit6": 0.833,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "H K=2, keyword half unless a code is asked": {
+  "all": {
+   "n": 104,
+   "hit1": 0.702,
+   "hit5": 0.827,
+   "hit6": 0.846,
+   "hit12": 0.875
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.167,
+   "hit6": 0.167,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.125,
+   "hit6": 0.25,
+   "hit12": 0.375
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "I K=2, H + places 5-6 other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.702,
+   "hit5": 0.885,
+   "hit6": 0.913,
+   "hit12": 0.923
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.333,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.75,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "J K=2, H + other language half": {
+  "all": {
+   "n": 104,
+   "hit1": 0.721,
+   "hit5": 0.885,
+   "hit6": 0.885,
+   "hit12": 0.942
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.167,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.5
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.125,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 1.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "H K=5, keyword half unless a code is asked": {
+  "all": {
+   "n": 104,
+   "hit1": 0.702,
+   "hit5": 0.827,
+   "hit6": 0.837,
+   "hit12": 0.875
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.167,
+   "hit6": 0.167,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.125,
+   "hit6": 0.125,
+   "hit12": 0.375
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "I K=5, H + places 5-6 other language": {
+  "all": {
+   "n": 104,
+   "hit1": 0.702,
+   "hit5": 0.885,
+   "hit6": 0.913,
+   "hit12": 0.923
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.0,
+   "hit5": 0.25,
+   "hit6": 0.333,
+   "hit12": 0.333
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.0,
+   "hit5": 0.75,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 0.917,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ },
+ "J K=5, H + other language half": {
+  "all": {
+   "n": 104,
+   "hit1": 0.721,
+   "hit5": 0.885,
+   "hit6": 0.894,
+   "hit12": 0.923
+  },
+  "cross_language/bn>en": {
+   "n": 12,
+   "hit1": 0.167,
+   "hit5": 0.25,
+   "hit6": 0.25,
+   "hit12": 0.5
+  },
+  "cross_language/en>bn": {
+   "n": 8,
+   "hit1": 0.125,
+   "hit5": 0.75,
+   "hit6": 0.75,
+   "hit12": 0.75
+  },
+  "exact_id/bn": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "exact_id/en": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "paraphrase/en": {
+   "n": 12,
+   "hit1": 0.5,
+   "hit5": 0.917,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/bn": {
+   "n": 12,
+   "hit1": 0.917,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/en": {
+   "n": 12,
+   "hit1": 0.667,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "semantic/mix": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  },
+  "table/en": {
+   "n": 12,
+   "hit1": 1.0,
+   "hit5": 1.0,
+   "hit6": 1.0,
+   "hit12": 1.0
+  }
+ }
+}

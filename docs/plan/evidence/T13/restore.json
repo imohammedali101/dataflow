@@ -1,0 +1,69 @@
+{
+ "docs": [
+  [
+   5,
+   "o73g6k6aurk4l5ixt7wxturmge",
+   "stock.csv"
+  ],
+  [
+   6,
+   "c5bfxni3cigovg6yeahawkucz4",
+   "notes.md"
+  ],
+  [
+   8,
+   "x6fdycojzfnjeiuvnrw6nwjtka",
+   "page.html"
+  ],
+  [
+   11,
+   "wravmbgjorix35lpp3c5xwuf6q",
+   "budget.xlsx"
+  ]
+ ],
+ "col": 1,
+ "sums": {
+  "policy_rev": 1050840901,
+  "users": 3413921510,
+  "grps": 0,
+  "members": 0,
+  "domains": 3334773221,
+  "collections": 215154779,
+  "docs": 1689131670,
+  "versions": 337899385,
+  "spans": 1329009135,
+  "chunks": 3916543793,
+  "tabs": 808376729,
+  "evidence": 3337309219,
+  "links": 1681686043,
+  "grants": 3506524285,
+  "audit": 3673440264,
+  "imports": 1548292011,
+  "ft": 2835851618
+ },
+ "originals": 26,
+ "journal_bytes": 614,
+ "rev": 28,
+ "secs": 1.0,
+ "dump_mb": 0.1,
+ "restored_equal": true,
+ "table_diff": [],
+ "originals_bad": [],
+ "originals_missing": [],
+ "restore_secs": 8.3,
+ "without_replay": {
+  "restricted_visible": true,
+  "deleted_visible": true,
+  "leaver_sees": 16,
+  "kept_visible": true,
+  "later_grant_active": 0
+ },
+ "after_replay": {
+  "restricted_visible": false,
+  "deleted_visible": false,
+  "leaver_sees": 0,
+  "kept_visible": true,
+  "later_grant_active": 0
+ },
+ "pass": true
+}

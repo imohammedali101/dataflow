@@ -1,0 +1,148 @@
+{
+ "checks": [
+  [
+   "the right token opens",
+   true,
+   null
+  ],
+  [
+   "399 changed, shortened and random tokens are refused",
+   true,
+   [
+    401
+   ]
+  ],
+  [
+   "every refusal is the same",
+   true,
+   null
+  ],
+  [
+   "no token, or two that differ",
+   true,
+   401
+  ],
+  [
+   "a token in the address or in a cookie does not count",
+   true,
+   null
+  ],
+  [
+   "a replaced token is dead at once",
+   true,
+   401
+  ],
+  [
+   "4040 changed and random citations open nothing",
+   true,
+   0
+  ],
+  [
+   "real citations in the hands of somebody without rights open nothing",
+   true,
+   0
+  ],
+  [
+   "odd citations",
+   true,
+   [
+    "{'evidence': {'document': 'tvslfrybps7fbmyqmijihii34i', 'evi"
+   ]
+  ],
+  [
+   "27 broken and huge requests: no crash",
+   true,
+   [
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    400,
+    413
+   ]
+  ],
+  [
+   "other methods and addresses give no documents",
+   true,
+   [
+    307,
+    404,
+    405
+   ]
+  ],
+  [
+   "nothing of the library in them",
+   true,
+   null
+  ],
+  [
+   "web pages are refused",
+   true,
+   [
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  ],
+  [
+   "a foreign host name is refused (DNS rebinding)",
+   true,
+   [
+    421,
+    421,
+    421,
+    421
+   ]
+  ],
+  [
+   "60 connections that never finish their request hinder nobody",
+   true,
+   4.7
+  ],
+  [
+   "time says nothing: opening a citation",
+   true,
+   "3000 each, hidden 2.114 ms, invented 2.101 ms, p=0.175"
+  ],
+  [
+   "time says nothing: naming a document",
+   true,
+   "3000 each, hidden 1.837 ms, invented 1.837 ms, p=0.943"
+  ],
+  [
+   "time says nothing: searching a code",
+   true,
+   "1500 each, hidden 5.745 ms, invented 5.719 ms, p=0.688"
+  ],
+  [
+   "the system is well afterwards",
+   true,
+   null
+  ]
+ ],
+ "memory": "41.75MiB / 1.172GiB",
+ "failed": []
+}

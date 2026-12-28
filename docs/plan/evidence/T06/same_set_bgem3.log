@@ -1,0 +1,6 @@
+bgem3 en>bn {'questions': 64, 'passages': 64, 'hit1': 0.953, 'hit5': 1.0}
+bgem3 bn>en {'questions': 64, 'passages': 64, 'hit1': 0.828, 'hit5': 1.0}
+bgem3 en>en {'questions': 64, 'passages': 64, 'hit1': 1.0, 'hit5': 1.0}
+bgem3 bn>bn {'questions': 64, 'passages': 64, 'hit1': 1.0, 'hit5': 1.0}
+bgem3 bn {'queries': 30, 'passages': 120, 'hit1': 0.8, 'hit5': 0.9, 'mrr10': 0.842, 'passages_per_s': 0.51, 'chars_per_s': 244, 'query_ms_p50': 250, 'query_ms_p95': 520}
+bgem3 en {'queries': 30, 'passages': 120, 'hit1': 0.8, 'hit5': 0.9, 'mrr10': 0.836, 'passages_per_s': 0.59, 'chars_per_s': 332, 'query_ms_p50': 202, 'query_ms_p95': 425}

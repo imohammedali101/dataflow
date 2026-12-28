@@ -1,0 +1,464 @@
+{
+ "checks": [
+  [
+   "newer: price list v2.docx | price list v2.0.docx",
+   true,
+   null
+  ],
+  [
+   "newer: policy v1.docx | policy v1.0.docx",
+   true,
+   null
+  ],
+  [
+   "newer: rules v1.10.docx | rules v1.9.docx",
+   true,
+   null
+  ],
+  [
+   "newer: rules v3.docx | rules v2.docx",
+   true,
+   null
+  ],
+  [
+   "newer: rules draft v3.docx | rules final v2.docx",
+   true,
+   null
+  ],
+  [
+   "newer: valve rev 3 drawing 2024-01-05.pdf | valve rev 2 drawing 2024-06-05.pdf",
+   true,
+   null
+  ],
+  [
+   "newer: tariff 2024-25.xlsx | tariff 2025-26.xlsx",
+   true,
+   null
+  ],
+  [
+   "newer: নীতিমালা সংস্করণ ১০.docx | নীতিমালা সংস্করণ ৯.docx",
+   true,
+   null
+  ],
+  [
+   "newer: price list (new).docx | price list.docx",
+   true,
+   null
+  ],
+  [
+   "newer: price list old.docx | price list.docx",
+   true,
+   null
+  ],
+  [
+   "newer: New York office.docx | York office.docx",
+   true,
+   null
+  ],
+  [
+   "newer: pump v220.docx | pump v380.docx",
+   true,
+   null
+  ],
+  [
+   "newer: contract 01.02.2025.docx | contract 02.01.2025.docx",
+   true,
+   null
+  ],
+  [
+   "the same name but for its age: price list v2.docx | price list v2.0.docx",
+   true,
+   null
+  ],
+  [
+   "the same name but for its age: Rent agreement New Market.docx | Rent agreement Mirpur.docx",
+   true,
+   null
+  ],
+  [
+   "the same name but for its age: New York office rules.docx | Dhaka office rules.docx",
+   true,
+   null
+  ],
+  [
+   "the same name but for its age: rules draft v3.docx | rules final v2.docx",
+   true,
+   null
+  ],
+  [
+   "the same name but for its age: pump 1200 v220.docx | pump 1200 v380.docx",
+   true,
+   null
+  ],
+  [
+   "the same name but for its age: Notes 12-10-2024.docx | notes_10-12-2024.docx",
+   true,
+   null
+  ],
+  [
+   "the same name but for its age: নীতিমালা (নতুন).docx | নীতিমালা.docx",
+   true,
+   null
+  ],
+  [
+   "the same name but for its age: list (1).docx | list.docx",
+   true,
+   null
+  ],
+  [
+   "two things with other names: neither is newer",
+   true,
+   null
+  ],
+  [
+   "a copy that differs in spaces and separators is a duplicate",
+   true,
+   null
+  ],
+  [
+   "a copy that differs in a minus sign is a changed copy",
+   true,
+   null
+  ],
+  [
+   "a copy that differs in brackets is a changed copy",
+   true,
+   null
+  ],
+  [
+   "a copy that differs in a point is a changed copy",
+   true,
+   null
+  ],
+  [
+   "a copy that differs in a vowel sign is a changed copy",
+   true,
+   null
+  ],
+  [
+   "a difference far behind in a sentence is shown",
+   true,
+   null
+  ],
+  [
+   "not the same wording: rate .5 percent | rate 5 percent",
+   true,
+   null
+  ],
+  [
+   "not the same wording: discount 5% | discount 5",
+   true,
+   null
+  ],
+  [
+   "not the same wording: pay $500 | pay €500",
+   true,
+   null
+  ],
+  [
+   "not the same wording: p < 5 | p > 5",
+   true,
+   null
+  ],
+  [
+   "not the same wording: ~~900~~ 700 | 900 ~~700~~",
+   true,
+   null
+  ],
+  [
+   "not the same wording: ☑ approved ☐ refused | ☐ approved ☑ refused",
+   true,
+   null
+  ],
+  [
+   "not the same wording: 1,5 metre | 15 metre",
+   true,
+   null
+  ],
+  [
+   "not the same wording: grade A+ | grade A-",
+   true,
+   null
+  ],
+  [
+   "not the same wording: grade A- | grade A",
+   true,
+   null
+  ],
+  [
+   "the same wording: −5 | -5",
+   true,
+   null
+  ],
+  [
+   "the same wording: - 5 | -5",
+   true,
+   null
+  ],
+  [
+   "the same wording: ( 500 ) | (500)",
+   true,
+   null
+  ],
+  [
+   "the same wording: 5 % | 5%",
+   true,
+   null
+  ],
+  [
+   "the same wording: ৫০০ | 500",
+   true,
+   null
+  ],
+  [
+   "the same wording: 1,25,000 | 125000",
+   true,
+   null
+  ],
+  [
+   "the same wording: hose | 5 | hose; 5",
+   true,
+   null
+  ],
+  [
+   "the same wording: .5 | 0.5",
+   true,
+   null
+  ],
+  [
+   "receipts by day: a later one does not replace an earlier one",
+   true,
+   null
+  ],
+  [
+   "minutes by day: a later one does not replace an earlier one",
+   true,
+   null
+  ],
+  [
+   "years: a later one does not replace an earlier one",
+   true,
+   null
+  ],
+  [
+   "fiscal years: a later one does not replace an earlier one",
+   true,
+   null
+  ],
+  [
+   "two papers with one code: a later one does not replace an earlier one",
+   true,
+   null
+  ],
+  [
+   "version 2 does replace version 1",
+   true,
+   null
+  ],
+  [
+   "two days are marked as such",
+   true,
+   null
+  ],
+  [
+   "newer: contract v2.docx | contract final.docx",
+   true,
+   null
+  ],
+  [
+   "newer: plan v3.docx | plan 2025.docx",
+   true,
+   null
+  ],
+  [
+   "1,250 and 1250.00 do not contradict each other",
+   true,
+   null
+  ],
+  [
+   "1,250 and 1300 do",
+   true,
+   null
+  ],
+  [
+   "a sentence that one document says with several numbers contradicts nothing",
+   true,
+   null
+  ],
+  [
+   "a translation is not also a reference",
+   true,
+   null
+  ],
+  [
+   "70 letters (restricted) do not hide a translation",
+   true,
+   null
+  ],
+  [
+   "70 letters (deleted) do not hide a translation",
+   true,
+   null
+  ],
+  [
+   "70 letters (collection) do not hide a translation",
+   true,
+   null
+  ],
+  [
+   "210 closed copies do not turn a changed copy into a duplicate",
+   true,
+   null
+  ],
+  [
+   "and there is a limit for them",
+   true,
+   null
+  ],
+  [
+   "what came in while a document was deleted is connected with it afterwards",
+   true,
+   null
+  ],
+  [
+   "Budget 2024-25 final.docx does not replace Budget 2023-24 draft.docx",
+   true,
+   null
+  ],
+  [
+   "Board minutes 2025-05-14 final.docx does not replace Board minutes 2025-03-12 draft.docx",
+   true,
+   null
+  ],
+  [
+   "Annual audit 2024 v2.pdf does not replace Annual audit 2023 v1.pdf",
+   true,
+   null
+  ],
+  [
+   "Budget 2024-25 revised.xlsx does not replace Budget 2023-24.xlsx",
+   true,
+   null
+  ],
+  [
+   "বাজেট ২০২৪ চূড়ান্ত.docx does not replace বাজেট ২০২৩ খসড়া.docx",
+   true,
+   null
+  ],
+  [
+   "Salary sheet February 2025 final.xlsx does not replace Salary sheet January 2025 draft.xlsx",
+   true,
+   null
+  ],
+  [
+   "Purchase order PO-1202.pdf does not replace Purchase order PO-1201.pdf",
+   true,
+   null
+  ],
+  [
+   "Invoice 102.pdf does not replace Invoice 101.pdf",
+   true,
+   null
+  ],
+  [
+   "Lease flat 4 v2.docx does not replace Lease flat 3 v1.docx",
+   true,
+   null
+  ],
+  [
+   "Quotation Karim Traders v2.docx does not replace Quotation Rahim Traders v1.docx",
+   true,
+   null
+  ],
+  [
+   "Chapter 2 final.docx does not replace Chapter 1 draft.docx",
+   true,
+   null
+  ],
+  [
+   "Safety rules.docx replaces Safety rules old.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "Safety rules (new).docx replaces Safety rules.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "Safety rules.docx replaces Safety rules obsolete.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "Safety rules v2.docx replaces Safety rules v1.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "Safety_rules_v2.docx replaces Safety_rules_v1.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "Safety rules V2 2024-06-01.docx replaces Safety rules V1 2024-01-01.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "Safety rules final.docx replaces Safety rules draft.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "নিরাপত্তা নীতিমালা চূড়ান্ত.docx replaces নিরাপত্তা নীতিমালা খসড়া.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "নিরাপত্তা নীতিমালা হালনাগাদ.docx replaces নিরাপত্তা নীতিমালা.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "নিরাপত্তা নীতিমালা.docx replaces নিরাপত্তা নীতিমালা পুরাতন.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "নিরাপত্তা নীতিমালা সংস্করণ ২.docx replaces নিরাপত্তা নীতিমালা সংস্করণ ১.docx, also with much new text",
+   true,
+   null
+  ],
+  [
+   "a later date in the name is named, no more",
+   true,
+   null
+  ],
+  [
+   "price list v2 replaces v1 when 25% of the prices are new",
+   true,
+   null
+  ],
+  [
+   "price list v2 replaces v1 when 75% of the prices are new",
+   true,
+   null
+  ],
+  [
+   "price list v2 replaces v1 when 100% of the prices are new",
+   true,
+   null
+  ],
+  [
+   "two counts of the same articles on two days are not versions",
+   true,
+   null
+  ],
+  [
+   "few links to closed documents are kept",
+   true,
+   null
+  ]
+ ]
+}

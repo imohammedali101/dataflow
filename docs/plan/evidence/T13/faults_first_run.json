@@ -1,0 +1,131 @@
+{
+ "after_crashes": {
+  "states": {
+   "active": 37,
+   "failed": 28,
+   "needs_review": 1
+  },
+  "errors": [
+   "index:",
+   "too_large_expanded",
+   "empty",
+   "encrypted",
+   "unsafe_archive",
+   "corrupt",
+   "type_mismatch",
+   "unsafe_xml"
+  ],
+  "chunks": 56,
+  "index_entries": 56,
+  "versions": 66,
+  "documents": 66
+ },
+ "policy_store_down": {
+  "search": {
+   "http": 401
+  },
+  "list_documents": {
+   "http": 401
+  },
+  "fetch": {
+   "http": 401
+  },
+  "related": {
+   "http": 401
+  }
+ },
+ "policy_store_down_ok": true,
+ "after_database_crash": {
+  "states": {
+   "active": 40,
+   "extracted": 2,
+   "failed": 7,
+   "needs_review": 1,
+   "uploaded": 16
+  },
+  "errors": [
+   "index:",
+   "too_large_expanded",
+   "empty",
+   "encrypted",
+   "unsafe_archive",
+   "corrupt",
+   "type_mismatch",
+   "unsafe_xml"
+  ],
+  "chunks": 59,
+  "index_entries": 60,
+  "versions": 66,
+  "documents": 66
+ },
+ "after_retry": {
+  "states": {
+   "active": 58,
+   "failed": 7,
+   "needs_review": 1
+  },
+  "errors": [
+   "too_large_expanded",
+   "empty",
+   "encrypted",
+   "unsafe_archive",
+   "corrupt",
+   "type_mismatch",
+   "unsafe_xml",
+   "legacy_font"
+  ],
+  "chunks": 80,
+  "index_entries": 80,
+  "versions": 66,
+  "documents": 66
+ },
+ "missing_index_chunk": "needs_review",
+ "missing_index_chunk_ok": true,
+ "after_quiet_failure": {
+  "states": {
+   "active": 57,
+   "failed": 7,
+   "needs_review": 2
+  },
+  "errors": [
+   "too_large_expanded",
+   "empty",
+   "encrypted",
+   "unsafe_archive",
+   "corrupt",
+   "type_mismatch",
+   "unsafe_xml",
+   "legacy_font"
+  ],
+  "chunks": 80,
+  "index_entries": 79,
+  "versions": 66,
+  "documents": 66
+ },
+ "after_index_loss": {
+  "states": {
+   "failed": 7,
+   "needs_review": 59
+  },
+  "errors": [
+   "index_mismatch want 1 got 0 missing 1",
+   "index_mismatch want 2 got 0 missing 2",
+   "index_mismatch want 3 got 0 missing 3",
+   "too_large_expanded",
+   "empty",
+   "encrypted",
+   "unsafe_archive",
+   "corrupt"
+  ],
+  "chunks": 80,
+  "index_entries": 0,
+  "versions": 66,
+  "documents": 66
+ },
+ "rebuild": {
+  "questions": 40,
+  "same_members": 0,
+  "same_order": 0,
+  "same_first": 0
+ }
+}

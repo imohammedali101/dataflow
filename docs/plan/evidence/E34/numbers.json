@@ -1,0 +1,6683 @@
+{
+ "seed": 31,
+ "documents": 10086,
+ "before": {
+  "result": {
+   "Bangla,  4 words": {
+    "n": 142,
+    "first": 0.0,
+    "in5": 0.352
+   },
+   "Bangla,  8 words": {
+    "n": 142,
+    "first": 0.359,
+    "in5": 0.549
+   },
+   "Bangla, 14 words": {
+    "n": 142,
+    "first": 0.577,
+    "in5": 0.627
+   },
+   "English,  4 words": {
+    "n": 158,
+    "first": 0.006,
+    "in5": 0.095
+   },
+   "English,  8 words": {
+    "n": 158,
+    "first": 0.006,
+    "in5": 0.177
+   },
+   "English, 14 words": {
+    "n": 158,
+    "first": 0.361,
+    "in5": 0.443
+   },
+   "all": {
+    "n": 900,
+    "first": 0.213,
+    "in5": 0.367
+   }
+  },
+  "not_first": [
+   [
+    9,
+    "7,607 hours. Cleaning is",
+    "record_EQ-40021.docx",
+    [
+     "record_EQ-21317.pdf",
+     "record_EQ-40671.pdf"
+    ]
+   ],
+   [
+    10,
+    "limit of 7,607 hours. Cleaning is carried out",
+    "record_EQ-40021.docx",
+    [
+     "record_EQ-21317.pdf",
+     "record_EQ-20934.pptx"
+    ]
+   ],
+   [
+    99,
+    "limit of 7,607 hours. Cleaning is carried out after the last shift on Thursday.",
+    "record_EQ-40021.docx",
+    [
+     "record_EQ-30717.pptx",
+     "record_EQ-41366.pptx"
+    ]
+   ],
+   [
+    7,
+    "of 9,759,373 BDT. Any",
+    "record_EQ-21523.html",
+    [
+     "register_EQ-10196.xlsx",
+     "register_EQ-31393.csv"
+    ]
+   ],
+   [
+    7,
+    "site has an insured value of 9,759,373 BDT.",
+    "record_EQ-21523.html",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    9,
+    "site has an insured value of 9,759,373 BDT. Any damage must be photographed before",
+    "record_EQ-21523.html",
+    [
+     "record_EQ-20509.pdf",
+     "record_EQ-31772.docx"
+    ]
+   ],
+   [
+    8,
+    "budget of 482,844 BDT.",
+    "record_EQ-1554.docx",
+    [
+     "register_EQ-41714.xlsx",
+     "register_EQ-32043.csv"
+    ]
+   ],
+   [
+    8,
+    "an annual maintenance budget of 482,844 BDT. The",
+    "record_EQ-1554.docx",
+    [
+     "register_EQ-41714.xlsx",
+     "register_EQ-32245.xlsx"
+    ]
+   ],
+   [
+    9,
+    "has an annual maintenance budget of 482,844 BDT. The supervisor signs the log each",
+    "record_EQ-1554.docx",
+    [
+     "record_EQ-21206.pdf",
+     "record_EQ-31278.pdf"
+    ]
+   ],
+   [
+    7,
+    "insured value of 5,343,845",
+    "record_EQ-42235.md",
+    [
+     "register_EQ-1345.xlsx",
+     "register_EQ-1345.xlsx"
+    ]
+   ],
+   [
+    9,
+    "of 5,343,845 BDT. Visitors must wear helmets and",
+    "record_EQ-42235.md",
+    [
+     "record_EQ-30262.pdf",
+     "record_EQ-11052_v2.pptx|record_EQ-11052."
+    ]
+   ],
+   [
+    3,
+    "has an insured value of 5,343,845 BDT. Visitors must wear helmets and stay behind",
+    "record_EQ-42235.md",
+    [
+     "record_EQ-30262.pdf",
+     "record_EQ-31201.docx"
+    ]
+   ],
+   [
+    7,
+    "7,012,906 BDT. Visitors must",
+    "record_EQ-31399.pdf",
+    [
+     "record_EQ-41186.pptx",
+     "record_EQ-40292.pptx"
+    ]
+   ],
+   [
+    4,
+    "7,012,906 BDT. Visitors must wear helmets and stay",
+    "record_EQ-31399.pdf",
+    [
+     "record_EQ-20196.pptx",
+     "record_EQ-30883.pptx"
+    ]
+   ],
+   [
+    6,
+    "5,178,964 BDT. The supervisor",
+    "record_EQ-10569.docx",
+    [
+     "record_EQ-10957.docx",
+     "record_EQ-10506.json"
+    ]
+   ],
+   [
+    7,
+    "has an insured value of 5,178,964 BDT. The",
+    "record_EQ-10569.docx",
+    [
+     "register_EQ-10509.xlsx",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    9,
+    "value of 5,178,964 BDT. The supervisor signs the log each evening before handover. Visitors",
+    "record_EQ-10569.docx",
+    [
+     "record_EQ-30334.pptx",
+     "record_EQ-11892.pdf"
+    ]
+   ],
+   [
+    6,
+    "insured value of 7,198,338",
+    "record_EQ-40600.pdf",
+    [
+     "record_EQ-31685.pdf",
+     "record_EQ-20078.html"
+    ]
+   ],
+   [
+    7,
+    "value of 7,198,338 BDT. Spare parts are kept",
+    "record_EQ-40600.pdf",
+    [
+     "record_EQ-20369.pdf",
+     "record_EQ-30197.pdf"
+    ]
+   ],
+   [
+    9,
+    "value of 7,198,338 BDT. Spare parts are kept in the locked cabinet beside the",
+    "record_EQ-40600.pdf",
+    [
+     "record_EQ-32271.docx",
+     "record_EQ-20369.pdf"
+    ]
+   ],
+   [
+    6,
+    "566,980 BDT. Any damage",
+    "record_EQ-20326.pdf",
+    [
+     "register_EQ-11198.xlsx",
+     "record_EQ-31011.html"
+    ]
+   ],
+   [
+    5,
+    "566,980 BDT. Any damage must be photographed before",
+    "record_EQ-20326.pdf",
+    [
+     "record_EQ-41500.pptx",
+     "record_EQ-10418.pptx|copy_of_record_EQ-1"
+    ]
+   ],
+   [
+    9,
+    "1,835 hours. Visitors must",
+    "record_EQ-41660.pdf",
+    [
+     "record_EQ-32343.pdf",
+     "record_EQ-21436.json"
+    ]
+   ],
+   [
+    8,
+    "has a running hours limit of 1,835 hours.",
+    "record_EQ-41660.pdf",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-1877.csv"
+    ]
+   ],
+   [
+    99,
+    "a running hours limit of 1,835 hours. Visitors must wear helmets and stay behind",
+    "record_EQ-41660.pdf",
+    [
+     "record_EQ-41317.docx",
+     "record_EQ-20694.pdf"
+    ]
+   ],
+   [
+    6,
+    "value of 155,537 BDT.",
+    "record_EQ-30230.json",
+    [
+     "register_EQ-32043.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    4,
+    "155,537 BDT. notes 1: The supervisor signs the",
+    "record_EQ-30230.json",
+    [
+     "record_EQ-1782.pptx",
+     "record_EQ-41970.pptx"
+    ]
+   ],
+   [
+    6,
+    "9,070,576 টাকা । খুচরা",
+    "record_EQ-1145.pdf",
+    [
+     "record_EQ-21691.docx",
+     "record_EQ-20147.pdf"
+    ]
+   ],
+   [
+    8,
+    "480,088 BDT. Any damage",
+    "record_EQ-1413.pdf",
+    [
+     "record_EQ-10617.docx",
+     "record_EQ-40880.docx"
+    ]
+   ],
+   [
+    7,
+    "480,088 BDT. Any damage must be photographed before",
+    "record_EQ-1413.pdf",
+    [
+     "record_EQ-41978.pptx",
+     "record_EQ-41500.pptx"
+    ]
+   ],
+   [
+    7,
+    "hours limit of 2,196",
+    "record_EQ-11338.md",
+    [
+     "record_EQ-21596.pdf|copy_of_record_EQ-21",
+     "record_EQ-41396.docx"
+    ]
+   ],
+   [
+    7,
+    "site has a running hours limit of 2,196",
+    "record_EQ-11338.md",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-11878.xlsx"
+    ]
+   ],
+   [
+    8,
+    "7,721 hours. Spare parts",
+    "record_EQ-31043.pdf",
+    [
+     "register_EQ-1021.csv",
+     "record_EQ-10528.pdf"
+    ]
+   ],
+   [
+    10,
+    "hours limit of 7,721 hours. Spare parts are",
+    "record_EQ-31043.pdf",
+    [
+     "record_EQ-10528.pdf",
+     "record_EQ-11887.docx"
+    ]
+   ],
+   [
+    6,
+    "value of 9,326,077 BDT.",
+    "record_EQ-31885.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    7,
+    "has an insured value of 9,326,077 BDT. Any",
+    "record_EQ-31885.docx",
+    [
+     "register_EQ-10211.xlsx",
+     "register_EQ-10509.xlsx"
+    ]
+   ],
+   [
+    7,
+    "9,326,077 BDT. Any damage must be photographed before repair begins. The supervisor signs the",
+    "record_EQ-31885.docx",
+    [
+     "record_EQ-30879.pptx",
+     "record_EQ-10682.pptx"
+    ]
+   ],
+   [
+    7,
+    "insured value of 3,948,344",
+    "record_EQ-50049.docx",
+    [
+     "register_EQ-41779.csv",
+     "record_EQ-31748.docx"
+    ]
+   ],
+   [
+    8,
+    "an insured value of 3,948,344 BDT. Operators record",
+    "record_EQ-50049.docx",
+    [
+     "record_EQ-30097.md",
+     "record_EQ-32370.docx"
+    ]
+   ],
+   [
+    7,
+    "an insured value of 3,948,344 BDT. Operators record the reading at the start of",
+    "record_EQ-50049.docx",
+    [
+     "record_EQ-32137_v2.md|record_EQ-32137.md",
+     "record_EQ-41522.pdf"
+    ]
+   ],
+   [
+    7,
+    "of 4,150 hours. Cleaning",
+    "record_EQ-42354.pdf",
+    [
+     "record_EQ-42155.pdf",
+     "record_EQ-40139.pdf"
+    ]
+   ],
+   [
+    7,
+    "site has a running hours limit of 4,150",
+    "record_EQ-42354.pdf",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-41258.xlsx"
+    ]
+   ],
+   [
+    99,
+    "of 4,150 hours. Cleaning is carried out after the last shift on Thursday. Visitors",
+    "record_EQ-42354.pdf",
+    [
+     "record_EQ-1078.pptx",
+     "record_EQ-40321.pptx"
+    ]
+   ],
+   [
+    8,
+    "budget of 281,946 BDT.",
+    "record_EQ-20021.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-32043.csv"
+    ]
+   ],
+   [
+    8,
+    "of 281,946 BDT. Spare parts are kept in",
+    "record_EQ-20021.pdf",
+    [
+     "record_EQ-32271.docx",
+     "record_EQ-31396.pdf"
+    ]
+   ],
+   [
+    8,
+    "the Dinajpur site has an annual maintenance budget of 281,946 BDT. Spare parts are",
+    "record_EQ-20021.pdf",
+    [
+     "record_EQ-11483.pdf",
+     "record_EQ-20959.docx"
+    ]
+   ],
+   [
+    7,
+    "1,318 hours. Visitors must",
+    "record_EQ-11832.html",
+    [
+     "record_EQ-1617.pdf",
+     "record_EQ-31596.pdf"
+    ]
+   ],
+   [
+    7,
+    "a running hours limit of 1,318 hours. Visitors",
+    "record_EQ-11832.html",
+    [
+     "register_EQ-21318.xlsx",
+     "register_EQ-21044.xlsx"
+    ]
+   ],
+   [
+    99,
+    "a running hours limit of 1,318 hours. Visitors must wear helmets and stay behind",
+    "record_EQ-11832.html",
+    [
+     "record_EQ-41317.docx",
+     "record_EQ-20694.pdf"
+    ]
+   ],
+   [
+    7,
+    "value of 7,965,879 BDT.",
+    "record_EQ-20615.docx",
+    [
+     "register_EQ-10758.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    6,
+    "value of 7,965,879 BDT. Spare parts are kept",
+    "record_EQ-20615.docx",
+    [
+     "record_EQ-30197.pdf",
+     "record_EQ-30850.docx"
+    ]
+   ],
+   [
+    7,
+    "at the Barishal site has an insured value of 7,965,879 BDT. Spare parts are",
+    "record_EQ-20615.docx",
+    [
+     "record_EQ-30850.docx",
+     "record_EQ-40963.pdf"
+    ]
+   ],
+   [
+    7,
+    "daily output of 8,352",
+    "record_EQ-21625.pptx",
+    [
+     "register_EQ-40128.xlsx",
+     "register_EQ-40322.csv"
+    ]
+   ],
+   [
+    6,
+    "site has a daily output of 8,352 kg.",
+    "record_EQ-21625.pptx",
+    [
+     "record_EQ-20802.pdf",
+     "register_EQ-20171.csv"
+    ]
+   ],
+   [
+    3,
+    "বাজেট 348,324 টাকা ।",
+    "record_EQ-21623.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-41718.md"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 648,224",
+    "record_EQ-1917.json",
+    [
+     "register_EQ-10914.xlsx",
+     "register_EQ-21314.csv"
+    ]
+   ],
+   [
+    7,
+    "annual maintenance budget of 648,224 BDT. notes 1:",
+    "record_EQ-1917.json",
+    [
+     "register_EQ-21314.csv",
+     "register_EQ-31225.csv"
+    ]
+   ],
+   [
+    8,
+    "8,607 kg. Cleaning is",
+    "record_EQ-11594.docx",
+    [
+     "record_EQ-20505.docx",
+     "record_EQ-20346.pdf"
+    ]
+   ],
+   [
+    9,
+    "daily output of 8,607 kg. Cleaning is carried",
+    "record_EQ-11594.docx",
+    [
+     "record_EQ-10717.pdf",
+     "record_EQ-20980.pdf"
+    ]
+   ],
+   [
+    99,
+    "site has a daily output of 8,607 kg. Cleaning is carried out after the",
+    "record_EQ-11594.docx",
+    [
+     "record_EQ-10717.pdf",
+     "record_EQ-41898.json"
+    ]
+   ],
+   [
+    6,
+    "of 5,747,128 BDT. Operators",
+    "record_EQ-1693.docx",
+    [
+     "register_EQ-20524.csv",
+     "register_EQ-11828.csv"
+    ]
+   ],
+   [
+    8,
+    "Dinajpur site has an insured value of 5,747,128",
+    "record_EQ-1693.docx",
+    [
+     "record_EQ-20906.pptx",
+     "record_EQ-41600.pptx"
+    ]
+   ],
+   [
+    10,
+    "5,747,128 BDT. Operators record the reading at the start of every shift and report",
+    "record_EQ-1693.docx",
+    [
+     "record_EQ-32145.pptx",
+     "record_EQ-31122.pptx"
+    ]
+   ],
+   [
+    7,
+    "of 879,150 BDT. Operators",
+    "record_EQ-11056.pdf",
+    [
+     "record_EQ-32137_v2.md|record_EQ-32137.md",
+     "record_EQ-21213.pdf"
+    ]
+   ],
+   [
+    9,
+    "site has an annual maintenance budget of 879,150",
+    "record_EQ-11056.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-10414.csv"
+    ]
+   ],
+   [
+    10,
+    "879,150 BDT. Operators record the reading at the start of every shift and report",
+    "record_EQ-11056.pdf",
+    [
+     "record_EQ-31122.pptx",
+     "record_EQ-32145.pptx"
+    ]
+   ],
+   [
+    5,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 983,817",
+    "record_EQ-10985.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-41217.xlsx"
+    ]
+   ],
+   [
+    9,
+    "চলার সময়সীমা 3,644 ঘণ্টা",
+    "record_EQ-30363.pdf",
+    [
+     "record_EQ-30434.pdf",
+     "record_EQ-31143.docx"
+    ]
+   ],
+   [
+    8,
+    "of 280,207 BDT. Spare",
+    "record_EQ-40460.pdf",
+    [
+     "register_EQ-20875.csv",
+     "register_EQ-11847.csv"
+    ]
+   ],
+   [
+    6,
+    "of 280,207 BDT. Spare parts are kept in",
+    "record_EQ-40460.pdf",
+    [
+     "record_EQ-30197.pdf",
+     "record_EQ-20369.pdf"
+    ]
+   ],
+   [
+    8,
+    "at the Jashore site has an annual maintenance budget of 280,207 BDT. Spare parts",
+    "record_EQ-40460.pdf",
+    [
+     "record_EQ-21226.pdf",
+     "record_EQ-20945.docx"
+    ]
+   ],
+   [
+    8,
+    "output of 6,674 kg.",
+    "record_EQ-20435.pdf",
+    [
+     "register_EQ-40074.xlsx",
+     "register_EQ-21474.xlsx"
+    ]
+   ],
+   [
+    10,
+    "has a daily output of 6,674 kg. The",
+    "record_EQ-20435.pdf",
+    [
+     "register_EQ-40074.xlsx",
+     "register_EQ-11474.xlsx"
+    ]
+   ],
+   [
+    10,
+    "has a daily output of 6,674 kg. The supervisor signs the log each evening",
+    "record_EQ-20435.pdf",
+    [
+     "record_EQ-40986.docx",
+     "record_EQ-11860.pdf"
+    ]
+   ],
+   [
+    5,
+    "মূল্য 8,048,532 টাকা ।",
+    "record_EQ-10797.pdf",
+    [
+     "record_EQ-40832.pdf",
+     "record_EQ-41732.pdf"
+    ]
+   ],
+   [
+    9,
+    "বীমাকৃত মূল্য 8,048,532 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ",
+    "record_EQ-10797.pdf",
+    [
+     "record_EQ-30845.pdf",
+     "record_EQ-31966_v2.pdf"
+    ]
+   ],
+   [
+    99,
+    "মূল্য 8,048,532 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । প্রতিটি শিফটের শুরুতে",
+    "record_EQ-10797.pdf",
+    [
+     "record_EQ-30845.pdf",
+     "record_EQ-31281.pdf"
+    ]
+   ],
+   [
+    4,
+    "বাজেট 143,158 টাকা ।",
+    "record_EQ-20727.docx",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-41718.md"
+    ]
+   ],
+   [
+    6,
+    "insured value of 9,563,740",
+    "record_EQ-10588.pdf",
+    [
+     "register_EQ-31867.csv",
+     "record_EQ-1767.pdf"
+    ]
+   ],
+   [
+    9,
+    "9,563,740 BDT. Operators record the reading at the",
+    "record_EQ-10588.pdf",
+    [
+     "record_EQ-21843.docx",
+     "record_EQ-10698.json"
+    ]
+   ],
+   [
+    7,
+    "insured value of 9,563,740 BDT. Operators record the reading at the start of every",
+    "record_EQ-10588.pdf",
+    [
+     "record_EQ-32137_v2.md|record_EQ-32137.md",
+     "record_EQ-10617.docx"
+    ]
+   ],
+   [
+    8,
+    "of 6,055,299 BDT. The",
+    "record_EQ-40188.pdf",
+    [
+     "register_EQ-40694.xlsx",
+     "register_EQ-10525.xlsx"
+    ]
+   ],
+   [
+    8,
+    "site has an insured value of 6,055,299 BDT.",
+    "record_EQ-40188.pdf",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    6,
+    "বীমাকৃত মূল্য 3,849,349 টাকা",
+    "record_EQ-21778.json",
+    [
+     "record_EQ-31530.pdf",
+     "record_EQ-41014_v2.pdf|record_EQ-41014.p"
+    ]
+   ],
+   [
+    5,
+    "এর বীমাকৃত মূল্য 3,849,349 টাকা । notes 1:",
+    "record_EQ-21778.json",
+    [
+     "record_EQ-31530.pdf",
+     "record_EQ-21686.docx"
+    ]
+   ],
+   [
+    6,
+    "of 8,295,488 BDT. Operators",
+    "record_EQ-11071.pdf",
+    [
+     "register_EQ-10758.csv",
+     "register_EQ-11828.csv"
+    ]
+   ],
+   [
+    8,
+    "site has an insured value of 8,295,488 BDT.",
+    "record_EQ-11071.pdf",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    7,
+    "2,504,870 BDT. Operators record",
+    "record_EQ-30105.pptx",
+    [
+     "record_EQ-21843.docx",
+     "record_EQ-20059.docx"
+    ]
+   ],
+   [
+    9,
+    "Jashore site has an insured value of 2,504,870",
+    "record_EQ-30105.pptx",
+    [
+     "record_EQ-21447.pptx",
+     "record_EQ-41891.pptx"
+    ]
+   ],
+   [
+    8,
+    "3,904 hours. Any damage",
+    "record_EQ-31635.docx",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-41433.json"
+    ]
+   ],
+   [
+    8,
+    "limit of 3,904 hours. Any damage must be",
+    "record_EQ-31635.docx",
+    [
+     "record_EQ-41433.json",
+     "register_EQ-30894.csv"
+    ]
+   ],
+   [
+    3,
+    "এর দৈনিক উৎপাদন 3,375",
+    "record_EQ-30965.docx",
+    [
+     "record_EQ-30371.pptx",
+     "record_EQ-31073.pptx"
+    ]
+   ],
+   [
+    7,
+    "hours limit of 4,448",
+    "record_EQ-42277.pdf",
+    [
+     "record_EQ-41092.pptx",
+     "record_EQ-42245.pdf"
+    ]
+   ],
+   [
+    7,
+    "has a running hours limit of 4,448 hours.",
+    "record_EQ-42277.pdf",
+    [
+     "register_EQ-42056.csv",
+     "register_EQ-41245.csv"
+    ]
+   ],
+   [
+    7,
+    "4,838 hours. Visitors must",
+    "record_EQ-10109.docx",
+    [
+     "register_EQ-41839.csv",
+     "register_EQ-41849.xlsx"
+    ]
+   ],
+   [
+    8,
+    "a running hours limit of 4,838 hours. Visitors",
+    "record_EQ-10109.docx",
+    [
+     "register_EQ-41839.csv",
+     "register_EQ-42056.csv"
+    ]
+   ],
+   [
+    10,
+    "of 4,838 hours. Visitors must wear helmets and stay behind the yellow line. Cleaning",
+    "record_EQ-10109.docx",
+    [
+     "record_EQ-11052_v2.pptx|record_EQ-11052.",
+     "record_EQ-31405.pptx"
+    ]
+   ],
+   [
+    9,
+    "সময়সীমা 3,054 TBH |",
+    "record_EQ-31051.pdf",
+    [
+     "record_EQ-30550.pptx",
+     "record_EQ-10558.pptx"
+    ]
+   ],
+   [
+    9,
+    "এর চলার সময়সীমা 3,054 TBH | প্রতিটি শিফটের",
+    "record_EQ-31051.pdf",
+    [
+     "register_EQ-31145.csv",
+     "register_EQ-31566.xlsx"
+    ]
+   ],
+   [
+    5,
+    "রক্ষণাবেক্ষণ বাজেট 846,900 টাকা",
+    "record_EQ-10670.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-40884.xlsx"
+    ]
+   ],
+   [
+    99,
+    "বাজেট 846,900 টাকা । মেরামতের আগে ক্ষতির ছবি",
+    "record_EQ-10670.pdf",
+    [
+     "record_EQ-21461.html",
+     "record_EQ-42212.pdf"
+    ]
+   ],
+   [
+    7,
+    "of 6,785,815 BDT. The",
+    "record_EQ-21080.pdf",
+    [
+     "register_EQ-11215.xlsx",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    8,
+    "has an insured value of 6,785,815 BDT. The",
+    "record_EQ-21080.pdf",
+    [
+     "register_EQ-10509.xlsx",
+     "register_EQ-20629.xlsx"
+    ]
+   ],
+   [
+    5,
+    "has an insured value of 6,785,815 BDT. The supervisor signs the log each evening",
+    "record_EQ-21080.pdf",
+    [
+     "record_EQ-11798_v2.docx|record_EQ-11798.",
+     "record_EQ-42213.pdf"
+    ]
+   ],
+   [
+    4,
+    "চলার সময়সীমা 4,500 ঘণ্টা",
+    "record_EQ-50023.docx",
+    [
+     "record_EQ-41309.pdf",
+     "record_EQ-42244.json"
+    ]
+   ],
+   [
+    5,
+    "এর চলার সময়সীমা 4,601",
+    "record_EQ-41691.pdf",
+    [
+     "register_EQ-41416.csv",
+     "register_EQ-21215.xlsx"
+    ]
+   ],
+   [
+    99,
+    "মূল্য 6,472,635 টাকা ।",
+    "record_EQ-1240.pdf",
+    [
+     "register_EQ-20698.xlsx",
+     "register_EQ-41572.xlsx"
+    ]
+   ],
+   [
+    4,
+    "6,472,635 টাকা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর",
+    "record_EQ-1240.pdf",
+    [
+     "record_EQ-31893_v2.pptx|record_EQ-31893.",
+     "record_EQ-1782.pptx"
+    ]
+   ],
+   [
+    6,
+    "value of 4,947,842 BDT.",
+    "record_EQ-11754.pdf",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-41343.csv"
+    ]
+   ],
+   [
+    9,
+    "site has an insured value of 4,947,842 BDT.",
+    "record_EQ-11754.pdf",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-11662.csv"
+    ]
+   ],
+   [
+    99,
+    "এর দৈনিক উৎপাদন 7,390",
+    "record_EQ-40213.json",
+    [
+     "record_EQ-21066.pdf",
+     "record_EQ-40134.pdf"
+    ]
+   ],
+   [
+    6,
+    "958,087 BDT. Spare parts",
+    "record_EQ-11437.pdf",
+    [
+     "record_EQ-30197.pdf",
+     "record_EQ-30850.docx"
+    ]
+   ],
+   [
+    8,
+    "insured value of 958,087 BDT. Spare parts are",
+    "record_EQ-11437.pdf",
+    [
+     "record_EQ-20845.md",
+     "record_EQ-30850.docx"
+    ]
+   ],
+   [
+    2,
+    "the Rangpur site has an insured value of 958,087 BDT. Spare parts are kept",
+    "record_EQ-11437.pdf",
+    [
+     "record_EQ-41680.pdf",
+     "record_EQ-11437.pdf"
+    ]
+   ],
+   [
+    99,
+    "মূল্য 9,745,045 টাকা ।",
+    "record_EQ-40437.docx",
+    [
+     "register_EQ-31455.xlsx",
+     "register_EQ-41477.xlsx"
+    ]
+   ],
+   [
+    5,
+    "মূল্য 9,745,045 টাকা । প্রতিটি শিফটের শুরুতে অপারেটর",
+    "record_EQ-40437.docx",
+    [
+     "record_EQ-11288.md",
+     "record_EQ-10478.docx"
+    ]
+   ],
+   [
+    5,
+    "9,745,045 টাকা । প্রতিটি শিফটের শুরুতে অপারেটর পাঠ লিপিবদ্ধ করেন । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায়",
+    "record_EQ-40437.docx",
+    [
+     "record_EQ-32338.pptx",
+     "record_EQ-40028.pptx"
+    ]
+   ],
+   [
+    6,
+    "7,444,026 BDT. Operators record",
+    "record_EQ-21745.pdf",
+    [
+     "record_EQ-10698.json",
+     "record_EQ-31286.md"
+    ]
+   ],
+   [
+    8,
+    "7,444,026 BDT. Operators record the reading at the",
+    "record_EQ-21745.pdf",
+    [
+     "record_EQ-10698.json",
+     "record_EQ-20076.html"
+    ]
+   ],
+   [
+    6,
+    "Rangpur site has an insured value of 7,444,026 BDT. Operators record the reading at",
+    "record_EQ-21745.pdf",
+    [
+     "record_EQ-21309.md",
+     "record_EQ-30082.pdf"
+    ]
+   ],
+   [
+    5,
+    "রক্ষণাবেক্ষণ বাজেট 355,717 টাকা",
+    "record_EQ-21003.json",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-41217.xlsx"
+    ]
+   ],
+   [
+    7,
+    "বাজেট 355,717 টাকা । notes 1: খুচরা যন্ত্রাংশ",
+    "record_EQ-21003.json",
+    [
+     "record_EQ-32221.pdf",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    7,
+    "value of 8,075,120 BDT.",
+    "record_EQ-11821.docx",
+    [
+     "register_EQ-20875.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    5,
+    "value of 8,075,120 BDT. Visitors must wear helmets",
+    "record_EQ-11821.docx",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-10585.pptx"
+    ]
+   ],
+   [
+    9,
+    "insured value of 8,075,120 BDT. Visitors must wear helmets and stay behind the yellow",
+    "record_EQ-11821.docx",
+    [
+     "record_EQ-31201.docx",
+     "record_EQ-1475.docx"
+    ]
+   ],
+   [
+    6,
+    "2,713,465 BDT. Cleaning is",
+    "record_EQ-1613.docx",
+    [
+     "record_EQ-31770.pdf",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    6,
+    "value of 2,713,465 BDT. Cleaning is carried out",
+    "record_EQ-1613.docx",
+    [
+     "record_EQ-21279.pdf",
+     "register_EQ-11465.xlsx"
+    ]
+   ],
+   [
+    99,
+    "an insured value of 2,713,465 BDT. Cleaning is carried out after the last shift",
+    "record_EQ-1613.docx",
+    [
+     "record_EQ-20791.json",
+     "record_EQ-10546.docx"
+    ]
+   ],
+   [
+    5,
+    "hours limit of 7,310",
+    "record_EQ-20476.docx",
+    [
+     "record_EQ-30793.pdf",
+     "record_EQ-41393.json"
+    ]
+   ],
+   [
+    5,
+    "a running hours limit of 7,310 hours. Visitors",
+    "record_EQ-20476.docx",
+    [
+     "record_EQ-40292.pptx",
+     "record_EQ-32343.pdf"
+    ]
+   ],
+   [
+    6,
+    "রক্ষণাবেক্ষণ বাজেট 339,510 টাকা",
+    "record_EQ-41200.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-32301.xlsx"
+    ]
+   ],
+   [
+    99,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 339,510 টাকা । প্রতিটি শিফটের",
+    "record_EQ-41200.pdf",
+    [
+     "record_EQ-30380.pdf",
+     "record_EQ-41415.pdf"
+    ]
+   ],
+   [
+    6,
+    "143,779 BDT. Cleaning is",
+    "record_EQ-21655.html",
+    [
+     "record_EQ-1461.pdf",
+     "record_EQ-1616.pdf"
+    ]
+   ],
+   [
+    7,
+    "budget of 143,779 BDT. Cleaning is carried out",
+    "record_EQ-21655.html",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-41272.xlsx"
+    ]
+   ],
+   [
+    8,
+    "at the Jashore site has an annual maintenance budget of 143,779 BDT. Cleaning is",
+    "record_EQ-21655.html",
+    [
+     "record_EQ-21037.docx",
+     "record_EQ-20842.docx"
+    ]
+   ],
+   [
+    6,
+    "of 310,636 BDT. notes",
+    "record_EQ-32325_v2.json",
+    [
+     "register_EQ-31866.xlsx",
+     "register_EQ-31063.xlsx"
+    ]
+   ],
+   [
+    6,
+    "budget of 310,636 BDT. notes 1: Any damage",
+    "record_EQ-32325_v2.json",
+    [
+     "record_EQ-30636.pdf",
+     "register_EQ-31936.xlsx"
+    ]
+   ],
+   [
+    7,
+    "budget of 310,636 BDT. notes 1: Any damage must be photographed before repair begins.",
+    "record_EQ-32325_v2.json",
+    [
+     "record_EQ-30671.pptx",
+     "record_EQ-11753.pptx"
+    ]
+   ],
+   [
+    9,
+    "এর দৈনিক উৎপাদন 1,891",
+    "record_EQ-21463.pdf",
+    [
+     "record_EQ-1600.docx",
+     "record_EQ-1196.pdf"
+    ]
+   ],
+   [
+    7,
+    "value of 7,335,601 BDT.",
+    "record_EQ-20704.pdf",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    7,
+    "7,335,601 BDT. The supervisor signs the log each",
+    "record_EQ-20704.pdf",
+    [
+     "record_EQ-21206.pdf",
+     "record_EQ-11703.docx"
+    ]
+   ],
+   [
+    6,
+    "an insured value of 7,335,601 BDT. The supervisor signs the log each evening before",
+    "record_EQ-20704.pdf",
+    [
+     "record_EQ-42213.pdf",
+     "record_EQ-11798_v2.docx|record_EQ-11798."
+    ]
+   ],
+   [
+    7,
+    "budget of 702,924 BDT.",
+    "record_EQ-10957.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-41492.xlsx"
+    ]
+   ],
+   [
+    8,
+    "has an annual maintenance budget of 702,924 BDT.",
+    "record_EQ-10957.docx",
+    [
+     "record_EQ-41525.pdf",
+     "record_EQ-41749.pptx"
+    ]
+   ],
+   [
+    7,
+    "budget of 702,924 BDT. Operators record the reading at the start of every shift",
+    "record_EQ-10957.docx",
+    [
+     "record_EQ-31286.md",
+     "record_EQ-20523.docx"
+    ]
+   ],
+   [
+    7,
+    "8,633,317 BDT. Visitors must",
+    "record_EQ-20815.docx",
+    [
+     "record_EQ-10870_v2.pptx|record_EQ-10870.",
+     "record_EQ-30982.pptx"
+    ]
+   ],
+   [
+    6,
+    "insured value of 8,633,317 BDT. Visitors must wear",
+    "record_EQ-20815.docx",
+    [
+     "record_EQ-40754.docx",
+     "record_EQ-10472_v2.pdf|record_EQ-10472.p"
+    ]
+   ],
+   [
+    7,
+    "9,168,731 টাকা । খুচরা",
+    "record_EQ-10062.pdf",
+    [
+     "record_EQ-40823.json",
+     "record_EQ-11313.docx"
+    ]
+   ],
+   [
+    99,
+    "9,168,731 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-10062.pdf",
+    [
+     "record_EQ-20463.pptx",
+     "record_EQ-21343_v2.pdf|record_EQ-21343.p"
+    ]
+   ],
+   [
+    6,
+    "of 5,718 hours. notes",
+    "record_EQ-40307.json",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-21628.xlsx"
+    ]
+   ],
+   [
+    8,
+    "site has a running hours limit of 5,718",
+    "record_EQ-40307.json",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-50034.csv"
+    ]
+   ],
+   [
+    10,
+    "Rangpur site has a running hours limit of 5,718 hours. notes 1: Cleaning is",
+    "record_EQ-40307.json",
+    [
+     "record_EQ-10488.docx",
+     "record_EQ-31437_v2.pdf|record_EQ-31437.p"
+    ]
+   ],
+   [
+    6,
+    "of 4,277 hours. Visitors",
+    "record_EQ-42218.pdf",
+    [
+     "register_EQ-42147.xlsx",
+     "register_EQ-40407.csv"
+    ]
+   ],
+   [
+    99,
+    "hours limit of 4,277 hours. Visitors must wear",
+    "record_EQ-42218.pdf",
+    [
+     "record_EQ-42257.pdf",
+     "record_EQ-41074.pptx"
+    ]
+   ],
+   [
+    99,
+    "4,277 hours. Visitors must wear helmets and stay behind the yellow line. Operators record",
+    "record_EQ-42218.pdf",
+    [
+     "record_EQ-11052_v2.pptx|record_EQ-11052.",
+     "record_EQ-42031.pptx"
+    ]
+   ],
+   [
+    5,
+    "658,793 BDT. Any damage",
+    "record_EQ-1834.docx",
+    [
+     "record_EQ-1693.docx",
+     "record_EQ-30917.pdf"
+    ]
+   ],
+   [
+    4,
+    "maintenance budget of 658,793 BDT. Any damage must",
+    "record_EQ-1834.docx",
+    [
+     "record_EQ-10660.docx",
+     "record_EQ-11436.pdf"
+    ]
+   ],
+   [
+    6,
+    "at the Dinajpur site has an annual maintenance budget of 658,793 BDT. Any damage",
+    "record_EQ-1834.docx",
+    [
+     "record_EQ-21187_v2.pdf|record_EQ-21187.p",
+     "record_EQ-20959.docx"
+    ]
+   ],
+   [
+    99,
+    "এর দৈনিক উৎপাদন 7,605",
+    "record_EQ-20486.pdf",
+    [
+     "record_EQ-1757.pptx",
+     "record_EQ-1600.docx"
+    ]
+   ],
+   [
+    10,
+    "এর বীমাকৃত মূল্য 7,273,633",
+    "record_EQ-20592.pdf",
+    [
+     "record_EQ-31353.docx",
+     "record_EQ-21233.pdf"
+    ]
+   ],
+   [
+    99,
+    "মূল্য 7,273,633 টাকা । প্রতিটি শিফটের শুরুতে অপারেটর",
+    "record_EQ-20592.pdf",
+    [
+     "record_EQ-21233.pdf",
+     "record_EQ-1483.pdf"
+    ]
+   ],
+   [
+    7,
+    "daily output of 4,284",
+    "record_EQ-20552.docx",
+    [
+     "register_EQ-40294.xlsx",
+     "register_EQ-21424.csv"
+    ]
+   ],
+   [
+    8,
+    "a daily output of 4,284 kg. Any damage",
+    "record_EQ-20552.docx",
+    [
+     "register_EQ-40294.xlsx",
+     "record_EQ-41109.pptx"
+    ]
+   ],
+   [
+    5,
+    "the Jashore site has a daily output of 4,284 kg. Any damage must be",
+    "record_EQ-20552.docx",
+    [
+     "record_EQ-40776.pdf",
+     "record_EQ-41410.pdf"
+    ]
+   ],
+   [
+    9,
+    "7,193,426 টাকা । তত্ত্বাবধায়ক",
+    "record_EQ-30622.docx",
+    [
+     "record_EQ-41718.md",
+     "record_EQ-21726.pdf"
+    ]
+   ],
+   [
+    99,
+    "মূল্য 7,193,426 টাকা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন । প্রতিটি শিফটের শুরুতে",
+    "record_EQ-30622.docx",
+    [
+     "record_EQ-30616.pdf",
+     "record_EQ-1782.pptx"
+    ]
+   ],
+   [
+    7,
+    "limit of 2,501 hours.",
+    "record_EQ-40200.docx",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-20002.csv"
+    ]
+   ],
+   [
+    8,
+    "running hours limit of 2,501 hours. The supervisor",
+    "record_EQ-40200.docx",
+    [
+     "record_EQ-1512.json",
+     "record_EQ-32241.docx"
+    ]
+   ],
+   [
+    9,
+    "site has a running hours limit of 2,501 hours. The supervisor signs the log",
+    "record_EQ-40200.docx",
+    [
+     "record_EQ-40759.pdf",
+     "record_EQ-40550.pdf|copy_of_record_EQ-40"
+    ]
+   ],
+   [
+    5,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 353,653",
+    "record_EQ-11400.md",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-31615.csv"
+    ]
+   ],
+   [
+    8,
+    "output of 4,993 kg.",
+    "record_EQ-31944_v2.pptx",
+    [
+     "register_EQ-40949.csv",
+     "register_EQ-40113.xlsx"
+    ]
+   ],
+   [
+    9,
+    "has a daily output of 4,993 kg. Spare",
+    "record_EQ-31944_v2.pptx",
+    [
+     "record_EQ-11326.pptx",
+     "record_EQ-42112.pdf"
+    ]
+   ],
+   [
+    99,
+    "4,993 kg. Spare parts are kept in the locked cabinet beside the control room.",
+    "record_EQ-31944_v2.pptx",
+    [
+     "record_EQ-11502.pptx",
+     "record_EQ-20430.pptx"
+    ]
+   ],
+   [
+    7,
+    "hours limit of 1,368",
+    "record_EQ-1444.md",
+    [
+     "record_EQ-31704.pdf",
+     "record_EQ-30858.pptx"
+    ]
+   ],
+   [
+    9,
+    "of 1,368 hours. The supervisor signs the log",
+    "record_EQ-1444.md",
+    [
+     "record_EQ-31561.pptx",
+     "record_EQ-32345.pptx"
+    ]
+   ],
+   [
+    99,
+    "a running hours limit of 1,368 hours. The supervisor signs the log each evening",
+    "record_EQ-1444.md",
+    [
+     "record_EQ-1544.pdf",
+     "record_EQ-32217.docx"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 93,902",
+    "record_EQ-21010.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-31225.csv"
+    ]
+   ],
+   [
+    10,
+    "annual maintenance budget of 93,902 BDT. Any damage",
+    "record_EQ-21010.docx",
+    [
+     "register_EQ-10196.xlsx",
+     "register_EQ-32052.csv"
+    ]
+   ],
+   [
+    99,
+    "budget of 93,902 BDT. Any damage must be photographed before repair begins. Cleaning is",
+    "record_EQ-21010.docx",
+    [
+     "record_EQ-20959.docx",
+     "register_EQ-32052.csv"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 788,083",
+    "record_EQ-41157.docx",
+    [
+     "register_EQ-41053.xlsx",
+     "register_EQ-31773.xlsx"
+    ]
+   ],
+   [
+    7,
+    "has an annual maintenance budget of 788,083 BDT.",
+    "record_EQ-41157.docx",
+    [
+     "register_EQ-31785.csv",
+     "register_EQ-32043.csv"
+    ]
+   ],
+   [
+    8,
+    "788,083 BDT. Any damage must be photographed before repair begins. Visitors must wear helmets",
+    "record_EQ-41157.docx",
+    [
+     "record_EQ-31403.pptx",
+     "record_EQ-20339.pptx"
+    ]
+   ],
+   [
+    7,
+    "budget of 367,618 BDT.",
+    "record_EQ-10044.pdf",
+    [
+     "register_EQ-32318.csv",
+     "register_EQ-32043.csv"
+    ]
+   ],
+   [
+    7,
+    "an annual maintenance budget of 367,618 BDT. Visitors",
+    "record_EQ-10044.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    10,
+    "maintenance budget of 367,618 BDT. Visitors must wear helmets and stay behind the yellow",
+    "record_EQ-10044.pdf",
+    [
+     "record_EQ-42355.pdf",
+     "record_EQ-21869.pdf"
+    ]
+   ],
+   [
+    6,
+    "এর বীমাকৃত মূল্য 6,979,719",
+    "record_EQ-41567.pdf",
+    [
+     "register_EQ-41779.csv",
+     "record_EQ-10919.pdf"
+    ]
+   ],
+   [
+    99,
+    "এর বীমাকৃত মূল্য 6,979,719 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে । দর্শনার্থীদের",
+    "record_EQ-41567.pdf",
+    [
+     "record_EQ-32186.md",
+     "record_EQ-1599.pdf"
+    ]
+   ],
+   [
+    7,
+    "বীমাকৃত মূল্য 2,963,158 টাকা",
+    "record_EQ-10494_v2.pdf",
+    [
+     "record_EQ-20200_v2.docx|record_EQ-20200.",
+     "record_EQ-21521_v2.docx|record_EQ-21521."
+    ]
+   ],
+   [
+    9,
+    "বীমাকৃত মূল্য 2,963,158 টাকা । প্রতিটি শিফটের শুরুতে",
+    "record_EQ-10494_v2.pdf",
+    [
+     "record_EQ-21233.pdf",
+     "record_EQ-21150.pdf"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 913,443",
+    "record_EQ-1455.pdf",
+    [
+     "register_EQ-31273.csv",
+     "register_EQ-41053.xlsx"
+    ]
+   ],
+   [
+    7,
+    "has an annual maintenance budget of 913,443 BDT.",
+    "record_EQ-1455.pdf",
+    [
+     "record_EQ-11313.docx",
+     "record_EQ-11436.pdf"
+    ]
+   ],
+   [
+    7,
+    "an annual maintenance budget of 913,443 BDT. Visitors must wear helmets and stay behind",
+    "record_EQ-1455.pdf",
+    [
+     "record_EQ-10930.pdf",
+     "record_EQ-41093.pdf"
+    ]
+   ],
+   [
+    8,
+    "5,558 kg. Visitors must",
+    "record_EQ-20492.docx",
+    [
+     "record_EQ-1138.pptx",
+     "record_EQ-41158.pptx"
+    ]
+   ],
+   [
+    99,
+    "has a daily output of 5,558 kg. Visitors",
+    "record_EQ-20492.docx",
+    [
+     "record_EQ-10115.pdf",
+     "record_EQ-21241.pdf"
+    ]
+   ],
+   [
+    8,
+    "has a daily output of 5,558 kg. Visitors must wear helmets and stay behind",
+    "record_EQ-20492.docx",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-21241.pdf"
+    ]
+   ],
+   [
+    99,
+    "এর চলার সময়সীমা 3,521",
+    "record_EQ-11362.docx",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-31419.xlsx"
+    ]
+   ],
+   [
+    4,
+    "মূল্য 2,790,044 টাকা ।",
+    "record_EQ-10854.pptx",
+    [
+     "register_EQ-1190.csv",
+     "register_EQ-21044.xlsx"
+    ]
+   ],
+   [
+    99,
+    "দৈনিক উৎপাদন 8,222 কেজি",
+    "record_EQ-11918.docx",
+    [
+     "record_EQ-11822.pdf",
+     "record_EQ-40704.pptx"
+    ]
+   ],
+   [
+    4,
+    "8,222 কেজি । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক ।",
+    "record_EQ-11918.docx",
+    [
+     "record_EQ-21872.pptx",
+     "record_EQ-30883.pptx"
+    ]
+   ],
+   [
+    99,
+    "4,855,871 টাকা । মেরামতের",
+    "record_EQ-11270.pdf",
+    [
+     "record_EQ-42212.pdf",
+     "record_EQ-21461.html"
+    ]
+   ],
+   [
+    99,
+    "4,855,871 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে",
+    "record_EQ-11270.pdf",
+    [
+     "record_EQ-41500.pptx",
+     "record_EQ-41978.pptx"
+    ]
+   ],
+   [
+    4,
+    "6,688 কেজি । দর্শনার্থীদের",
+    "record_EQ-41259.pdf",
+    [
+     "record_EQ-21241.pdf",
+     "record_EQ-41208.pptx"
+    ]
+   ],
+   [
+    99,
+    "6,688 কেজি । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন",
+    "record_EQ-41259.pdf",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-21796.pptx"
+    ]
+   ],
+   [
+    8,
+    "insured value of 3,065,305",
+    "record_EQ-41614.docx",
+    [
+     "record_EQ-31050.pdf",
+     "record_EQ-31933.pdf"
+    ]
+   ],
+   [
+    5,
+    "value of 3,065,305 BDT. Visitors must wear helmets",
+    "record_EQ-41614.docx",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-20196.pptx"
+    ]
+   ],
+   [
+    5,
+    "value of 3,065,305 BDT. Visitors must wear helmets and stay behind the yellow line.",
+    "record_EQ-41614.docx",
+    [
+     "record_EQ-31206.pptx",
+     "record_EQ-20196.pptx"
+    ]
+   ],
+   [
+    5,
+    "উৎপাদন 9,550 কেজি ।",
+    "record_EQ-30465.pptx",
+    [
+     "record_EQ-11442.json",
+     "record_EQ-40377.docx"
+    ]
+   ],
+   [
+    3,
+    "উৎপাদন 9,550 কেজি । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-30465.pptx",
+    [
+     "record_EQ-10033_v2.pdf|record_EQ-10033.p",
+     "record_EQ-21053.html"
+    ]
+   ],
+   [
+    8,
+    "8,685 hours. notes 1:",
+    "record_EQ-20576.json",
+    [
+     "register_EQ-21215.xlsx",
+     "record_EQ-31496.json"
+    ]
+   ],
+   [
+    7,
+    "site has a running hours limit of 8,685",
+    "record_EQ-20576.json",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-10967.xlsx"
+    ]
+   ],
+   [
+    99,
+    "limit of 8,685 hours. notes 1: Operators record the reading at the start of",
+    "record_EQ-20576.json",
+    [
+     "record_EQ-21561.json",
+     "record_EQ-1565.json"
+    ]
+   ],
+   [
+    5,
+    "1,831,470 BDT. Visitors must",
+    "record_EQ-42239.pdf",
+    [
+     "record_EQ-1138.pptx",
+     "record_EQ-41186.pptx"
+    ]
+   ],
+   [
+    10,
+    "site has an insured value of 1,831,470 BDT.",
+    "record_EQ-42239.pdf",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-32228.xlsx"
+    ]
+   ],
+   [
+    99,
+    "an insured value of 1,831,470 BDT. Visitors must wear helmets and stay behind the",
+    "record_EQ-42239.pdf",
+    [
+     "record_EQ-31201.docx",
+     "record_EQ-10466.pdf"
+    ]
+   ],
+   [
+    8,
+    "limit of 7,583 hours.",
+    "record_EQ-42176.docx",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-20039.csv"
+    ]
+   ],
+   [
+    10,
+    "limit of 7,583 hours. Any damage must be",
+    "record_EQ-42176.docx",
+    [
+     "record_EQ-41583.pdf",
+     "record_EQ-41433.json"
+    ]
+   ],
+   [
+    10,
+    "site has a running hours limit of 7,583 hours. Any damage must be photographed",
+    "record_EQ-42176.docx",
+    [
+     "record_EQ-40668.pdf",
+     "record_EQ-41583.pdf"
+    ]
+   ],
+   [
+    6,
+    "886,724 BDT. Visitors must",
+    "record_EQ-11298.pdf",
+    [
+     "record_EQ-30982.pptx",
+     "record_EQ-41186.pptx"
+    ]
+   ],
+   [
+    5,
+    "of 886,724 BDT. Visitors must wear helmets and",
+    "record_EQ-11298.pdf",
+    [
+     "record_EQ-40924.pptx",
+     "record_EQ-30883.pptx"
+    ]
+   ],
+   [
+    2,
+    "maintenance budget of 886,724 BDT. Visitors must wear helmets and stay behind the yellow",
+    "record_EQ-11298.pdf",
+    [
+     "record_EQ-10741.pdf",
+     "record_EQ-11298.pdf"
+    ]
+   ],
+   [
+    99,
+    "রক্ষণাবেক্ষণ বাজেট 591,890 টাকা",
+    "record_EQ-10936.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-32285.csv"
+    ]
+   ],
+   [
+    5,
+    "বাজেট 591,890 টাকা । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক",
+    "record_EQ-10936.pdf",
+    [
+     "record_EQ-21851.pdf",
+     "record_EQ-1891.pdf"
+    ]
+   ],
+   [
+    6,
+    "value of 4,570,314 BDT.",
+    "record_EQ-40079.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    6,
+    "an insured value of 4,570,314 BDT. Spare parts",
+    "record_EQ-40079.pdf",
+    [
+     "record_EQ-30850.docx",
+     "register_EQ-31644.xlsx"
+    ]
+   ],
+   [
+    8,
+    "4,119 kg. The supervisor",
+    "record_EQ-41149.pdf",
+    [
+     "record_EQ-11119.pdf",
+     "record_EQ-11291.json"
+    ]
+   ],
+   [
+    4,
+    "a daily output of 4,119 kg. The supervisor",
+    "record_EQ-41149.pdf",
+    [
+     "record_EQ-41928.pdf",
+     "record_EQ-40134.pdf"
+    ]
+   ],
+   [
+    99,
+    "of 4,119 kg. The supervisor signs the log each evening before handover. Operators record",
+    "record_EQ-41149.pdf",
+    [
+     "record_EQ-32345.pptx",
+     "record_EQ-40299.pptx"
+    ]
+   ],
+   [
+    99,
+    "উৎপাদন 7,371 কেজি ।",
+    "record_EQ-41819.pptx",
+    [
+     "record_EQ-20730.pptx",
+     "record_EQ-42081.pptx"
+    ]
+   ],
+   [
+    4,
+    "উৎপাদন 7,371 কেজি । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-41819.pptx",
+    [
+     "record_EQ-32314.docx",
+     "record_EQ-21053.html"
+    ]
+   ],
+   [
+    9,
+    "9,653,281 টাকা । দর্শনার্থীদের",
+    "record_EQ-41615.docx",
+    [
+     "record_EQ-30317.pdf",
+     "record_EQ-31641.pdf"
+    ]
+   ],
+   [
+    99,
+    "চলার সময়সীমা 3,777 ঘণ্টা",
+    "record_EQ-41087.docx",
+    [
+     "record_EQ-30434.pdf",
+     "record_EQ-31567.docx"
+    ]
+   ],
+   [
+    4,
+    "3,777 ঘণ্টা । মেরামতের আগে ক্ষতির ছবি তুলতে",
+    "record_EQ-41087.docx",
+    [
+     "record_EQ-11753.pptx",
+     "record_EQ-11470.pptx"
+    ]
+   ],
+   [
+    8,
+    "এর চলার সময়সীমা 3,777 ঘণ্টা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে । দর্শনার্থীদের",
+    "record_EQ-41087.docx",
+    [
+     "record_EQ-30491.pptx",
+     "record_EQ-11274.pdf"
+    ]
+   ],
+   [
+    6,
+    "5,940,534 BDT. Spare parts",
+    "record_EQ-10543.pptx",
+    [
+     "record_EQ-31396.pdf",
+     "record_EQ-30197.pdf"
+    ]
+   ],
+   [
+    6,
+    "Cumilla site has an insured value of 5,940,534",
+    "record_EQ-10543.pptx",
+    [
+     "record_EQ-40299.pptx",
+     "record_EQ-41163.pptx"
+    ]
+   ],
+   [
+    10,
+    "an insured value of 5,940,534 BDT. Spare parts are kept in the locked cabinet",
+    "record_EQ-10543.pptx",
+    [
+     "record_EQ-20845.md",
+     "record_EQ-32271.docx"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 752,337",
+    "record_EQ-1689.pdf",
+    [
+     "register_EQ-1837.csv",
+     "register_EQ-41735.xlsx"
+    ]
+   ],
+   [
+    4,
+    "budget of 752,337 BDT. The supervisor signs the",
+    "record_EQ-1689.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-21343_v2.pdf|record_EQ-21343.p"
+    ]
+   ],
+   [
+    5,
+    "output of 9,172 kg.",
+    "record_EQ-11079.html",
+    [
+     "record_EQ-11442.json",
+     "register_EQ-40322.csv"
+    ]
+   ],
+   [
+    99,
+    "has a daily output of 9,172 kg. Visitors",
+    "record_EQ-11079.html",
+    [
+     "record_EQ-41208.pptx",
+     "record_EQ-10115.pdf"
+    ]
+   ],
+   [
+    4,
+    "site has a daily output of 9,172 kg. Visitors must wear helmets and stay",
+    "record_EQ-11079.html",
+    [
+     "record_EQ-30883.pptx",
+     "copy_of_record_EQ-31102.pdf|record_EQ-31"
+    ]
+   ],
+   [
+    7,
+    "limit of 4,009 hours.",
+    "record_EQ-10482.docx",
+    [
+     "register_EQ-42056.csv",
+     "register_EQ-41596.csv"
+    ]
+   ],
+   [
+    2,
+    "4,009 hours. Operators record the reading at the",
+    "record_EQ-10482.docx",
+    [
+     "record_EQ-41396.docx",
+     "record_EQ-10482.docx"
+    ]
+   ],
+   [
+    7,
+    "the Barishal site has a running hours limit of 4,009 hours. Operators record the",
+    "record_EQ-10482.docx",
+    [
+     "record_EQ-42325.pptx",
+     "record_EQ-40205.docx"
+    ]
+   ],
+   [
+    6,
+    "of 8,495,705 BDT. Spare",
+    "record_EQ-10302.pdf",
+    [
+     "register_EQ-11847.csv",
+     "record_EQ-30197.pdf"
+    ]
+   ],
+   [
+    9,
+    "8,495,705 BDT. Spare parts are kept in the",
+    "record_EQ-10302.pdf",
+    [
+     "record_EQ-30197.pdf",
+     "record_EQ-31396.pdf"
+    ]
+   ],
+   [
+    9,
+    "value of 8,495,705 BDT. Spare parts are kept in the locked cabinet beside the",
+    "record_EQ-10302.pdf",
+    [
+     "record_EQ-31396.pdf",
+     "record_EQ-30197.pdf"
+    ]
+   ],
+   [
+    7,
+    "410,748 BDT. notes 1:",
+    "record_EQ-41824.json",
+    [
+     "register_EQ-40694.xlsx",
+     "register_EQ-40285.xlsx"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 410,748 BDT. notes 1: Visitors",
+    "record_EQ-41824.json",
+    [
+     "register_EQ-40694.xlsx",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    4,
+    "of 410,748 BDT. notes 1: Visitors must wear helmets and stay behind the yellow",
+    "record_EQ-41824.json",
+    [
+     "record_EQ-21407.pptx",
+     "record_EQ-31206.pptx"
+    ]
+   ],
+   [
+    6,
+    "insured value of 922,464",
+    "record_EQ-30167.docx",
+    [
+     "record_EQ-21521_v2.docx|record_EQ-21521.",
+     "record_EQ-21233.pdf"
+    ]
+   ],
+   [
+    7,
+    "value of 922,464 BDT. Visitors must wear helmets",
+    "record_EQ-30167.docx",
+    [
+     "record_EQ-30262.pdf",
+     "record_EQ-11044.pdf"
+    ]
+   ],
+   [
+    9,
+    "of 922,464 BDT. Visitors must wear helmets and stay behind the yellow line. Cleaning",
+    "record_EQ-30167.docx",
+    [
+     "record_EQ-11052_v2.pptx|record_EQ-11052.",
+     "record_EQ-31405.pptx"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 276,303",
+    "record_EQ-21633.md",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-31273.csv"
+    ]
+   ],
+   [
+    8,
+    "site has an annual maintenance budget of 276,303",
+    "record_EQ-21633.md",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-21693.xlsx"
+    ]
+   ],
+   [
+    99,
+    "276,303 BDT. Operators record the reading at the start of every shift and report",
+    "record_EQ-21633.md",
+    [
+     "record_EQ-31122.pptx",
+     "record_EQ-32145.pptx"
+    ]
+   ],
+   [
+    7,
+    "limit of 2,522 hours.",
+    "record_EQ-40308.docx",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-1712.xlsx"
+    ]
+   ],
+   [
+    7,
+    "has a running hours limit of 2,522 hours.",
+    "record_EQ-40308.docx",
+    [
+     "register_EQ-1712.xlsx",
+     "register_EQ-21215.xlsx"
+    ]
+   ],
+   [
+    99,
+    "a running hours limit of 2,522 hours. Visitors must wear helmets and stay behind",
+    "record_EQ-40308.docx",
+    [
+     "record_EQ-20694.pdf",
+     "record_EQ-41317.docx"
+    ]
+   ],
+   [
+    2,
+    "of 1,468,952 BDT. Operators",
+    "record_EQ-41522.pdf",
+    [
+     "register_EQ-41756.csv",
+     "record_EQ-41522.pdf"
+    ]
+   ],
+   [
+    3,
+    "of 7,908 kg. Visitors",
+    "record_EQ-11531.pdf",
+    [
+     "record_EQ-40834.docx",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    99,
+    "of 7,908 kg. Visitors must wear helmets and",
+    "record_EQ-11531.pdf",
+    [
+     "record_EQ-41186.pptx",
+     "record_EQ-40989.pptx"
+    ]
+   ],
+   [
+    99,
+    "দৈনিক উৎপাদন 2,598 কেজি",
+    "record_EQ-20357.docx",
+    [
+     "copy_of_record_EQ-30901.pptx|record_EQ-3",
+     "record_EQ-31705.pptx"
+    ]
+   ],
+   [
+    5,
+    "এর দৈনিক উৎপাদন 2,598 কেজি । দর্শনার্থীদের হেলমেট",
+    "record_EQ-20357.docx",
+    [
+     "record_EQ-32385.docx",
+     "copy_of_record_EQ-31102.pdf|record_EQ-31"
+    ]
+   ],
+   [
+    6,
+    "দৈনিক উৎপাদন 5,965 কেজি",
+    "record_EQ-41681.pptx",
+    [
+     "copy_of_record_EQ-30901.pptx|record_EQ-3",
+     "record_EQ-1196.pdf"
+    ]
+   ],
+   [
+    4,
+    "insured value of 7,393,590",
+    "record_EQ-1894.pdf",
+    [
+     "record_EQ-31050.pdf",
+     "record_EQ-31620_v2.pdf|record_EQ-31620.p"
+    ]
+   ],
+   [
+    10,
+    "an insured value of 7,393,590 BDT. Operators record",
+    "record_EQ-1894.pdf",
+    [
+     "record_EQ-30097.md",
+     "record_EQ-10698.json"
+    ]
+   ],
+   [
+    9,
+    "has an insured value of 7,393,590 BDT. Operators record the reading at the start",
+    "record_EQ-1894.pdf",
+    [
+     "record_EQ-41196.docx",
+     "record_EQ-30097.md"
+    ]
+   ],
+   [
+    8,
+    "daily output of 1,563",
+    "copy_of_record_EQ-40007.pdf",
+    [
+     "record_EQ-1563.pdf",
+     "record_EQ-1761.docx"
+    ]
+   ],
+   [
+    99,
+    "output of 1,563 kg. Any damage must be",
+    "copy_of_record_EQ-40007.pdf",
+    [
+     "record_EQ-1653.docx",
+     "record_EQ-11534.json"
+    ]
+   ],
+   [
+    8,
+    "at the Jashore site has a daily output of 1,563 kg. Any damage must",
+    "copy_of_record_EQ-40007.pdf",
+    [
+     "record_EQ-11718.pdf",
+     "record_EQ-31259.docx"
+    ]
+   ],
+   [
+    6,
+    "insured value of 151,338",
+    "record_EQ-30188.pdf",
+    [
+     "record_EQ-21151.docx",
+     "record_EQ-21153.pdf"
+    ]
+   ],
+   [
+    8,
+    "site has an insured value of 151,338 BDT.",
+    "record_EQ-30188.pdf",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-10758.csv"
+    ]
+   ],
+   [
+    8,
+    "of 151,338 BDT. Operators record the reading at the start of every shift and",
+    "record_EQ-30188.pdf",
+    [
+     "record_EQ-31122.pptx",
+     "record_EQ-32145.pptx"
+    ]
+   ],
+   [
+    6,
+    "of 2,980,037 BDT. Cleaning",
+    "record_EQ-11318.docx",
+    [
+     "record_EQ-10392.pdf",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    7,
+    "value of 2,980,037 BDT. Cleaning is carried out",
+    "record_EQ-11318.docx",
+    [
+     "register_EQ-10196.xlsx",
+     "record_EQ-20863.pdf"
+    ]
+   ],
+   [
+    10,
+    "Dinajpur site has an insured value of 2,980,037 BDT. Cleaning is carried out after",
+    "record_EQ-11318.docx",
+    [
+     "record_EQ-11197.docx",
+     "record_EQ-31607.md"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 545,909",
+    "record_EQ-21187.pdf",
+    [
+     "register_EQ-41714.xlsx",
+     "register_EQ-41217.xlsx"
+    ]
+   ],
+   [
+    7,
+    "budget of 545,909 BDT. Cleaning is carried out",
+    "record_EQ-21187.pdf",
+    [
+     "register_EQ-41714.xlsx",
+     "register_EQ-41051.xlsx"
+    ]
+   ],
+   [
+    8,
+    "602,029 BDT. Any damage",
+    "record_EQ-20330.pdf",
+    [
+     "record_EQ-30917.pdf",
+     "record_EQ-21309.md"
+    ]
+   ],
+   [
+    7,
+    "site has an annual maintenance budget of 602,029",
+    "record_EQ-20330.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-21212.xlsx"
+    ]
+   ],
+   [
+    8,
+    "budget of 602,029 BDT. Any damage must be photographed before repair begins. Operators record",
+    "record_EQ-20330.pdf",
+    [
+     "record_EQ-30828.pdf",
+     "record_EQ-30614.pptx"
+    ]
+   ],
+   [
+    4,
+    "রক্ষণাবেক্ষণ বাজেট 682,039 টাকা",
+    "copy_of_record_EQ-30141.docx",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-1837.csv"
+    ]
+   ],
+   [
+    6,
+    "value of 5,492,563 BDT.",
+    "record_EQ-31586.json",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-21061.csv"
+    ]
+   ],
+   [
+    7,
+    "insured value of 5,492,563 BDT. notes 1: The",
+    "record_EQ-31586.json",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-11662.csv"
+    ]
+   ],
+   [
+    8,
+    "has an insured value of 5,492,563 BDT. notes 1: The supervisor signs the log",
+    "record_EQ-31586.json",
+    [
+     "record_EQ-42213.pdf",
+     "record_EQ-21213.pdf"
+    ]
+   ],
+   [
+    7,
+    "value of 7,351,271 BDT.",
+    "record_EQ-40373.pdf",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    9,
+    "site has an insured value of 7,351,271 BDT.",
+    "record_EQ-40373.pdf",
+    [
+     "register_EQ-10758.csv",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    7,
+    "6,721 hours. Spare parts",
+    "record_EQ-11719.docx",
+    [
+     "record_EQ-11887.docx",
+     "record_EQ-21366.docx"
+    ]
+   ],
+   [
+    5,
+    "a running hours limit of 6,721 hours. Spare",
+    "record_EQ-11719.docx",
+    [
+     "record_EQ-31437_v2.pdf|record_EQ-31437.p",
+     "register_EQ-21162.xlsx"
+    ]
+   ],
+   [
+    7,
+    "of 9,112 kg. Cleaning",
+    "record_EQ-30037.pptx",
+    [
+     "record_EQ-20912_v2.html|record_EQ-20912.",
+     "record_EQ-11442.json"
+    ]
+   ],
+   [
+    9,
+    "a daily output of 9,112 kg. Cleaning is",
+    "record_EQ-30037.pptx",
+    [
+     "record_EQ-10717.pdf",
+     "record_EQ-20980.pdf"
+    ]
+   ],
+   [
+    8,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 176,482",
+    "record_EQ-31104.docx",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-40772.xlsx"
+    ]
+   ],
+   [
+    99,
+    "রক্ষণাবেক্ষণ বাজেট 176,482 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে । খুচরা যন্ত্রাংশ",
+    "record_EQ-31104.docx",
+    [
+     "record_EQ-21448.docx",
+     "record_EQ-21461.html"
+    ]
+   ],
+   [
+    7,
+    "434,295 টাকা । খুচরা",
+    "record_EQ-11621.pdf",
+    [
+     "record_EQ-41525.pdf",
+     "record_EQ-41273_v2.docx|record_EQ-41273."
+    ]
+   ],
+   [
+    99,
+    "এর বার্ষিক রক্ষণাবেক্ষণ বাজেট 434,295 টাকা । খুচরা",
+    "record_EQ-11621.pdf",
+    [
+     "record_EQ-41525.pdf",
+     "record_EQ-41576.pdf"
+    ]
+   ],
+   [
+    99,
+    "434,295 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-11621.pdf",
+    [
+     "record_EQ-20463.pptx",
+     "record_EQ-21343_v2.pdf|record_EQ-21343.p"
+    ]
+   ],
+   [
+    7,
+    "of 8,435,420 BDT. Spare",
+    "record_EQ-11315.pptx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-40814.xlsx"
+    ]
+   ],
+   [
+    9,
+    "site has an insured value of 8,435,420 BDT.",
+    "record_EQ-11315.pptx",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-40814.xlsx"
+    ]
+   ],
+   [
+    8,
+    "has an insured value of 8,435,420 BDT. Spare parts are kept in the locked",
+    "record_EQ-11315.pptx",
+    [
+     "record_EQ-20845.md",
+     "record_EQ-31396.pdf"
+    ]
+   ],
+   [
+    6,
+    "of 612,885 BDT. Any",
+    "record_EQ-20473.pdf",
+    [
+     "register_EQ-20618.xlsx",
+     "register_EQ-41272.xlsx"
+    ]
+   ],
+   [
+    6,
+    "of 612,885 BDT. Any damage must be photographed",
+    "record_EQ-20473.pdf",
+    [
+     "record_EQ-40427.pptx",
+     "record_EQ-31011.html"
+    ]
+   ],
+   [
+    8,
+    "of 612,885 BDT. Any damage must be photographed before repair begins. Cleaning is carried",
+    "record_EQ-20473.pdf",
+    [
+     "record_EQ-32143.pptx",
+     "record_EQ-32118.pptx"
+    ]
+   ],
+   [
+    6,
+    "value of 7,802,952 BDT.",
+    "record_EQ-30086.pdf",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-1842.csv"
+    ]
+   ],
+   [
+    7,
+    "has an insured value of 7,802,952 BDT. Spare",
+    "record_EQ-30086.pdf",
+    [
+     "register_EQ-10902.xlsx",
+     "record_EQ-21271.pptx"
+    ]
+   ],
+   [
+    6,
+    "Cumilla site has an insured value of 7,802,952 BDT. Spare parts are kept in",
+    "record_EQ-30086.pdf",
+    [
+     "record_EQ-31584.pdf",
+     "record_EQ-21074.html"
+    ]
+   ],
+   [
+    5,
+    "1,750,252 টাকা । প্রতিটি",
+    "record_EQ-41992.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-41952.xlsx"
+    ]
+   ],
+   [
+    4,
+    "5,842 কেজি । তত্ত্বাবধায়ক",
+    "record_EQ-21746.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-30446.docx"
+    ]
+   ],
+   [
+    7,
+    "846,150 BDT. Spare parts",
+    "record_EQ-20423.pdf",
+    [
+     "record_EQ-31396.pdf",
+     "record_EQ-32271.docx"
+    ]
+   ],
+   [
+    6,
+    "budget of 846,150 BDT. Spare parts are kept",
+    "record_EQ-20423.pdf",
+    [
+     "record_EQ-20543.md",
+     "record_EQ-31793.pdf"
+    ]
+   ],
+   [
+    9,
+    "Jashore site has an annual maintenance budget of 846,150 BDT. Spare parts are kept",
+    "record_EQ-20423.pdf",
+    [
+     "record_EQ-21226.pdf",
+     "record_EQ-20945.docx"
+    ]
+   ],
+   [
+    3,
+    "মূল্য 7,063,957 টাকা ।",
+    "record_EQ-31685.pdf",
+    [
+     "record_EQ-40057.pptx",
+     "record_EQ-1457.json"
+    ]
+   ],
+   [
+    4,
+    "এর বীমাকৃত মূল্য 7,063,957 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে । প্রতিটি",
+    "record_EQ-31685.pdf",
+    [
+     "record_EQ-11470.pptx",
+     "record_EQ-41500.pptx"
+    ]
+   ],
+   [
+    7,
+    "budget of 572,939 BDT.",
+    "record_EQ-11328.md",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-11828.csv"
+    ]
+   ],
+   [
+    7,
+    "has an annual maintenance budget of 572,939 BDT.",
+    "record_EQ-11328.md",
+    [
+     "register_EQ-21512.csv",
+     "register_EQ-10196.xlsx"
+    ]
+   ],
+   [
+    7,
+    "site has an annual maintenance budget of 572,939 BDT. Cleaning is carried out after",
+    "record_EQ-11328.md",
+    [
+     "register_EQ-20709.csv",
+     "register_EQ-21406.csv"
+    ]
+   ],
+   [
+    7,
+    "insured value of 6,637,839",
+    "record_EQ-30546.docx",
+    [
+     "record_EQ-31369.pptx",
+     "record_EQ-11738.pptx"
+    ]
+   ],
+   [
+    8,
+    "site has an insured value of 6,637,839 BDT.",
+    "record_EQ-30546.docx",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    8,
+    "site has an insured value of 6,637,839 BDT. Visitors must wear helmets and stay",
+    "record_EQ-30546.docx",
+    [
+     "record_EQ-42235.md",
+     "record_EQ-20196.pptx"
+    ]
+   ],
+   [
+    99,
+    "এর দৈনিক উৎপাদন 4,612",
+    "record_EQ-1411.pdf",
+    [
+     "record_EQ-41096.pptx",
+     "record_EQ-1621.pptx"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 424,836 BDT. Operators record the",
+    "record_EQ-32333.pptx",
+    [
+     "register_EQ-41714.xlsx",
+     "register_EQ-41735.xlsx"
+    ]
+   ],
+   [
+    4,
+    "maintenance budget of 424,836 BDT. Operators record the reading at the start of every",
+    "record_EQ-32333.pptx",
+    [
+     "record_EQ-41650.docx",
+     "record_EQ-31286.md"
+    ]
+   ],
+   [
+    6,
+    "budget of 584,619 BDT.",
+    "record_EQ-30809.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-32043.csv"
+    ]
+   ],
+   [
+    6,
+    "584,619 BDT. Cleaning is carried out after the",
+    "record_EQ-30809.pdf",
+    [
+     "record_EQ-1616.pdf",
+     "record_EQ-20409.pdf"
+    ]
+   ],
+   [
+    4,
+    "বাজেট 569,398 টাকা ।",
+    "record_EQ-31766.pdf",
+    [
+     "record_EQ-11436.pdf",
+     "record_EQ-21701.pptx"
+    ]
+   ],
+   [
+    5,
+    "রক্ষণাবেক্ষণ বাজেট 569,398 টাকা । দর্শনার্থীদের হেলমেট পরা",
+    "record_EQ-31766.pdf",
+    [
+     "record_EQ-10930.pdf",
+     "record_EQ-21851.pdf"
+    ]
+   ],
+   [
+    5,
+    "এর বার্ষিক রক্ষণাবেক্ষণ বাজেট 569,398 টাকা । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক । মেরামতের আগে",
+    "record_EQ-31766.pdf",
+    [
+     "record_EQ-21851.pdf",
+     "record_EQ-21388.html"
+    ]
+   ],
+   [
+    6,
+    "value of 976,975 BDT.",
+    "record_EQ-41514.pdf",
+    [
+     "register_EQ-11575.xlsx",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    9,
+    "insured value of 976,975 BDT. The supervisor signs",
+    "record_EQ-41514.pdf",
+    [
+     "record_EQ-31164_v2.docx|record_EQ-31164.",
+     "record_EQ-21213.pdf"
+    ]
+   ],
+   [
+    4,
+    "এর চলার সময়সীমা 6,960",
+    "record_EQ-31567.docx",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-30796.xlsx"
+    ]
+   ],
+   [
+    5,
+    "এর বীমাকৃত মূল্য 9,687,189",
+    "record_EQ-40147.json",
+    [
+     "record_EQ-21233.pdf",
+     "record_EQ-10919.pdf"
+    ]
+   ],
+   [
+    5,
+    "মূল্য 9,687,189 টাকা । notes 5: মেরামতের আগে",
+    "record_EQ-40147.json",
+    [
+     "record_EQ-11534.json",
+     "record_EQ-20109.json"
+    ]
+   ],
+   [
+    8,
+    "limit of 4,088 hours.",
+    "record_EQ-31150.pdf",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-42056.csv"
+    ]
+   ],
+   [
+    8,
+    "running hours limit of 4,088 hours. The supervisor",
+    "record_EQ-31150.pdf",
+    [
+     "record_EQ-1468.pdf",
+     "record_EQ-41583.pdf"
+    ]
+   ],
+   [
+    7,
+    "53,458 BDT. Cleaning is",
+    "record_EQ-30025.docx",
+    [
+     "record_EQ-1616.pdf",
+     "register_EQ-1858.xlsx"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 53,458 BDT. Cleaning is carried",
+    "record_EQ-30025.docx",
+    [
+     "register_EQ-41714.xlsx",
+     "register_EQ-20709.csv"
+    ]
+   ],
+   [
+    9,
+    "annual maintenance budget of 53,458 BDT. Cleaning is carried out after the last shift",
+    "record_EQ-30025.docx",
+    [
+     "register_EQ-31615.csv",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    4,
+    "3,429 TBH | তত্ত্বাবধায়ক",
+    "record_EQ-10508.pdf",
+    [
+     "record_EQ-41630.pdf",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    8,
+    "value of 1,280,421 BDT.",
+    "record_EQ-41719.pdf",
+    [
+     "register_EQ-11521.xlsx",
+     "register_EQ-41721.xlsx"
+    ]
+   ],
+   [
+    8,
+    "1,280,421 BDT. Operators record the reading at the",
+    "record_EQ-41719.pdf",
+    [
+     "record_EQ-21843.docx",
+     "record_EQ-32333.pptx"
+    ]
+   ],
+   [
+    6,
+    "1,734,201 BDT. Visitors must",
+    "record_EQ-10973.pptx",
+    [
+     "register_EQ-11263.xlsx",
+     "register_EQ-41865.xlsx"
+    ]
+   ],
+   [
+    3,
+    "Sylhet site has an insured value of 1,734,201",
+    "record_EQ-10973.pptx",
+    [
+     "register_EQ-31509.xlsx",
+     "record_EQ-41559.pptx"
+    ]
+   ],
+   [
+    99,
+    "an insured value of 1,734,201 BDT. Visitors must wear helmets and stay behind the",
+    "record_EQ-10973.pptx",
+    [
+     "record_EQ-31201.docx",
+     "record_EQ-30262.pdf"
+    ]
+   ],
+   [
+    6,
+    "of 3,017 kg. The",
+    "record_EQ-21618.html",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-31206.pptx"
+    ]
+   ],
+   [
+    4,
+    "daily output of 3,017 kg. The supervisor signs",
+    "record_EQ-21618.html",
+    [
+     "record_EQ-32314.docx",
+     "record_EQ-31727.docx"
+    ]
+   ],
+   [
+    9,
+    "136,181 টাকা । তত্ত্বাবধায়ক",
+    "record_EQ-21344.md",
+    [
+     "record_EQ-21459.pdf",
+     "record_EQ-30446.docx"
+    ]
+   ],
+   [
+    99,
+    "136,181 টাকা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর",
+    "record_EQ-21344.md",
+    [
+     "record_EQ-31893_v2.pptx|record_EQ-31893.",
+     "record_EQ-40961.pptx"
+    ]
+   ],
+   [
+    7,
+    "budget of 116,794 BDT.",
+    "record_EQ-10300.pdf",
+    [
+     "register_EQ-1147.xlsx",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    7,
+    "budget of 116,794 BDT. Cleaning is carried out",
+    "record_EQ-10300.pdf",
+    [
+     "register_EQ-11263.xlsx",
+     "register_EQ-20683.xlsx"
+    ]
+   ],
+   [
+    99,
+    "at the Barishal site has an annual maintenance budget of 116,794 BDT. Cleaning is",
+    "record_EQ-10300.pdf",
+    [
+     "record_EQ-40803.docx",
+     "record_EQ-20681.pptx"
+    ]
+   ],
+   [
+    7,
+    "budget of 533,296 BDT.",
+    "record_EQ-1377.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-31629.csv"
+    ]
+   ],
+   [
+    6,
+    "of 533,296 BDT. Spare parts are kept in",
+    "record_EQ-1377.docx",
+    [
+     "record_EQ-30197.pdf",
+     "record_EQ-32271.docx"
+    ]
+   ],
+   [
+    7,
+    "441,542 BDT. Cleaning is",
+    "record_EQ-31939.pdf",
+    [
+     "record_EQ-50042.pdf",
+     "register_EQ-41051.xlsx"
+    ]
+   ],
+   [
+    5,
+    "of 441,542 BDT. Cleaning is carried out after",
+    "record_EQ-31939.pdf",
+    [
+     "record_EQ-1616.pdf",
+     "record_EQ-21608.docx"
+    ]
+   ],
+   [
+    6,
+    "value of 4,599,144 BDT.",
+    "record_EQ-10617.docx",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    8,
+    "4,599,144 BDT. Operators record the reading at the",
+    "record_EQ-10617.docx",
+    [
+     "record_EQ-41522.pdf",
+     "record_EQ-21843.docx"
+    ]
+   ],
+   [
+    6,
+    "at the Barishal site has an insured value of 4,599,144 BDT. Operators record the",
+    "record_EQ-10617.docx",
+    [
+     "record_EQ-40049.pdf",
+     "record_EQ-11052_v2.pptx|record_EQ-11052."
+    ]
+   ],
+   [
+    6,
+    "8,416 hours. Operators record",
+    "record_EQ-11904.pdf",
+    [
+     "record_EQ-21543.docx",
+     "record_EQ-41612.pdf"
+    ]
+   ],
+   [
+    9,
+    "of 8,416 hours. Operators record the reading at",
+    "record_EQ-11904.pdf",
+    [
+     "record_EQ-42252.pdf",
+     "record_EQ-21543.docx"
+    ]
+   ],
+   [
+    6,
+    "of 1,695,461 BDT. Cleaning",
+    "record_EQ-31312.docx",
+    [
+     "record_EQ-11497.pdf",
+     "record_EQ-1616.pdf"
+    ]
+   ],
+   [
+    5,
+    "value of 1,695,461 BDT. Cleaning is carried out",
+    "record_EQ-31312.docx",
+    [
+     "record_EQ-1616.pdf",
+     "register_EQ-10196.xlsx"
+    ]
+   ],
+   [
+    10,
+    "1,695,461 BDT. Cleaning is carried out after the last shift on Thursday. Operators record",
+    "record_EQ-31312.docx",
+    [
+     "record_EQ-41366.pptx",
+     "record_EQ-10543.pptx"
+    ]
+   ],
+   [
+    6,
+    "906,111 BDT. Cleaning is",
+    "record_EQ-41025.pdf",
+    [
+     "record_EQ-10506.json",
+     "record_EQ-11502.pptx"
+    ]
+   ],
+   [
+    8,
+    "906,111 BDT. Cleaning is carried out after the",
+    "record_EQ-41025.pdf",
+    [
+     "record_EQ-11546.pptx",
+     "record_EQ-10506.json"
+    ]
+   ],
+   [
+    9,
+    "annual maintenance budget of 906,111 BDT. Cleaning is carried out after the last shift",
+    "record_EQ-41025.pdf",
+    [
+     "record_EQ-31911.pdf",
+     "record_EQ-1009.json"
+    ]
+   ],
+   [
+    6,
+    "daily output of 1,993",
+    "record_EQ-20270.docx",
+    [
+     "record_EQ-11193.pdf",
+     "record_EQ-10293.pptx"
+    ]
+   ],
+   [
+    8,
+    "a daily output of 1,993 kg. Operators record",
+    "record_EQ-20270.docx",
+    [
+     "record_EQ-11193.pdf",
+     "record_EQ-31163.pdf"
+    ]
+   ],
+   [
+    7,
+    "hours limit of 6,485",
+    "record_EQ-1032.pdf",
+    [
+     "record_EQ-31704.pdf",
+     "record_EQ-11485.html"
+    ]
+   ],
+   [
+    7,
+    "a running hours limit of 6,485 hours. Any",
+    "record_EQ-1032.pdf",
+    [
+     "register_EQ-42056.csv",
+     "register_EQ-32267.csv"
+    ]
+   ],
+   [
+    6,
+    "budget of 605,919 BDT.",
+    "record_EQ-10114.html",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-21519.json"
+    ]
+   ],
+   [
+    8,
+    "an annual maintenance budget of 605,919 BDT. Cleaning",
+    "record_EQ-10114.html",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-40319.xlsx"
+    ]
+   ],
+   [
+    9,
+    "of 605,919 BDT. Cleaning is carried out after the last shift on Thursday. Spare",
+    "record_EQ-10114.html",
+    [
+     "record_EQ-30717.pptx",
+     "record_EQ-42206.pptx"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 333,812",
+    "record_EQ-30880.md",
+    [
+     "register_EQ-21512.csv",
+     "register_EQ-41272.xlsx"
+    ]
+   ],
+   [
+    10,
+    "has an annual maintenance budget of 333,812 BDT.",
+    "record_EQ-30880.md",
+    [
+     "register_EQ-32126.xlsx",
+     "register_EQ-31852.xlsx"
+    ]
+   ],
+   [
+    8,
+    "an annual maintenance budget of 333,812 BDT. Cleaning is carried out after the last",
+    "record_EQ-30880.md",
+    [
+     "register_EQ-31615.csv",
+     "register_EQ-31852.xlsx"
+    ]
+   ],
+   [
+    5,
+    "9,724 কেজি । তত্ত্বাবধায়ক",
+    "record_EQ-30327.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-10459.docx"
+    ]
+   ],
+   [
+    99,
+    "9,724 কেজি । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন । প্রতিটি শিফটের শুরুতে অপারেটর",
+    "record_EQ-30327.pdf",
+    [
+     "record_EQ-40961.pptx",
+     "record_EQ-32338.pptx"
+    ]
+   ],
+   [
+    6,
+    "of 9,223,984 BDT. Spare",
+    "record_EQ-11425.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-10196.xlsx"
+    ]
+   ],
+   [
+    8,
+    "of 9,223,984 BDT. Spare parts are kept in",
+    "record_EQ-11425.docx",
+    [
+     "record_EQ-30197.pdf",
+     "record_EQ-31396.pdf"
+    ]
+   ],
+   [
+    10,
+    "at the Sylhet site has an insured value of 9,223,984 BDT. Spare parts are",
+    "record_EQ-11425.docx",
+    [
+     "record_EQ-21361.pdf",
+     "record_EQ-32138.pdf"
+    ]
+   ],
+   [
+    5,
+    "মূল্য 7,294,036 টাকা ।",
+    "record_EQ-20232.pdf",
+    [
+     "record_EQ-30616.pdf",
+     "record_EQ-30606.json"
+    ]
+   ],
+   [
+    6,
+    "of 288,132 BDT. Cleaning",
+    "record_EQ-30848.pdf",
+    [
+     "register_EQ-11263.xlsx",
+     "register_EQ-32133.xlsx"
+    ]
+   ],
+   [
+    6,
+    "of 288,132 BDT. Cleaning is carried out after",
+    "record_EQ-30848.pdf",
+    [
+     "register_EQ-11828.csv",
+     "register_EQ-11263.xlsx"
+    ]
+   ],
+   [
+    7,
+    "has an annual maintenance budget of 288,132 BDT. Cleaning is carried out after the",
+    "record_EQ-30848.pdf",
+    [
+     "register_EQ-20683.xlsx",
+     "register_EQ-11828.csv"
+    ]
+   ],
+   [
+    99,
+    "দৈনিক উৎপাদন 3,340 কেজি",
+    "record_EQ-20506.md",
+    [
+     "record_EQ-41937.pptx",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    4,
+    "দৈনিক উৎপাদন 3,340 কেজি । প্রতিটি শিফটের শুরুতে",
+    "record_EQ-20506.md",
+    [
+     "record_EQ-40134.pdf",
+     "record_EQ-32314.docx"
+    ]
+   ],
+   [
+    8,
+    "budget of 482,951 BDT.",
+    "record_EQ-1554_v2.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-41272.xlsx"
+    ]
+   ],
+   [
+    7,
+    "site has an annual maintenance budget of 482,951",
+    "record_EQ-1554_v2.docx",
+    [
+     "register_EQ-42018.xlsx",
+     "register_EQ-31318.xlsx"
+    ]
+   ],
+   [
+    8,
+    "daily output of 6,079",
+    "record_EQ-20466.pdf",
+    [
+     "register_EQ-20792.xlsx",
+     "register_EQ-31398.csv"
+    ]
+   ],
+   [
+    8,
+    "of 6,079 kg. Visitors must wear helmets and",
+    "record_EQ-20466.pdf",
+    [
+     "record_EQ-10976.pptx",
+     "record_EQ-10971.pptx"
+    ]
+   ],
+   [
+    10,
+    "এর দৈনিক উৎপাদন 5,510",
+    "record_EQ-40293.pdf",
+    [
+     "record_EQ-1757.pptx",
+     "record_EQ-1710.pdf"
+    ]
+   ],
+   [
+    9,
+    "123,477 টাকা । তত্ত্বাবধায়ক",
+    "record_EQ-1875.pptx",
+    [
+     "record_EQ-11436.pdf",
+     "record_EQ-1253.pdf"
+    ]
+   ],
+   [
+    6,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 123,477 টাকা । তত্ত্বাবধায়ক প্রতিদিন",
+    "record_EQ-1875.pptx",
+    [
+     "record_EQ-11436.pdf",
+     "record_EQ-10660.docx"
+    ]
+   ],
+   [
+    6,
+    "5,457 ঘণ্টা । দর্শনার্থীদের",
+    "record_EQ-20595.pdf",
+    [
+     "register_EQ-10147.xlsx",
+     "register_EQ-42147.xlsx"
+    ]
+   ],
+   [
+    4,
+    "এর চলার সময়সীমা 5,457 ঘণ্টা । দর্শনার্থীদের হেলমেট",
+    "record_EQ-20595.pdf",
+    [
+     "record_EQ-41667.docx",
+     "record_EQ-41142.docx"
+    ]
+   ],
+   [
+    8,
+    "limit of 3,484 hours.",
+    "record_EQ-41378.pdf",
+    [
+     "register_EQ-11364.xlsx",
+     "register_EQ-42056.csv"
+    ]
+   ],
+   [
+    3,
+    "running hours limit of 3,484 hours. Any damage",
+    "record_EQ-41378.pdf",
+    [
+     "register_EQ-30492.csv",
+     "register_EQ-31896.csv"
+    ]
+   ],
+   [
+    8,
+    "the Dinajpur site has a running hours limit of 3,484 hours. Any damage must",
+    "record_EQ-41378.pdf",
+    [
+     "record_EQ-40292.pptx",
+     "record_EQ-11459.docx"
+    ]
+   ],
+   [
+    8,
+    "budget of 393,297 BDT.",
+    "record_EQ-31570.pptx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-31629.csv"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 393,297 BDT. Visitors must wear",
+    "record_EQ-31570.pptx",
+    [
+     "record_EQ-10930.pdf",
+     "register_EQ-32043.csv"
+    ]
+   ],
+   [
+    10,
+    "Cumilla site has an annual maintenance budget of 393,297 BDT. Visitors must wear helmets",
+    "record_EQ-31570.pptx",
+    [
+     "record_EQ-42172_v2.pdf|record_EQ-42172.p",
+     "record_EQ-21396.pdf"
+    ]
+   ],
+   [
+    9,
+    "output of 1,953 kg.",
+    "record_EQ-20159.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-20171.csv"
+    ]
+   ],
+   [
+    5,
+    "Cumilla site has a daily output of 1,953",
+    "record_EQ-20159.docx",
+    [
+     "record_EQ-11413.pptx",
+     "record_EQ-10697.md"
+    ]
+   ],
+   [
+    9,
+    "150,911 টাকা । খুচরা",
+    "record_EQ-20854.pdf",
+    [
+     "record_EQ-1591.pdf",
+     "record_EQ-20611.md"
+    ]
+   ],
+   [
+    99,
+    "রক্ষণাবেক্ষণ বাজেট 150,911 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । মেরামতের আগে",
+    "record_EQ-20854.pdf",
+    [
+     "record_EQ-21494.docx",
+     "record_EQ-41914.docx"
+    ]
+   ],
+   [
+    6,
+    "value of 8,128,862 BDT.",
+    "record_EQ-30787.pdf",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-1842.csv"
+    ]
+   ],
+   [
+    6,
+    "Mongla site has an insured value of 8,128,862",
+    "record_EQ-30787.pdf",
+    [
+     "record_EQ-20754.pdf",
+     "record_EQ-42235.md"
+    ]
+   ],
+   [
+    10,
+    "8,128,862 BDT. Operators record the reading at the start of every shift and report",
+    "record_EQ-30787.pdf",
+    [
+     "record_EQ-31122.pptx",
+     "record_EQ-32145.pptx"
+    ]
+   ],
+   [
+    99,
+    "এর দৈনিক উৎপাদন 2,693",
+    "record_EQ-41419.pdf",
+    [
+     "record_EQ-21230.pptx",
+     "record_EQ-21369.pptx"
+    ]
+   ],
+   [
+    7,
+    "5,120,633 টাকা । দর্শনার্থীদের",
+    "record_EQ-30189.docx",
+    [
+     "record_EQ-40932.pdf",
+     "record_EQ-21533.html|copy_of_record_EQ-2"
+    ]
+   ],
+   [
+    6,
+    "value of 5,028,782 BDT.",
+    "record_EQ-30900.pptx",
+    [
+     "register_EQ-1682.csv",
+     "register_EQ-32228.xlsx"
+    ]
+   ],
+   [
+    7,
+    "Barishal site has an insured value of 5,028,782",
+    "record_EQ-30900.pptx",
+    [
+     "record_EQ-20858.pptx",
+     "record_EQ-42225.pdf"
+    ]
+   ],
+   [
+    7,
+    "site has an insured value of 5,028,782 BDT. The supervisor signs the log each",
+    "record_EQ-30900.pptx",
+    [
+     "record_EQ-31164_v2.docx|record_EQ-31164.",
+     "record_EQ-20218.json"
+    ]
+   ],
+   [
+    6,
+    "of 4,705 hours. Any",
+    "record_EQ-10761.pptx",
+    [
+     "register_EQ-42056.csv",
+     "register_EQ-41271.xlsx"
+    ]
+   ],
+   [
+    10,
+    "of 4,705 hours. Any damage must be photographed",
+    "record_EQ-10761.pptx",
+    [
+     "record_EQ-41074.pptx",
+     "record_EQ-40427.pptx"
+    ]
+   ],
+   [
+    10,
+    "running hours limit of 4,705 hours. Any damage must be photographed before repair begins.",
+    "record_EQ-10761.pptx",
+    [
+     "record_EQ-40252.pdf",
+     "record_EQ-20114_v2.pdf|record_EQ-20114.p"
+    ]
+   ],
+   [
+    4,
+    "এর চলার সময়সীমা 8,963",
+    "record_EQ-32253.pptx",
+    [
+     "register_EQ-10763.csv",
+     "register_EQ-40663.xlsx"
+    ]
+   ],
+   [
+    99,
+    "এর চলার সময়সীমা 8,963 ঘণ্টা । দর্শনার্থীদের হেলমেট",
+    "record_EQ-32253.pptx",
+    [
+     "record_EQ-40652.pdf",
+     "record_EQ-30874.pptx"
+    ]
+   ],
+   [
+    7,
+    "1,710,069 BDT. Spare parts",
+    "record_EQ-30137.pdf",
+    [
+     "record_EQ-31396.pdf",
+     "record_EQ-30197.pdf"
+    ]
+   ],
+   [
+    7,
+    "an insured value of 1,710,069 BDT. Spare parts",
+    "record_EQ-30137.pdf",
+    [
+     "record_EQ-32271.docx",
+     "record_EQ-31396.pdf"
+    ]
+   ],
+   [
+    7,
+    "has an insured value of 1,710,069 BDT. Spare parts are kept in the locked",
+    "record_EQ-30137.pdf",
+    [
+     "record_EQ-31396.pdf",
+     "record_EQ-32271.docx"
+    ]
+   ],
+   [
+    6,
+    "value of 3,514,902 BDT.",
+    "record_EQ-31891.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-32228.xlsx"
+    ]
+   ],
+   [
+    5,
+    "insured value of 3,514,902 BDT. The supervisor signs",
+    "record_EQ-31891.pdf",
+    [
+     "record_EQ-31164_v2.docx|record_EQ-31164.",
+     "record_EQ-20786.pdf"
+    ]
+   ],
+   [
+    6,
+    "an insured value of 3,514,902 BDT. The supervisor signs the log each evening before",
+    "record_EQ-31891.pdf",
+    [
+     "record_EQ-42213.pdf",
+     "record_EQ-11798_v2.docx|record_EQ-11798."
+    ]
+   ],
+   [
+    2,
+    "রক্ষণাবেক্ষণ বাজেট 428,690 টাকা",
+    "record_EQ-40246.pdf",
+    [
+     "register_EQ-42190.csv",
+     "record_EQ-40246.pdf"
+    ]
+   ],
+   [
+    9,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 428,690 টাকা । তত্ত্বাবধায়ক প্রতিদিন",
+    "record_EQ-40246.pdf",
+    [
+     "record_EQ-21388.html",
+     "record_EQ-21459.pdf"
+    ]
+   ],
+   [
+    9,
+    "output of 4,063 kg.",
+    "record_EQ-40223.pdf",
+    [
+     "register_EQ-41943.csv",
+     "register_EQ-40113.xlsx"
+    ]
+   ],
+   [
+    9,
+    "Mongla site has a daily output of 4,063",
+    "record_EQ-40223.pdf",
+    [
+     "record_EQ-42279.pdf",
+     "register_EQ-21668.xlsx"
+    ]
+   ],
+   [
+    99,
+    "output of 4,063 kg. Spare parts are kept in the locked cabinet beside the",
+    "record_EQ-40223.pdf",
+    [
+     "record_EQ-40867.pdf",
+     "record_EQ-42325.pptx"
+    ]
+   ],
+   [
+    7,
+    "9,314,873 BDT. Cleaning is",
+    "record_EQ-10477.pdf",
+    [
+     "record_EQ-10392.pdf",
+     "record_EQ-1616.pdf"
+    ]
+   ],
+   [
+    7,
+    "site has an insured value of 9,314,873 BDT.",
+    "record_EQ-10477.pdf",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    99,
+    "of 9,314,873 BDT. Cleaning is carried out after the last shift on Thursday. Any",
+    "record_EQ-10477.pdf",
+    [
+     "record_EQ-30717.pptx",
+     "record_EQ-41366.pptx"
+    ]
+   ],
+   [
+    9,
+    "maintenance budget of 394,073",
+    "record_EQ-41185.pdf",
+    [
+     "record_EQ-40093.pdf",
+     "register_EQ-31393.csv"
+    ]
+   ],
+   [
+    4,
+    "site has an annual maintenance budget of 394,073",
+    "record_EQ-41185.pdf",
+    [
+     "record_EQ-21701.pptx",
+     "record_EQ-41749.pptx"
+    ]
+   ],
+   [
+    10,
+    "budget of 394,073 BDT. The supervisor signs the log each evening before handover. Spare",
+    "record_EQ-41185.pdf",
+    [
+     "record_EQ-31561.pptx",
+     "record_EQ-31278.pdf"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 460,946",
+    "record_EQ-31798.html",
+    [
+     "register_EQ-1644.csv",
+     "register_EQ-40044.xlsx"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 460,946 BDT. Spare parts are",
+    "record_EQ-31798.html",
+    [
+     "register_EQ-41714.xlsx",
+     "register_EQ-10196.xlsx"
+    ]
+   ],
+   [
+    8,
+    "has an annual maintenance budget of 460,946 BDT. Spare parts are kept in the",
+    "record_EQ-31798.html",
+    [
+     "record_EQ-31793.pdf",
+     "record_EQ-20491.pdf"
+    ]
+   ],
+   [
+    4,
+    "বীমাকৃত মূল্য 1,758,433 টাকা",
+    "record_EQ-11876.pdf",
+    [
+     "record_EQ-21233.pdf",
+     "record_EQ-41014_v2.pdf|record_EQ-41014.p"
+    ]
+   ],
+   [
+    4,
+    "এর চলার সময়সীমা 7,864",
+    "record_EQ-40365.docx",
+    [
+     "register_EQ-11148.xlsx",
+     "register_EQ-21215.xlsx"
+    ]
+   ],
+   [
+    99,
+    "7,864 ঘণ্টা । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক ।",
+    "record_EQ-40365.docx",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-40924.pptx"
+    ]
+   ],
+   [
+    5,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 446,233",
+    "record_EQ-32055.html",
+    [
+     "register_EQ-42018.xlsx",
+     "register_EQ-31318.xlsx"
+    ]
+   ],
+   [
+    6,
+    "value of 3,502,392 BDT.",
+    "record_EQ-1429.html",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    8,
+    "insured value of 3,502,392 BDT. Operators record the",
+    "record_EQ-1429.html",
+    [
+     "record_EQ-30097.md",
+     "record_EQ-32370.docx"
+    ]
+   ],
+   [
+    7,
+    "the Jashore site has an insured value of 3,502,392 BDT. Operators record the reading",
+    "record_EQ-1429.html",
+    [
+     "record_EQ-21447.pptx",
+     "record_EQ-32370.docx"
+    ]
+   ],
+   [
+    5,
+    "of 5,751,770 BDT. The",
+    "record_EQ-10427.docx",
+    [
+     "register_EQ-41051.xlsx",
+     "register_EQ-1147.xlsx"
+    ]
+   ],
+   [
+    5,
+    "Bogura site has an insured value of 5,751,770",
+    "record_EQ-10427.docx",
+    [
+     "register_EQ-31426.xlsx",
+     "record_EQ-20730.pptx"
+    ]
+   ],
+   [
+    6,
+    "budget of 808,608 BDT.",
+    "record_EQ-21332.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-11198.xlsx"
+    ]
+   ],
+   [
+    6,
+    "808,608 BDT. Visitors must wear helmets and stay",
+    "record_EQ-21332.pdf",
+    [
+     "record_EQ-30982.pptx",
+     "record_EQ-41186.pptx"
+    ]
+   ],
+   [
+    7,
+    "budget of 305,347 BDT.",
+    "record_EQ-11640.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-11828.csv"
+    ]
+   ],
+   [
+    7,
+    "site has an annual maintenance budget of 305,347",
+    "record_EQ-11640.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-31315.csv"
+    ]
+   ],
+   [
+    7,
+    "at the Rangpur site has an annual maintenance budget of 305,347 BDT. Operators record",
+    "record_EQ-11640.pdf",
+    [
+     "record_EQ-30385.docx|copy_of_record_EQ-3",
+     "record_EQ-21565.pdf"
+    ]
+   ],
+   [
+    6,
+    "323,831 BDT. Any damage",
+    "record_EQ-10649.docx",
+    [
+     "register_EQ-32318.csv",
+     "register_EQ-10823.csv"
+    ]
+   ],
+   [
+    5,
+    "323,831 BDT. Any damage must be photographed before",
+    "record_EQ-10649.docx",
+    [
+     "record_EQ-11753.pptx",
+     "record_EQ-31808.pptx"
+    ]
+   ],
+   [
+    5,
+    "বাজেট 506,386 টাকা ।",
+    "record_EQ-31520.docx",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-21388.html"
+    ]
+   ],
+   [
+    5,
+    "রক্ষণাবেক্ষণ বাজেট 213,484 টাকা",
+    "record_EQ-21258.pdf",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-21004.xlsx"
+    ]
+   ],
+   [
+    9,
+    "213,484 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা",
+    "record_EQ-21258.pdf",
+    [
+     "record_EQ-20238.pptx",
+     "record_EQ-42352.pptx"
+    ]
+   ],
+   [
+    4,
+    "730,610 টাকা । তত্ত্বাবধায়ক",
+    "record_EQ-41455.pptx",
+    [
+     "record_EQ-41630.pdf",
+     "record_EQ-31530.pdf"
+    ]
+   ],
+   [
+    7,
+    "4,472 hours. Spare parts",
+    "record_EQ-21202.pptx",
+    [
+     "record_EQ-41414.pdf",
+     "record_EQ-11887.docx"
+    ]
+   ],
+   [
+    7,
+    "site has a running hours limit of 4,472",
+    "record_EQ-21202.pptx",
+    [
+     "register_EQ-41258.xlsx",
+     "register_EQ-41859.xlsx"
+    ]
+   ],
+   [
+    7,
+    "রক্ষণাবেক্ষণ বাজেট 394,893 টাকা",
+    "record_EQ-21161.pdf",
+    [
+     "register_EQ-31393.csv",
+     "record_EQ-21388.html"
+    ]
+   ],
+   [
+    4,
+    "394,893 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে",
+    "record_EQ-21161.pdf",
+    [
+     "record_EQ-40815.pptx|copy_of_record_EQ-4",
+     "record_EQ-41500.pptx"
+    ]
+   ],
+   [
+    99,
+    "এর দৈনিক উৎপাদন 2,411",
+    "record_EQ-31974.md",
+    [
+     "record_EQ-41212.pdf",
+     "record_EQ-41790.md"
+    ]
+   ],
+   [
+    4,
+    "এর দৈনিক উৎপাদন 2,411 কেজি । দর্শনার্থীদের হেলমেট",
+    "record_EQ-31974.md",
+    [
+     "record_EQ-32385.docx",
+     "record_EQ-41681_v2.pptx|record_EQ-41681."
+    ]
+   ],
+   [
+    6,
+    "value of 4,407,973 BDT.",
+    "record_EQ-30300.md",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-40694.xlsx"
+    ]
+   ],
+   [
+    8,
+    "Rangpur site has an insured value of 4,407,973",
+    "record_EQ-30300.md",
+    [
+     "record_EQ-41823.pptx",
+     "record_EQ-41373.pdf"
+    ]
+   ],
+   [
+    9,
+    "4,407,973 BDT. Visitors must wear helmets and stay behind the yellow line. Any damage",
+    "record_EQ-30300.md",
+    [
+     "record_EQ-11052_v2.pptx|record_EQ-11052.",
+     "record_EQ-40989.pptx"
+    ]
+   ],
+   [
+    9,
+    "450,439 BDT. Spare parts",
+    "record_EQ-31800.docx",
+    [
+     "record_EQ-30197.pdf",
+     "record_EQ-31396.pdf"
+    ]
+   ],
+   [
+    9,
+    "of 450,439 BDT. Spare parts are kept in",
+    "record_EQ-31800.docx",
+    [
+     "record_EQ-30197.pdf",
+     "record_EQ-31396.pdf"
+    ]
+   ],
+   [
+    7,
+    "the Jashore site has an annual maintenance budget of 450,439 BDT. Spare parts are",
+    "record_EQ-31800.docx",
+    [
+     "record_EQ-21226.pdf",
+     "record_EQ-20945.docx"
+    ]
+   ],
+   [
+    7,
+    "6,675 kg. The supervisor",
+    "record_EQ-30138.pdf",
+    [
+     "bar_nolabels.png",
+     "record_EQ-21478.docx"
+    ]
+   ],
+   [
+    5,
+    "site has a daily output of 6,675 kg.",
+    "record_EQ-30138.pdf",
+    [
+     "register_EQ-20171.csv",
+     "record_EQ-1600.docx"
+    ]
+   ],
+   [
+    99,
+    "daily output of 6,675 kg. The supervisor signs the log each evening before handover.",
+    "record_EQ-30138.pdf",
+    [
+     "record_EQ-31561.pptx",
+     "record_EQ-1116.pptx"
+    ]
+   ],
+   [
+    8,
+    "limit of 8,029 hours.",
+    "record_EQ-11884.md",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-20085.csv"
+    ]
+   ],
+   [
+    7,
+    "running hours limit of 8,029 hours. Spare parts",
+    "record_EQ-11884.md",
+    [
+     "record_EQ-31437_v2.pdf|record_EQ-31437.p",
+     "record_EQ-1845.docx"
+    ]
+   ],
+   [
+    99,
+    "of 8,029 hours. Spare parts are kept in the locked cabinet beside the control",
+    "record_EQ-11884.md",
+    [
+     "record_EQ-20430.pptx",
+     "record_EQ-20858.pptx"
+    ]
+   ],
+   [
+    8,
+    "বাজেট 236,982 টাকা ।",
+    "record_EQ-10861.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-1482.pptx"
+    ]
+   ],
+   [
+    9,
+    "236,982 টাকা । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক ।",
+    "record_EQ-10861.pdf",
+    [
+     "record_EQ-21872.pptx",
+     "record_EQ-30883.pptx"
+    ]
+   ],
+   [
+    6,
+    "value of 8,883,392 BDT.",
+    "record_EQ-41031.pdf",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    8,
+    "8,883,392 BDT. Cleaning is carried out after the",
+    "record_EQ-41031.pdf",
+    [
+     "record_EQ-10392.pdf",
+     "record_EQ-40803.docx"
+    ]
+   ],
+   [
+    6,
+    "has an insured value of 8,883,392 BDT. Cleaning is carried out after the last",
+    "record_EQ-41031.pdf",
+    [
+     "record_EQ-20791.json",
+     "record_EQ-20863.pdf"
+    ]
+   ],
+   [
+    9,
+    "9,005 kg. Spare parts",
+    "record_EQ-20775.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-20543.md"
+    ]
+   ],
+   [
+    99,
+    "9,005 kg. Spare parts are kept in the",
+    "record_EQ-20775.pdf",
+    [
+     "record_EQ-20430.pptx",
+     "record_EQ-11667.pptx"
+    ]
+   ],
+   [
+    99,
+    "9,005 kg. Spare parts are kept in the locked cabinet beside the control room.",
+    "record_EQ-20775.pdf",
+    [
+     "record_EQ-11502.pptx",
+     "record_EQ-20430.pptx"
+    ]
+   ],
+   [
+    9,
+    "387,941 টাকা । প্রতিটি",
+    "record_EQ-40095.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-21841.pdf"
+    ]
+   ],
+   [
+    99,
+    "বাজেট 387,941 টাকা । প্রতিটি শিফটের শুরুতে অপারেটর",
+    "record_EQ-40095.pdf",
+    [
+     "record_EQ-40428.docx",
+     "record_EQ-11074.pdf"
+    ]
+   ],
+   [
+    99,
+    "387,941 টাকা । প্রতিটি শিফটের শুরুতে অপারেটর পাঠ লিপিবদ্ধ করেন । মেরামতের আগে ক্ষতির",
+    "record_EQ-40095.pdf",
+    [
+     "record_EQ-41091.pptx",
+     "record_EQ-30614.pptx"
+    ]
+   ],
+   [
+    5,
+    "456,057 টাকা । খুচরা",
+    "record_EQ-21763.docx",
+    [
+     "record_EQ-1507.docx",
+     "record_EQ-41407.pdf"
+    ]
+   ],
+   [
+    5,
+    "এর বার্ষিক রক্ষণাবেক্ষণ বাজেট 456,057 টাকা । খুচরা",
+    "record_EQ-21763.docx",
+    [
+     "record_EQ-21494.docx",
+     "record_EQ-41525.pdf"
+    ]
+   ],
+   [
+    4,
+    "এর বার্ষিক রক্ষণাবেক্ষণ বাজেট 456,057 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় ।",
+    "record_EQ-21763.docx",
+    [
+     "record_EQ-21494.docx",
+     "record_EQ-20829.pdf"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 407,560",
+    "record_EQ-30203.pdf",
+    [
+     "register_EQ-41217.xlsx",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    8,
+    "407,560 BDT. The supervisor signs the log each",
+    "record_EQ-30203.pdf",
+    [
+     "record_EQ-21206.pdf",
+     "record_EQ-31278.pdf"
+    ]
+   ],
+   [
+    8,
+    "of 407,560 BDT. The supervisor signs the log each evening before handover. Cleaning is",
+    "record_EQ-30203.pdf",
+    [
+     "record_EQ-1116.pptx",
+     "record_EQ-32128.pptx"
+    ]
+   ],
+   [
+    7,
+    "87,489 টাকা । মেরামতের",
+    "record_EQ-32185.html",
+    [
+     "record_EQ-30758.docx",
+     "record_EQ-40880.docx"
+    ]
+   ],
+   [
+    99,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 87,489 টাকা । মেরামতের আগে",
+    "record_EQ-32185.html",
+    [
+     "record_EQ-21388.html",
+     "record_EQ-10898_v2.pdf|record_EQ-10898.p"
+    ]
+   ],
+   [
+    99,
+    "বাজেট 87,489 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে । প্রতিটি শিফটের শুরুতে",
+    "record_EQ-32185.html",
+    [
+     "record_EQ-42212.pdf",
+     "record_EQ-21461.html"
+    ]
+   ],
+   [
+    6,
+    "বাজেট 45,896 টাকা ।",
+    "record_EQ-41581.pdf",
+    [
+     "record_EQ-41718.md",
+     "record_EQ-41749.pptx"
+    ]
+   ],
+   [
+    6,
+    "value of 7,044,437 BDT.",
+    "record_EQ-1838.json",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-41434.csv"
+    ]
+   ],
+   [
+    7,
+    "site has an insured value of 7,044,437 BDT.",
+    "record_EQ-1838.json",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    7,
+    "Sylhet site has an insured value of 7,044,437 BDT. notes 1: Cleaning is carried",
+    "record_EQ-1838.json",
+    [
+     "record_EQ-41559.pptx",
+     "record_EQ-21361.pdf"
+    ]
+   ],
+   [
+    6,
+    "of 5,618,032 BDT. Spare",
+    "record_EQ-40688.pdf",
+    [
+     "record_EQ-32271.docx",
+     "record_EQ-21767.pdf"
+    ]
+   ],
+   [
+    8,
+    "has an insured value of 5,618,032 BDT. Spare",
+    "record_EQ-40688.pdf",
+    [
+     "record_EQ-21271.pptx",
+     "register_EQ-32228.xlsx"
+    ]
+   ],
+   [
+    10,
+    "of 5,618,032 BDT. Spare parts are kept in the locked cabinet beside the control",
+    "record_EQ-40688.pdf",
+    [
+     "record_EQ-20430.pptx",
+     "record_EQ-11502.pptx"
+    ]
+   ],
+   [
+    8,
+    "output of 4,598 kg.",
+    "record_EQ-42107_v2.pdf",
+    [
+     "register_EQ-1298.xlsx",
+     "register_EQ-1498.xlsx"
+    ]
+   ],
+   [
+    99,
+    "output of 4,598 kg. Cleaning is carried out",
+    "record_EQ-42107_v2.pdf",
+    [
+     "record_EQ-20980.pdf",
+     "record_EQ-40704.pptx"
+    ]
+   ],
+   [
+    99,
+    "daily output of 4,598 kg. Cleaning is carried out after the last shift on",
+    "record_EQ-42107_v2.pdf",
+    [
+     "record_EQ-20505.docx",
+     "record_EQ-20980.pdf"
+    ]
+   ],
+   [
+    6,
+    "973,610 BDT. Spare parts",
+    "record_EQ-10336.docx",
+    [
+     "record_EQ-30197.pdf",
+     "register_EQ-41910.xlsx"
+    ]
+   ],
+   [
+    8,
+    "site has an annual maintenance budget of 973,610",
+    "record_EQ-10336.docx",
+    [
+     "register_EQ-21212.xlsx",
+     "register_EQ-21693.xlsx"
+    ]
+   ],
+   [
+    9,
+    "site has an annual maintenance budget of 973,610 BDT. Spare parts are kept in",
+    "record_EQ-10336.docx",
+    [
+     "register_EQ-21212.xlsx",
+     "register_EQ-41604.xlsx"
+    ]
+   ],
+   [
+    6,
+    "সময়সীমা 8,125 ঘণ্টা ।",
+    "record_EQ-30922.pdf",
+    [
+     "record_EQ-10665.pptx",
+     "register_EQ-21215.xlsx"
+    ]
+   ],
+   [
+    6,
+    "সময়সীমা 8,125 ঘণ্টা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-30922.pdf",
+    [
+     "record_EQ-21796.pptx",
+     "record_EQ-31893_v2.pptx|record_EQ-31893."
+    ]
+   ],
+   [
+    3,
+    "চলার সময়সীমা 8,125 ঘণ্টা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন । মেরামতের আগে",
+    "record_EQ-30922.pdf",
+    [
+     "record_EQ-21516.pptx",
+     "record_EQ-1782.pptx"
+    ]
+   ],
+   [
+    8,
+    "maintenance budget of 347,280",
+    "record_EQ-10623.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-31852.xlsx"
+    ]
+   ],
+   [
+    6,
+    "budget of 347,280 BDT. The supervisor signs the",
+    "record_EQ-10623.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    99,
+    "Barishal site has an annual maintenance budget of 347,280 BDT. The supervisor signs the",
+    "record_EQ-10623.pdf",
+    [
+     "record_EQ-21608.docx",
+     "record_EQ-20681.pptx"
+    ]
+   ],
+   [
+    5,
+    "output of 3,731 kg.",
+    "record_EQ-30261.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-31317.docx"
+    ]
+   ],
+   [
+    8,
+    "Barishal site has a daily output of 3,731",
+    "record_EQ-30261.pdf",
+    [
+     "record_EQ-20339.pptx",
+     "record_EQ-31869.pptx"
+    ]
+   ],
+   [
+    99,
+    "3,731 kg. Visitors must wear helmets and stay behind the yellow line. Operators record",
+    "record_EQ-30261.pdf",
+    [
+     "record_EQ-11052_v2.pptx|record_EQ-11052.",
+     "record_EQ-40989.pptx"
+    ]
+   ],
+   [
+    7,
+    "value of 2,071,535 BDT.",
+    "record_EQ-41546_v2.pptx",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-10758.csv"
+    ]
+   ],
+   [
+    3,
+    "has an insured value of 2,071,535 BDT. Spare",
+    "record_EQ-41546_v2.pptx",
+    [
+     "record_EQ-20073.md",
+     "record_EQ-21271.pptx"
+    ]
+   ],
+   [
+    6,
+    "value of 3,404,818 BDT.",
+    "record_EQ-41933.pdf",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-20618.xlsx"
+    ]
+   ],
+   [
+    7,
+    "3,404,818 BDT. Any damage must be photographed before",
+    "record_EQ-41933.pdf",
+    [
+     "record_EQ-10418.pptx|copy_of_record_EQ-1",
+     "record_EQ-41500.pptx"
+    ]
+   ],
+   [
+    10,
+    "Rangpur site has an insured value of 3,404,818 BDT. Any damage must be photographed",
+    "record_EQ-41933.pdf",
+    [
+     "record_EQ-31516.pptx",
+     "record_EQ-30082.pdf"
+    ]
+   ],
+   [
+    8,
+    "2,372 kg. Any damage",
+    "record_EQ-10873.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-31772.docx"
+    ]
+   ],
+   [
+    99,
+    "2,372 kg. Any damage must be photographed before",
+    "record_EQ-10873.pdf",
+    [
+     "record_EQ-42122.pptx",
+     "record_EQ-11753.pptx"
+    ]
+   ],
+   [
+    7,
+    "insured value of 1,517,764",
+    "record_EQ-10291.docx",
+    [
+     "record_EQ-21447.pptx",
+     "record_EQ-21271.pptx"
+    ]
+   ],
+   [
+    6,
+    "Rangpur site has an insured value of 1,517,764",
+    "record_EQ-10291.docx",
+    [
+     "record_EQ-11346.pptx",
+     "record_EQ-41823.pptx"
+    ]
+   ],
+   [
+    7,
+    "value of 1,620,479 BDT.",
+    "record_EQ-20284.html",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-41620.csv"
+    ]
+   ],
+   [
+    8,
+    "of 1,620,479 BDT. Operators record the reading at",
+    "record_EQ-20284.html",
+    [
+     "record_EQ-21843.docx",
+     "record_EQ-10698.json"
+    ]
+   ],
+   [
+    8,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 944,220",
+    "record_EQ-20938.docx",
+    [
+     "record_EQ-21459.pdf",
+     "register_EQ-42018.xlsx"
+    ]
+   ],
+   [
+    8,
+    "budget of 390,721 BDT.",
+    "record_EQ-40733.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-30621.xlsx"
+    ]
+   ],
+   [
+    10,
+    "an annual maintenance budget of 390,721 BDT. The",
+    "record_EQ-40733.pdf",
+    [
+     "register_EQ-31852.xlsx",
+     "register_EQ-41661.csv"
+    ]
+   ],
+   [
+    99,
+    "has an annual maintenance budget of 390,721 BDT. The supervisor signs the log each",
+    "record_EQ-40733.pdf",
+    [
+     "record_EQ-21206.pdf",
+     "record_EQ-31278.pdf"
+    ]
+   ],
+   [
+    10,
+    "3,721 kg. Spare parts",
+    "record_EQ-32079.docx",
+    [
+     "record_EQ-30321.pdf",
+     "record_EQ-31272.pptx"
+    ]
+   ],
+   [
+    10,
+    "3,721 kg. Spare parts are kept in the",
+    "record_EQ-32079.docx",
+    [
+     "record_EQ-21747.pptx",
+     "record_EQ-30321.pdf"
+    ]
+   ],
+   [
+    8,
+    "356,474 BDT. Any damage",
+    "record_EQ-10057.html",
+    [
+     "record_EQ-11197.docx",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    8,
+    "site has an annual maintenance budget of 356,474",
+    "record_EQ-10057.html",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-31315.csv"
+    ]
+   ],
+   [
+    10,
+    "maintenance budget of 356,474 BDT. Any damage must be photographed before repair begins. Cleaning",
+    "record_EQ-10057.html",
+    [
+     "record_EQ-31527.docx",
+     "record_EQ-31468.pdf"
+    ]
+   ],
+   [
+    7,
+    "daily output of 8,822",
+    "record_EQ-30534.json",
+    [
+     "register_EQ-40322.csv",
+     "register_EQ-40128.xlsx"
+    ]
+   ],
+   [
+    8,
+    "has a daily output of 8,822 kg. notes",
+    "record_EQ-30534.json",
+    [
+     "record_EQ-10002.pptx",
+     "record_EQ-31252.pptx"
+    ]
+   ],
+   [
+    4,
+    "রক্ষণাবেক্ষণ বাজেট 687,982 টাকা",
+    "record_EQ-41787.json",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-31788.csv"
+    ]
+   ],
+   [
+    4,
+    "1,755 hours. Visitors must",
+    "record_EQ-40292.pptx",
+    [
+     "record_EQ-21175.docx",
+     "record_EQ-1406.pdf"
+    ]
+   ],
+   [
+    9,
+    "site has a running hours limit of 1,755",
+    "record_EQ-40292.pptx",
+    [
+     "register_EQ-21215.xlsx",
+     "register_EQ-1712.xlsx"
+    ]
+   ],
+   [
+    4,
+    "2,404,787 BDT. Operators record",
+    "record_EQ-41464_v2.pdf",
+    [
+     "record_EQ-41522.pdf",
+     "record_EQ-21843.docx"
+    ]
+   ],
+   [
+    7,
+    "insured value of 2,404,787 BDT. Operators record the",
+    "record_EQ-41464_v2.pdf",
+    [
+     "register_EQ-41043.xlsx",
+     "register_EQ-10509.xlsx"
+    ]
+   ],
+   [
+    6,
+    "value of 5,414,423 BDT.",
+    "record_EQ-11233.pdf",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-41190.xlsx"
+    ]
+   ],
+   [
+    8,
+    "has an insured value of 5,414,423 BDT. Visitors",
+    "record_EQ-11233.pdf",
+    [
+     "register_EQ-32228.xlsx",
+     "register_EQ-21061.csv"
+    ]
+   ],
+   [
+    6,
+    "426,032 BDT. Visitors must",
+    "record_EQ-1829.html",
+    [
+     "record_EQ-42230.pptx",
+     "register_EQ-40694.xlsx"
+    ]
+   ],
+   [
+    4,
+    "426,032 BDT. Visitors must wear helmets and stay",
+    "record_EQ-1829.html",
+    [
+     "record_EQ-20196.pptx",
+     "record_EQ-21872.pptx"
+    ]
+   ],
+   [
+    8,
+    "at the Bogura site has an annual maintenance budget of 426,032 BDT. Visitors must",
+    "record_EQ-1829.html",
+    [
+     "record_EQ-32258.pdf",
+     "record_EQ-11551.pdf"
+    ]
+   ],
+   [
+    5,
+    "of 9,685,446 BDT. notes",
+    "record_EQ-41521.json",
+    [
+     "register_EQ-10196.xlsx",
+     "register_EQ-40694.xlsx"
+    ]
+   ],
+   [
+    8,
+    "Jashore site has an insured value of 9,685,446",
+    "record_EQ-41521.json",
+    [
+     "record_EQ-21447.pptx",
+     "record_EQ-41891.pptx"
+    ]
+   ],
+   [
+    8,
+    "site has an insured value of 9,685,446 BDT. notes 1: The supervisor signs the",
+    "record_EQ-41521.json",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    4,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 92,211",
+    "record_EQ-41398.docx",
+    [
+     "register_EQ-32126.xlsx",
+     "register_EQ-11828.csv"
+    ]
+   ],
+   [
+    10,
+    "92,211 টাকা । প্রতিটি শিফটের শুরুতে অপারেটর পাঠ",
+    "record_EQ-41398.docx",
+    [
+     "record_EQ-1223.pptx",
+     "record_EQ-30198.pptx"
+    ]
+   ],
+   [
+    4,
+    "874,355 টাকা । তত্ত্বাবধায়ক",
+    "record_EQ-41288.pdf",
+    [
+     "record_EQ-1253.pdf",
+     "record_EQ-20191.pdf"
+    ]
+   ],
+   [
+    4,
+    "874,355 টাকা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর",
+    "record_EQ-41288.pdf",
+    [
+     "record_EQ-31893_v2.pptx|record_EQ-31893.",
+     "record_EQ-1782.pptx"
+    ]
+   ],
+   [
+    3,
+    "8,835,023 টাকা । খুচরা",
+    "record_EQ-1591.pdf",
+    [
+     "record_EQ-21343_v2.pdf|record_EQ-21343.p",
+     "record_EQ-40823.json"
+    ]
+   ],
+   [
+    99,
+    "8,835,023 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-1591.pdf",
+    [
+     "record_EQ-20463.pptx",
+     "record_EQ-10807.pptx"
+    ]
+   ],
+   [
+    9,
+    "output of 3,208 kg.",
+    "record_EQ-20432.docx",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-30948.pptx"
+    ]
+   ],
+   [
+    9,
+    "3,208 kg. Visitors must wear helmets and stay",
+    "record_EQ-20432.docx",
+    [
+     "record_EQ-21102.pptx",
+     "record_EQ-30982.pptx"
+    ]
+   ],
+   [
+    5,
+    "Dinajpur site has a daily output of 3,208 kg. Visitors must wear helmets and",
+    "record_EQ-20432.docx",
+    [
+     "record_EQ-21840.md",
+     "record_EQ-21158_v2.docx|record_EQ-21158."
+    ]
+   ],
+   [
+    6,
+    "of 248,119 BDT. Any",
+    "record_EQ-31056.pdf",
+    [
+     "register_EQ-40319.xlsx",
+     "register_EQ-32318.csv"
+    ]
+   ],
+   [
+    6,
+    "248,119 BDT. Any damage must be photographed before",
+    "record_EQ-31056.pdf",
+    [
+     "record_EQ-11470.pptx",
+     "record_EQ-41500.pptx"
+    ]
+   ],
+   [
+    10,
+    "the Sylhet site has an annual maintenance budget of 248,119 BDT. Any damage must",
+    "record_EQ-31056.pdf",
+    [
+     "record_EQ-11227.pptx",
+     "record_EQ-21230.pptx"
+    ]
+   ],
+   [
+    6,
+    "value of 4,818,657 BDT.",
+    "record_EQ-1403.html",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-41061.xlsx"
+    ]
+   ],
+   [
+    7,
+    "4,818,657 BDT. Spare parts are kept in the",
+    "record_EQ-1403.html",
+    [
+     "record_EQ-31396.pdf",
+     "record_EQ-30197.pdf"
+    ]
+   ],
+   [
+    6,
+    "Cumilla site has an insured value of 4,818,657 BDT. Spare parts are kept in",
+    "record_EQ-1403.html",
+    [
+     "record_EQ-31584.pdf",
+     "record_EQ-21074.html"
+    ]
+   ],
+   [
+    8,
+    "output of 3,338 kg.",
+    "record_EQ-10504.pdf",
+    [
+     "record_EQ-30948.pptx",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    99,
+    "has a daily output of 3,338 kg. Visitors",
+    "record_EQ-10504.pdf",
+    [
+     "record_EQ-10115.pdf",
+     "record_EQ-21241.pdf"
+    ]
+   ],
+   [
+    99,
+    "3,338 kg. Visitors must wear helmets and stay behind the yellow line. Spare parts",
+    "record_EQ-10504.pdf",
+    [
+     "record_EQ-20438.pptx",
+     "record_EQ-31645_v2.pptx|record_EQ-31645."
+    ]
+   ],
+   [
+    4,
+    "9,513 kg. The supervisor",
+    "record_EQ-21478.docx",
+    [
+     "record_EQ-11313.docx",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    4,
+    "daily output of 9,513 kg. The supervisor signs",
+    "record_EQ-21478.docx",
+    [
+     "record_EQ-32314.docx",
+     "record_EQ-30713.docx"
+    ]
+   ],
+   [
+    7,
+    "output of 9,513 kg. The supervisor signs the log each evening before handover. Visitors",
+    "record_EQ-21478.docx",
+    [
+     "record_EQ-40986.docx",
+     "record_EQ-21853.pdf"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 199,729",
+    "record_EQ-31510.json",
+    [
+     "register_EQ-31225.csv",
+     "register_EQ-1029.xlsx"
+    ]
+   ],
+   [
+    7,
+    "site has an annual maintenance budget of 199,729",
+    "record_EQ-31510.json",
+    [
+     "register_EQ-21693.xlsx",
+     "register_EQ-21212.xlsx"
+    ]
+   ],
+   [
+    6,
+    "of 7,346,350 BDT. Any",
+    "record_EQ-30933.pdf",
+    [
+     "register_EQ-31773.xlsx",
+     "register_EQ-41865.xlsx"
+    ]
+   ],
+   [
+    7,
+    "value of 7,346,350 BDT. Any damage must be",
+    "record_EQ-30933.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    6,
+    "of 4,362,529 BDT. Spare",
+    "record_EQ-30088.pdf",
+    [
+     "record_EQ-31396.pdf",
+     "register_EQ-41829.xlsx"
+    ]
+   ],
+   [
+    9,
+    "value of 4,362,529 BDT. Spare parts are kept",
+    "record_EQ-30088.pdf",
+    [
+     "record_EQ-41430.pdf",
+     "record_EQ-31396.pdf"
+    ]
+   ],
+   [
+    99,
+    "the Jashore site has an insured value of 4,362,529 BDT. Spare parts are kept",
+    "record_EQ-30088.pdf",
+    [
+     "record_EQ-11279.docx",
+     "record_EQ-41458.pptx"
+    ]
+   ],
+   [
+    6,
+    "7,604,315 BDT. The supervisor",
+    "record_EQ-21825.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-41175_v2.docx"
+    ]
+   ],
+   [
+    5,
+    "Jashore site has an insured value of 7,604,315",
+    "record_EQ-21825.pdf",
+    [
+     "record_EQ-21447.pptx",
+     "record_EQ-41891.pptx"
+    ]
+   ],
+   [
+    4,
+    "the Jashore site has an insured value of 7,604,315 BDT. The supervisor signs the",
+    "record_EQ-21825.pdf",
+    [
+     "record_EQ-21447.pptx",
+     "record_EQ-40657.pptx"
+    ]
+   ],
+   [
+    6,
+    "790,909 BDT. notes 1:",
+    "record_EQ-11589.json",
+    [
+     "register_EQ-10196.xlsx",
+     "register_EQ-41661.csv"
+    ]
+   ],
+   [
+    7,
+    "has an annual maintenance budget of 790,909 BDT.",
+    "record_EQ-11589.json",
+    [
+     "record_EQ-11794.pdf",
+     "record_EQ-10660.docx"
+    ]
+   ],
+   [
+    7,
+    "value of 9,535,640 BDT.",
+    "record_EQ-40555.pdf",
+    [
+     "register_EQ-1638.csv",
+     "register_EQ-31644.xlsx"
+    ]
+   ],
+   [
+    6,
+    "insured value of 9,535,640 BDT. The supervisor signs",
+    "record_EQ-40555.pdf",
+    [
+     "record_EQ-31164_v2.docx|record_EQ-31164.",
+     "record_EQ-42213.pdf"
+    ]
+   ],
+   [
+    9,
+    "insured value of 9,535,640 BDT. The supervisor signs the log each evening before handover.",
+    "record_EQ-40555.pdf",
+    [
+     "record_EQ-42213.pdf",
+     "record_EQ-21149.html"
+    ]
+   ],
+   [
+    9,
+    "737,129 টাকা । প্রতিটি",
+    "record_EQ-42293.docx",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-31032.pdf"
+    ]
+   ],
+   [
+    3,
+    "বীমাকৃত মূল্য 737,129 টাকা । প্রতিটি শিফটের শুরুতে",
+    "record_EQ-42293.docx",
+    [
+     "record_EQ-21233.pdf",
+     "record_EQ-21881.pdf"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 875,933",
+    "record_EQ-40801.html",
+    [
+     "register_EQ-41053.xlsx",
+     "register_EQ-11833.csv"
+    ]
+   ],
+   [
+    6,
+    "budget of 875,933 BDT. The supervisor signs the",
+    "record_EQ-40801.html",
+    [
+     "record_EQ-10833.pdf",
+     "register_EQ-11833.csv"
+    ]
+   ],
+   [
+    99,
+    "Jashore site has an annual maintenance budget of 875,933 BDT. The supervisor signs the",
+    "record_EQ-40801.html",
+    [
+     "record_EQ-21037.docx",
+     "record_EQ-42248.pdf"
+    ]
+   ],
+   [
+    4,
+    "4,619,259 টাকা । দর্শনার্থীদের",
+    "record_EQ-41014_v2.pdf",
+    [
+     "register_EQ-40319.xlsx",
+     "record_EQ-41525.pdf"
+    ]
+   ],
+   [
+    99,
+    "4,619,259 টাকা । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন",
+    "record_EQ-41014_v2.pdf",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-40924.pptx"
+    ]
+   ],
+   [
+    7,
+    "3,479 hours. Cleaning is",
+    "record_EQ-41988.pptx",
+    [
+     "record_EQ-10949.pdf",
+     "record_EQ-31874.html"
+    ]
+   ],
+   [
+    9,
+    "running hours limit of 3,479 hours. Cleaning is",
+    "record_EQ-41988.pptx",
+    [
+     "record_EQ-10949.pdf",
+     "record_EQ-1355.docx"
+    ]
+   ],
+   [
+    8,
+    "8,580 hours. Visitors must",
+    "record_EQ-20927.docx",
+    [
+     "record_EQ-32343.pdf",
+     "record_EQ-20287.pdf"
+    ]
+   ],
+   [
+    99,
+    "of 8,580 hours. Visitors must wear helmets and",
+    "record_EQ-20927.docx",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-11811.pdf"
+    ]
+   ],
+   [
+    99,
+    "of 8,580 hours. Visitors must wear helmets and stay behind the yellow line. Spare",
+    "record_EQ-20927.docx",
+    [
+     "record_EQ-11052_v2.pptx|record_EQ-11052.",
+     "record_EQ-20438.pptx"
+    ]
+   ],
+   [
+    6,
+    "value of 4,517,192 BDT.",
+    "record_EQ-21605.pdf",
+    [
+     "register_EQ-41779.csv",
+     "register_EQ-41611.csv"
+    ]
+   ],
+   [
+    7,
+    "an insured value of 4,517,192 BDT. Any damage",
+    "record_EQ-21605.pdf",
+    [
+     "register_EQ-41779.csv",
+     "record_EQ-41811.html"
+    ]
+   ],
+   [
+    5,
+    "এর বীমাকৃত মূল্য 109,954",
+    "record_EQ-20593.pdf",
+    [
+     "register_EQ-11662.csv",
+     "record_EQ-41014_v2.pdf|record_EQ-41014.p"
+    ]
+   ],
+   [
+    9,
+    "চলার সময়সীমা 6,137 ঘণ্টা",
+    "record_EQ-50039.pdf",
+    [
+     "record_EQ-1631.html",
+     "record_EQ-41642.pptx"
+    ]
+   ],
+   [
+    5,
+    "সময়সীমা 6,137 ঘণ্টা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-50039.pdf",
+    [
+     "record_EQ-21796.pptx",
+     "record_EQ-31893_v2.pptx|record_EQ-31893."
+    ]
+   ],
+   [
+    6,
+    "insured value of 6,662,509",
+    "record_EQ-31432.docx",
+    [
+     "record_EQ-1614.pdf",
+     "register_EQ-11662.csv"
+    ]
+   ],
+   [
+    10,
+    "has an insured value of 6,662,509 BDT. Spare",
+    "record_EQ-31432.docx",
+    [
+     "record_EQ-21271.pptx",
+     "register_EQ-10509.xlsx"
+    ]
+   ],
+   [
+    99,
+    "of 6,662,509 BDT. Spare parts are kept in the locked cabinet beside the control",
+    "record_EQ-31432.docx",
+    [
+     "record_EQ-20430.pptx",
+     "record_EQ-11502.pptx"
+    ]
+   ],
+   [
+    4,
+    "3,482 ঘণ্টা । তত্ত্বাবধায়ক",
+    "record_EQ-41990.pptx",
+    [
+     "record_EQ-20472.pdf",
+     "record_EQ-41583.pdf"
+    ]
+   ],
+   [
+    4,
+    "সময়সীমা 3,482 ঘণ্টা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন । খুচরা যন্ত্রাংশ তালাবদ্ধ",
+    "record_EQ-41990.pptx",
+    [
+     "record_EQ-20463.pptx",
+     "record_EQ-31272.pptx"
+    ]
+   ],
+   [
+    6,
+    "147,953 BDT. Visitors must",
+    "record_EQ-30717.pptx",
+    [
+     "record_EQ-42230.pptx",
+     "record_EQ-41186.pptx"
+    ]
+   ],
+   [
+    7,
+    "an annual maintenance budget of 147,953 BDT. Visitors",
+    "record_EQ-30717.pptx",
+    [
+     "register_EQ-41053.xlsx",
+     "register_EQ-41865.xlsx"
+    ]
+   ],
+   [
+    10,
+    "an annual maintenance budget of 147,953 BDT. Visitors must wear helmets and stay behind",
+    "record_EQ-30717.pptx",
+    [
+     "record_EQ-41093.pdf",
+     "record_EQ-11101.md"
+    ]
+   ],
+   [
+    7,
+    "output of 6,418 kg.",
+    "record_EQ-41959_v2.pdf",
+    [
+     "register_EQ-1298.xlsx",
+     "register_EQ-40318.xlsx"
+    ]
+   ],
+   [
+    10,
+    "of 6,418 kg. Operators record the reading at",
+    "record_EQ-41959_v2.pdf",
+    [
+     "record_EQ-1401.pdf",
+     "record_EQ-1518.docx"
+    ]
+   ],
+   [
+    5,
+    "বাজেট 87,156 টাকা ।",
+    "record_EQ-31019.docx",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-21461.html"
+    ]
+   ],
+   [
+    5,
+    "87,156 টাকা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর",
+    "record_EQ-31019.docx",
+    [
+     "record_EQ-31893_v2.pptx|record_EQ-31893.",
+     "record_EQ-1782.pptx"
+    ]
+   ],
+   [
+    4,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 299,729",
+    "record_EQ-40554.pdf",
+    [
+     "register_EQ-32126.xlsx",
+     "register_EQ-1029.xlsx"
+    ]
+   ],
+   [
+    99,
+    "এর বার্ষিক রক্ষণাবেক্ষণ বাজেট 299,729 টাকা । মেরামতের",
+    "record_EQ-40554.pdf",
+    [
+     "record_EQ-21494.docx",
+     "record_EQ-21388.html"
+    ]
+   ],
+   [
+    99,
+    "এর বার্ষিক রক্ষণাবেক্ষণ বাজেট 299,729 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে ।",
+    "record_EQ-40554.pdf",
+    [
+     "record_EQ-42212.pdf",
+     "record_EQ-30909.md"
+    ]
+   ],
+   [
+    10,
+    "output of 6,876 kg.",
+    "record_EQ-20656.docx",
+    [
+     "register_EQ-1914.xlsx",
+     "register_EQ-1298.xlsx"
+    ]
+   ],
+   [
+    99,
+    "a daily output of 6,876 kg. Any damage",
+    "record_EQ-20656.docx",
+    [
+     "record_EQ-31869.pptx",
+     "record_EQ-11667.pptx"
+    ]
+   ],
+   [
+    4,
+    "সময়সীমা 1,485 TBH |",
+    "record_EQ-21499.pdf",
+    [
+     "record_EQ-41488.json|copy_of_record_EQ-4",
+     "record_EQ-42244.json"
+    ]
+   ],
+   [
+    9,
+    "insured value of 7,341,690",
+    "record_EQ-30160.pdf",
+    [
+     "record_EQ-20078.html",
+     "record_EQ-32370.docx"
+    ]
+   ],
+   [
+    7,
+    "insured value of 7,341,690 BDT. Operators record the",
+    "record_EQ-30160.pdf",
+    [
+     "register_EQ-41190.xlsx",
+     "record_EQ-30097.md"
+    ]
+   ],
+   [
+    7,
+    "চলার সময়সীমা 3,589 ঘণ্টা",
+    "record_EQ-1302.pdf",
+    [
+     "register_EQ-31985.xlsx",
+     "record_EQ-50035.json"
+    ]
+   ],
+   [
+    99,
+    "3,589 ঘণ্টা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন । মেরামতের আগে ক্ষতির ছবি",
+    "record_EQ-1302.pdf",
+    [
+     "record_EQ-1782.pptx",
+     "record_EQ-21516.pptx"
+    ]
+   ],
+   [
+    99,
+    "730,169 টাকা । notes",
+    "record_EQ-10938.json",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-42169.json"
+    ]
+   ],
+   [
+    7,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 730,169 টাকা । notes 1: দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক । notes",
+    "record_EQ-10938.json",
+    [
+     "record_EQ-21851.pdf",
+     "record_EQ-10930.pdf"
+    ]
+   ],
+   [
+    6,
+    "value of 4,335,388 BDT.",
+    "record_EQ-31998.json",
+    [
+     "register_EQ-41779.csv",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    7,
+    "4,335,388 BDT. notes 1: Any damage must be",
+    "record_EQ-31998.json",
+    [
+     "record_EQ-41803.pptx",
+     "record_EQ-41500.pptx"
+    ]
+   ],
+   [
+    7,
+    "এর বীমাকৃত মূল্য 5,460,979",
+    "record_EQ-10329.json",
+    [
+     "record_EQ-41945.pptx",
+     "record_EQ-41014_v2.pdf|record_EQ-41014.p"
+    ]
+   ],
+   [
+    8,
+    "বীমাকৃত মূল্য 5,460,979 টাকা । notes 1: মেরামতের",
+    "record_EQ-10329.json",
+    [
+     "record_EQ-11534.json",
+     "record_EQ-50021.pdf"
+    ]
+   ],
+   [
+    6,
+    "insured value of 2,248,618",
+    "record_EQ-20630.docx",
+    [
+     "record_EQ-41815_v2.pdf|record_EQ-41815.p",
+     "register_EQ-20248.xlsx"
+    ]
+   ],
+   [
+    8,
+    "site has an insured value of 2,248,618 BDT.",
+    "record_EQ-20630.docx",
+    [
+     "register_EQ-11662.csv",
+     "register_EQ-10902.xlsx"
+    ]
+   ],
+   [
+    9,
+    "Cumilla site has an insured value of 2,248,618 BDT. Operators record the reading at",
+    "record_EQ-20630.docx",
+    [
+     "record_EQ-40299.pptx",
+     "record_EQ-1954.pptx"
+    ]
+   ],
+   [
+    5,
+    "of 7,862 kg. Cleaning",
+    "record_EQ-1508.html",
+    [
+     "record_EQ-30102.json",
+     "record_EQ-20346.pdf"
+    ]
+   ],
+   [
+    5,
+    "has a daily output of 7,862 kg. Cleaning",
+    "record_EQ-1508.html",
+    [
+     "record_EQ-1761.docx",
+     "record_EQ-20760.pdf"
+    ]
+   ],
+   [
+    99,
+    "a daily output of 7,862 kg. Cleaning is carried out after the last shift",
+    "record_EQ-1508.html",
+    [
+     "record_EQ-20346.pdf",
+     "record_EQ-30717.pptx"
+    ]
+   ],
+   [
+    5,
+    "317,193 BDT. The supervisor",
+    "record_EQ-31370.pdf",
+    [
+     "record_EQ-31206.pptx",
+     "bar_bangla_labels.png"
+    ]
+   ],
+   [
+    10,
+    "an annual maintenance budget of 317,193 BDT. The",
+    "record_EQ-31370.pdf",
+    [
+     "register_EQ-31615.csv",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    10,
+    "Barishal site has an annual maintenance budget of 317,193 BDT. The supervisor signs the",
+    "record_EQ-31370.pdf",
+    [
+     "record_EQ-21608.docx",
+     "record_EQ-20681.pptx"
+    ]
+   ],
+   [
+    8,
+    "7,772 hours. Cleaning is",
+    "record_EQ-1868.pdf",
+    [
+     "record_EQ-21832.pdf",
+     "record_EQ-1477.pdf"
+    ]
+   ],
+   [
+    99,
+    "7,772 hours. Cleaning is carried out after the",
+    "record_EQ-1868.pdf",
+    [
+     "record_EQ-41366.pptx",
+     "record_EQ-42113.pptx"
+    ]
+   ],
+   [
+    4,
+    "দৈনিক উৎপাদন 2,584 কেজি",
+    "record_EQ-10415_v2.pdf",
+    [
+     "record_EQ-32184.pdf",
+     "record_EQ-21188.pdf"
+    ]
+   ],
+   [
+    5,
+    "এর দৈনিক উৎপাদন 2,584 কেজি । খুচরা যন্ত্রাংশ",
+    "record_EQ-10415_v2.pdf",
+    [
+     "record_EQ-20802.pdf",
+     "record_EQ-21182.pptx"
+    ]
+   ],
+   [
+    99,
+    "উৎপাদন 2,584 কেজি । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । মেরামতের আগে ক্ষতির",
+    "record_EQ-10415_v2.pdf",
+    [
+     "record_EQ-42352.pptx",
+     "record_EQ-41990.pptx"
+    ]
+   ],
+   [
+    7,
+    "hours limit of 1,455",
+    "record_EQ-40060.docx",
+    [
+     "record_EQ-1565.json",
+     "record_EQ-42125.html"
+    ]
+   ],
+   [
+    99,
+    "of 1,455 hours. Operators record the reading at",
+    "record_EQ-40060.docx",
+    [
+     "record_EQ-1565.json",
+     "record_EQ-40335.pdf"
+    ]
+   ],
+   [
+    9,
+    "846,788 টাকা । মেরামতের",
+    "record_EQ-20611.md",
+    [
+     "record_EQ-21461.html",
+     "record_EQ-41718.md"
+    ]
+   ],
+   [
+    9,
+    "বার্ষিক রক্ষণাবেক্ষণ বাজেট 846,788 টাকা । মেরামতের আগে",
+    "record_EQ-20611.md",
+    [
+     "record_EQ-10898_v2.pdf|record_EQ-10898.p",
+     "record_EQ-42212.pdf"
+    ]
+   ],
+   [
+    6,
+    "of 454,554 BDT. Cleaning",
+    "record_EQ-21432.html",
+    [
+     "register_EQ-41405.csv",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    7,
+    "site has an annual maintenance budget of 454,554",
+    "record_EQ-21432.html",
+    [
+     "register_EQ-42018.xlsx",
+     "register_EQ-31318.xlsx"
+    ]
+   ],
+   [
+    6,
+    "the Sylhet site has an annual maintenance budget of 454,554 BDT. Cleaning is carried",
+    "record_EQ-21432.html",
+    [
+     "record_EQ-30740.docx",
+     "record_EQ-42165.pptx"
+    ]
+   ],
+   [
+    4,
+    "49,252 টাকা । notes",
+    "record_EQ-1561.json",
+    [
+     "record_EQ-30532.json",
+     "record_EQ-20179.json"
+    ]
+   ],
+   [
+    5,
+    "এর বার্ষিক রক্ষণাবেক্ষণ বাজেট 49,252 টাকা । notes",
+    "record_EQ-1561.json",
+    [
+     "record_EQ-31142.pdf",
+     "record_EQ-41551.pdf"
+    ]
+   ],
+   [
+    6,
+    "959,554 BDT. The supervisor",
+    "record_EQ-42365.pdf",
+    [
+     "record_EQ-10957.docx",
+     "record_EQ-11302.html"
+    ]
+   ],
+   [
+    9,
+    "site has an annual maintenance budget of 959,554",
+    "record_EQ-42365.pdf",
+    [
+     "register_EQ-21212.xlsx",
+     "register_EQ-31318.xlsx"
+    ]
+   ],
+   [
+    99,
+    "annual maintenance budget of 959,554 BDT. The supervisor signs the log each evening before",
+    "record_EQ-42365.pdf",
+    [
+     "record_EQ-21206.pdf",
+     "record_EQ-11703.docx"
+    ]
+   ],
+   [
+    3,
+    "insured value of 7,466,915",
+    "record_EQ-40151.pdf",
+    [
+     "record_EQ-41014_v2.pdf|record_EQ-41014.p",
+     "record_EQ-41600.pptx"
+    ]
+   ],
+   [
+    9,
+    "an insured value of 7,466,915 BDT. Any damage",
+    "record_EQ-40151.pdf",
+    [
+     "record_EQ-11171.docx",
+     "record_EQ-30917.pdf"
+    ]
+   ],
+   [
+    9,
+    "budget of 182,244 BDT.",
+    "copy_of_record_EQ-21616.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 182,244 BDT. The supervisor signs",
+    "copy_of_record_EQ-21616.docx",
+    [
+     "register_EQ-10196.xlsx",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    9,
+    "of 182,244 BDT. The supervisor signs the log each evening before handover. Visitors must",
+    "copy_of_record_EQ-21616.docx",
+    [
+     "record_EQ-30334.pptx",
+     "record_EQ-32064.pptx"
+    ]
+   ],
+   [
+    7,
+    "69,141 BDT. Cleaning is",
+    "record_EQ-20755.pdf",
+    [
+     "record_EQ-1616.pdf",
+     "record_EQ-20842.docx"
+    ]
+   ],
+   [
+    8,
+    "an annual maintenance budget of 69,141 BDT. Cleaning",
+    "record_EQ-20755.pdf",
+    [
+     "register_EQ-10196.xlsx",
+     "register_EQ-41714.xlsx"
+    ]
+   ],
+   [
+    6,
+    "672,770 BDT. Visitors must",
+    "record_EQ-20185.docx",
+    [
+     "record_EQ-41186.pptx",
+     "record_EQ-42230.pptx"
+    ]
+   ],
+   [
+    7,
+    "annual maintenance budget of 672,770 BDT. Visitors must",
+    "record_EQ-20185.docx",
+    [
+     "register_EQ-40694.xlsx",
+     "register_EQ-32043.csv"
+    ]
+   ],
+   [
+    10,
+    "the Dinajpur site has an annual maintenance budget of 672,770 BDT. Visitors must wear",
+    "record_EQ-20185.docx",
+    [
+     "record_EQ-30474.docx",
+     "record_EQ-21187_v2.pdf|record_EQ-21187.p"
+    ]
+   ],
+   [
+    6,
+    "170,089 BDT. Cleaning is",
+    "record_EQ-41297.docx",
+    [
+     "record_EQ-1616.pdf",
+     "record_EQ-11743.pptx"
+    ]
+   ],
+   [
+    7,
+    "maintenance budget of 170,089 BDT. Cleaning is carried",
+    "record_EQ-41297.docx",
+    [
+     "register_EQ-20709.csv",
+     "register_EQ-21657.csv"
+    ]
+   ],
+   [
+    5,
+    "the Rangpur site has an annual maintenance budget of 170,089 BDT. Cleaning is carried",
+    "record_EQ-41297.docx",
+    [
+     "record_EQ-11874.pdf",
+     "record_EQ-11622.pdf"
+    ]
+   ],
+   [
+    6,
+    "of 6,472,368 BDT. Spare",
+    "record_EQ-50078.docx",
+    [
+     "record_EQ-21767.pdf",
+     "register_EQ-11847.csv"
+    ]
+   ],
+   [
+    7,
+    "has an insured value of 6,472,368 BDT. Spare",
+    "record_EQ-50078.docx",
+    [
+     "register_EQ-10902.xlsx",
+     "register_EQ-11292.xlsx"
+    ]
+   ],
+   [
+    8,
+    "9,389 কেজি । notes",
+    "record_EQ-21725.json",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-32268.json"
+    ]
+   ],
+   [
+    6,
+    "insured value of 997,790",
+    "record_EQ-40069.docx",
+    [
+     "register_EQ-40790.csv",
+     "record_EQ-31670.docx"
+    ]
+   ],
+   [
+    6,
+    "value of 997,790 BDT. Any damage must be",
+    "record_EQ-40069.docx",
+    [
+     "register_EQ-40790.csv",
+     "register_EQ-31867.csv"
+    ]
+   ],
+   [
+    4,
+    "an insured value of 997,790 BDT. Any damage must be photographed before repair begins.",
+    "record_EQ-40069.docx",
+    [
+     "record_EQ-11753.pptx",
+     "record_EQ-20509.pdf"
+    ]
+   ],
+   [
+    8,
+    "of 3,785,099 BDT. Cleaning",
+    "record_EQ-11197.docx",
+    [
+     "register_EQ-10525.xlsx",
+     "register_EQ-10196.xlsx"
+    ]
+   ],
+   [
+    2,
+    "insured value of 3,785,099 BDT. Cleaning is carried",
+    "record_EQ-11197.docx",
+    [
+     "record_EQ-20791.json",
+     "record_EQ-11197.docx"
+    ]
+   ],
+   [
+    6,
+    "budget of 681,020 BDT.",
+    "record_EQ-21528.pdf",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-10220.xlsx"
+    ]
+   ],
+   [
+    9,
+    "of 681,020 BDT. Operators record the reading at",
+    "record_EQ-21528.pdf",
+    [
+     "record_EQ-21843.docx",
+     "record_EQ-10698.json"
+    ]
+   ],
+   [
+    9,
+    "681,020 BDT. Operators record the reading at the start of every shift and report",
+    "record_EQ-21528.pdf",
+    [
+     "record_EQ-32145.pptx",
+     "record_EQ-31122.pptx"
+    ]
+   ],
+   [
+    3,
+    "insured value of 3,795,405",
+    "record_EQ-31687.pptx",
+    [
+     "register_EQ-40970.xlsx",
+     "record_EQ-30701.pptx"
+    ]
+   ],
+   [
+    8,
+    "value of 3,795,405 BDT. The supervisor signs the",
+    "record_EQ-31687.pptx",
+    [
+     "record_EQ-40933.pdf",
+     "register_EQ-31455.xlsx"
+    ]
+   ],
+   [
+    3,
+    "at the Mongla site has an insured value of 3,795,405 BDT. The supervisor signs",
+    "record_EQ-31687.pptx",
+    [
+     "record_EQ-30412.docx",
+     "record_EQ-41516.html"
+    ]
+   ],
+   [
+    99,
+    "এর বীমাকৃত মূল্য 198,771",
+    "record_EQ-21754.pptx",
+    [
+     "record_EQ-11876.pdf",
+     "register_EQ-41779.csv"
+    ]
+   ],
+   [
+    4,
+    "মূল্য 198,771 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে",
+    "record_EQ-21754.pptx",
+    [
+     "record_EQ-21277.docx",
+     "record_EQ-32221.pdf"
+    ]
+   ],
+   [
+    4,
+    "2,228 ঘণ্টা । মেরামতের",
+    "record_EQ-42153.md",
+    [
+     "register_EQ-21628.xlsx",
+     "register_EQ-1228.xlsx"
+    ]
+   ],
+   [
+    5,
+    "চলার সময়সীমা 2,228 ঘণ্টা । মেরামতের আগে ক্ষতির",
+    "record_EQ-42153.md",
+    [
+     "record_EQ-30347_v2.html|record_EQ-30347.",
+     "record_EQ-21259.pdf"
+    ]
+   ],
+   [
+    5,
+    "2,537 কেজি । খুচরা",
+    "record_EQ-10415.pdf",
+    [
+     "bar_bangla_labels.png",
+     "record_EQ-40377.docx"
+    ]
+   ],
+   [
+    5,
+    "উৎপাদন 2,537 কেজি । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে",
+    "record_EQ-10415.pdf",
+    [
+     "record_EQ-30654.pdf",
+     "record_EQ-42074.docx"
+    ]
+   ],
+   [
+    99,
+    "উৎপাদন 2,537 কেজি । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । মেরামতের আগে ক্ষতির",
+    "record_EQ-10415.pdf",
+    [
+     "record_EQ-42352.pptx",
+     "record_EQ-41990.pptx"
+    ]
+   ],
+   [
+    6,
+    "6,395 কেজি । খুচরা",
+    "record_EQ-40547.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-20692.xlsx"
+    ]
+   ],
+   [
+    99,
+    "6,395 কেজি । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-40547.docx",
+    [
+     "record_EQ-20463.pptx",
+     "record_EQ-10673.pptx"
+    ]
+   ],
+   [
+    9,
+    "5,066 kg. Visitors must",
+    "record_EQ-11380.docx",
+    [
+     "record_EQ-41186.pptx",
+     "record_EQ-40292.pptx"
+    ]
+   ],
+   [
+    9,
+    "of 5,066 kg. Visitors must wear helmets and",
+    "record_EQ-11380.docx",
+    [
+     "record_EQ-20196.pptx",
+     "record_EQ-31206.pptx"
+    ]
+   ],
+   [
+    8,
+    "budget of 404,711 BDT.",
+    "record_EQ-1850.docx",
+    [
+     "register_EQ-41492.xlsx",
+     "register_EQ-40211.xlsx"
+    ]
+   ],
+   [
+    6,
+    "has an annual maintenance budget of 404,711 BDT.",
+    "record_EQ-1850.docx",
+    [
+     "record_EQ-41718.md",
+     "record_EQ-41403.pdf"
+    ]
+   ],
+   [
+    99,
+    "of 404,711 BDT. Spare parts are kept in the locked cabinet beside the control",
+    "record_EQ-1850.docx",
+    [
+     "record_EQ-42142_v2.pptx|record_EQ-42142.",
+     "record_EQ-20430.pptx"
+    ]
+   ],
+   [
+    8,
+    "insured value of 3,342,984",
+    "record_EQ-21880.pdf",
+    [
+     "register_EQ-30946.xlsx",
+     "register_EQ-31492.xlsx"
+    ]
+   ],
+   [
+    9,
+    "value of 3,342,984 BDT. Operators record the reading",
+    "record_EQ-21880.pdf",
+    [
+     "record_EQ-10698.json",
+     "record_EQ-31021.json"
+    ]
+   ],
+   [
+    10,
+    "3,342,984 BDT. Operators record the reading at the start of every shift and report",
+    "record_EQ-21880.pdf",
+    [
+     "record_EQ-32145.pptx",
+     "record_EQ-31122.pptx"
+    ]
+   ],
+   [
+    4,
+    "রক্ষণাবেক্ষণ বাজেট 21,843 টাকা",
+    "record_EQ-40530.pptx",
+    [
+     "register_EQ-31318.xlsx",
+     "register_EQ-31393.csv"
+    ]
+   ],
+   [
+    99,
+    "বাজেট 21,843 টাকা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন । খুচরা যন্ত্রাংশ তালাবদ্ধ",
+    "record_EQ-40530.pptx",
+    [
+     "record_EQ-21343_v2.pdf|record_EQ-21343.p",
+     "record_EQ-20463.pptx"
+    ]
+   ],
+   [
+    9,
+    "budget of 444,033 BDT.",
+    "record_EQ-10061.docx",
+    [
+     "bar_bangla_labels.png",
+     "register_EQ-32043.csv"
+    ]
+   ],
+   [
+    9,
+    "has an annual maintenance budget of 444,033 BDT.",
+    "record_EQ-10061.docx",
+    [
+     "record_EQ-42333.html",
+     "register_EQ-41714.xlsx"
+    ]
+   ]
+  ]
+ },
+ "now": {
+  "result": {
+   "Bangla,  4 words": {
+    "n": 142,
+    "first": 1.0,
+    "in5": 1.0
+   },
+   "Bangla,  8 words": {
+    "n": 142,
+    "first": 0.993,
+    "in5": 1.0
+   },
+   "Bangla, 14 words": {
+    "n": 142,
+    "first": 0.901,
+    "in5": 0.993
+   },
+   "English,  4 words": {
+    "n": 158,
+    "first": 0.994,
+    "in5": 1.0
+   },
+   "English,  8 words": {
+    "n": 158,
+    "first": 0.987,
+    "in5": 1.0
+   },
+   "English, 14 words": {
+    "n": 158,
+    "first": 0.956,
+    "in5": 1.0
+   },
+   "all": {
+    "n": 900,
+    "first": 0.972,
+    "in5": 0.999
+   }
+  },
+  "not_first": [
+   [
+    2,
+    "4,277 hours. Visitors must wear helmets and stay behind the yellow line. Operators record",
+    "record_EQ-42218.pdf",
+    [
+     "record_EQ-11052_v2.pptx|record_EQ-11052.",
+     "record_EQ-42218.pdf"
+    ]
+   ],
+   [
+    4,
+    "4,993 kg. Spare parts are kept in the locked cabinet beside the control room.",
+    "record_EQ-31944_v2.pptx",
+    [
+     "record_EQ-11502.pptx",
+     "record_EQ-20430.pptx"
+    ]
+   ],
+   [
+    2,
+    "এর বীমাকৃত মূল্য 6,979,719 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে । দর্শনার্থীদের",
+    "record_EQ-41567.pdf",
+    [
+     "record_EQ-32186.md",
+     "record_EQ-41567.pdf"
+    ]
+   ],
+   [
+    8,
+    "6,688 কেজি । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন",
+    "record_EQ-41259.pdf",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-21796.pptx"
+    ]
+   ],
+   [
+    2,
+    "উৎপাদন 9,550 কেজি । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-30465.pptx",
+    [
+     "record_EQ-10033_v2.pdf|record_EQ-10033.p",
+     "record_EQ-30465.pptx"
+    ]
+   ],
+   [
+    2,
+    "of 4,119 kg. The supervisor signs the log each evening before handover. Operators record",
+    "record_EQ-41149.pdf",
+    [
+     "record_EQ-32345.pptx",
+     "record_EQ-41149.pdf"
+    ]
+   ],
+   [
+    2,
+    "daily output of 1,563",
+    "copy_of_record_EQ-40007.pdf",
+    [
+     "record_EQ-1563.pdf",
+     "record_EQ-40007.pdf|copy_of_record_EQ-40"
+    ]
+   ],
+   [
+    2,
+    "output of 1,563 kg. Any damage must be",
+    "copy_of_record_EQ-40007.pdf",
+    [
+     "record_EQ-1563.pdf",
+     "record_EQ-40007.pdf|copy_of_record_EQ-40"
+    ]
+   ],
+   [
+    3,
+    "রক্ষণাবেক্ষণ বাজেট 176,482 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে । খুচরা যন্ত্রাংশ",
+    "record_EQ-31104.docx",
+    [
+     "record_EQ-21448.docx",
+     "record_EQ-21461.html"
+    ]
+   ],
+   [
+    2,
+    "434,295 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-11621.pdf",
+    [
+     "record_EQ-20463.pptx",
+     "record_EQ-11621.pdf"
+    ]
+   ],
+   [
+    2,
+    "output of 4,063 kg. Spare parts are kept in the locked cabinet beside the",
+    "record_EQ-40223.pdf",
+    [
+     "record_EQ-40867.pdf",
+     "record_EQ-40223.pdf"
+    ]
+   ],
+   [
+    2,
+    "of 8,029 hours. Spare parts are kept in the locked cabinet beside the control",
+    "record_EQ-11884.md",
+    [
+     "record_EQ-20430.pptx",
+     "record_EQ-11884.md"
+    ]
+   ],
+   [
+    4,
+    "9,005 kg. Spare parts are kept in the locked cabinet beside the control room.",
+    "record_EQ-20775.pdf",
+    [
+     "record_EQ-11502.pptx",
+     "record_EQ-20430.pptx"
+    ]
+   ],
+   [
+    2,
+    "387,941 টাকা । প্রতিটি শিফটের শুরুতে অপারেটর পাঠ লিপিবদ্ধ করেন । মেরামতের আগে ক্ষতির",
+    "record_EQ-40095.pdf",
+    [
+     "record_EQ-41091.pptx",
+     "record_EQ-40095.pdf"
+    ]
+   ],
+   [
+    2,
+    "বাজেট 87,489 টাকা । মেরামতের আগে ক্ষতির ছবি তুলতে হবে । প্রতিটি শিফটের শুরুতে",
+    "record_EQ-32185.html",
+    [
+     "record_EQ-42212.pdf",
+     "record_EQ-32185.html"
+    ]
+   ],
+   [
+    2,
+    "site has a running hours limit of 1,755",
+    "record_EQ-40292.pptx",
+    [
+     "record_EQ-1755.docx",
+     "record_EQ-40292.pptx"
+    ]
+   ],
+   [
+    2,
+    "8,835,023 টাকা । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-1591.pdf",
+    [
+     "record_EQ-20463.pptx",
+     "record_EQ-1591.pdf"
+    ]
+   ],
+   [
+    2,
+    "3,338 kg. Visitors must wear helmets and stay behind the yellow line. Spare parts",
+    "record_EQ-10504.pdf",
+    [
+     "record_EQ-20438.pptx",
+     "record_EQ-10504.pdf"
+    ]
+   ],
+   [
+    2,
+    "4,619,259 টাকা । দর্শনার্থীদের হেলমেট পরা বাধ্যতামূলক । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন",
+    "record_EQ-41014_v2.pdf",
+    [
+     "record_EQ-30883.pptx",
+     "record_EQ-41014_v2.pdf"
+    ]
+   ],
+   [
+    2,
+    "of 8,580 hours. Visitors must wear helmets and stay behind the yellow line. Spare",
+    "record_EQ-20927.docx",
+    [
+     "record_EQ-11052_v2.pptx|record_EQ-11052.",
+     "record_EQ-20927.docx"
+    ]
+   ],
+   [
+    2,
+    "3,589 ঘণ্টা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন । মেরামতের আগে ক্ষতির ছবি",
+    "record_EQ-1302.pdf",
+    [
+     "record_EQ-1782.pptx",
+     "record_EQ-1302.pdf"
+    ]
+   ],
+   [
+    2,
+    "উৎপাদন 2,584 কেজি । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । মেরামতের আগে ক্ষতির",
+    "record_EQ-10415_v2.pdf",
+    [
+     "record_EQ-42352.pptx",
+     "record_EQ-10415_v2.pdf"
+    ]
+   ],
+   [
+    2,
+    "উৎপাদন 2,537 কেজি । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । মেরামতের আগে ক্ষতির",
+    "record_EQ-10415.pdf",
+    [
+     "record_EQ-42352.pptx",
+     "record_EQ-10415.pdf"
+    ]
+   ],
+   [
+    2,
+    "6,395 কেজি । খুচরা যন্ত্রাংশ তালাবদ্ধ আলমারিতে রাখা হয় । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায়",
+    "record_EQ-40547.docx",
+    [
+     "record_EQ-20463.pptx",
+     "record_EQ-40547.docx"
+    ]
+   ],
+   [
+    3,
+    "বাজেট 21,843 টাকা । তত্ত্বাবধায়ক প্রতিদিন সন্ধ্যায় খাতায় স্বাক্ষর করেন । খুচরা যন্ত্রাংশ তালাবদ্ধ",
+    "record_EQ-40530.pptx",
+    [
+     "record_EQ-21843.docx",
+     "record_EQ-21343_v2.pdf|record_EQ-21343.p"
+    ]
+   ]
+  ]
+ }
+}

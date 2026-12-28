@@ -1,0 +1,51 @@
+{
+ "label": "final",
+ "importing": false,
+ "documents": 10090,
+ "tables": 575,
+ "values": [
+  "24151846"
+ ],
+ "ms": {
+  "sum over all files": {
+   "n": 25,
+   "p50": 45.6,
+   "p95": 105.6,
+   "max": 132.4
+  },
+  "largest, by group": {
+   "n": 25,
+   "p50": 63.2,
+   "p95": 167.3,
+   "max": 168.6
+  },
+  "contents": {
+   "n": 25,
+   "p50": 16.1,
+   "p95": 66.0,
+   "max": 112.5
+  },
+  "contents of one collection": {
+   "n": 25,
+   "p50": 4.8,
+   "p95": 11.4,
+   "max": 14.4
+  },
+  "contents of a document": {
+   "n": 25,
+   "p50": 18.8,
+   "p95": 40.2,
+   "max": 64.3
+  }
+ },
+ "largest_answer_bytes": {
+  "sum over all files": 1382,
+  "largest, by group": 6322,
+  "contents": 2770,
+  "contents of one collection": 4338,
+  "contents of a document": 1134
+ },
+ "errors": 0,
+ "examples": [],
+ "imported_meanwhile": 0
+}

@@ -1,0 +1,65 @@
+{
+ "files": 1000,
+ "states": {
+  "active": 1000
+ },
+ "accounted": true,
+ "seconds": 3561,
+ "files_per_hour": 1011,
+ "killed": {
+  "at_active": 300,
+  "at_s": 1525,
+  "states": {
+   "active": 300,
+   "extracted": 685,
+   "uploaded": 15
+  }
+ },
+ "active_docs": 1000,
+ "seconds_to_active": {
+  "20": 98,
+  "100": 543,
+  "250": 1339,
+  "500": 2070,
+  "750": 2703,
+  "1000": 3561
+ },
+ "docs_with_two_active": 0,
+ "versions": 1000,
+ "duplicate_versions": 0,
+ "chunks": 1122,
+ "index_entries": 1122,
+ "index_matches": true,
+ "chunks_without_index_id": 0,
+ "links": {
+  "similar": 19400,
+  "shares_codes": 178,
+  "near_duplicate": 153,
+  "duplicate": 18,
+  "references": 29,
+  "changed_value": 27,
+  "version_of": 27
+ },
+ "extract_s": {
+  "p50": 1.53,
+  "p95": 9.68,
+  "max": 13.21
+ },
+ "index_bytes": {
+  "ragflow_a5dc": 24077398,
+  "ragflow_a2d7": 580,
+  "ragflow_8d29": 580
+ },
+ "problems": [],
+ "extract_mean_s_by_format": {
+  ".csv": 0.72,
+  ".docx": 0.77,
+  ".html": 1.16,
+  ".json": 0.7,
+  ".md": 0.74,
+  ".pdf": 5.38,
+  ".pptx": 1.31,
+  ".xlsx": 2.11
+ },
+ "pass": true
+}

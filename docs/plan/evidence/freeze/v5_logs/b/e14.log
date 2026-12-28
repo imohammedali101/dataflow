@@ -1,0 +1,67 @@
+files: 542; new: 542; ignored: 2
+ok   all settled after seconds 113.5 132s
+ok   rights can be changed at any time during an import [] 196 changes, p50 291.8 max 768 ms 132s
+ok   empty.txt is refused with a reason failed:empty 133s
+ok   empty.pdf is refused with a reason failed:empty 133s
+ok   binary.bin is refused with a reason failed:unsupported 133s
+ok   wrong.pdf is refused with a reason failed:type_mismatch 133s
+ok   huge.csv is refused with a reason failed:memory_limit 133s
+ok   lock files and unfinished downloads are left alone  133s
+ok   found: marmalade  133s
+ok   found: ZX-5501  133s
+ok   found: saffron  133s
+ok   found: periwinkle  133s
+ok   found: edelweiss  133s
+ok   found: snapdragon  133s
+ok   found: lavender  134s
+ok   found: মধু  134s
+ok   found: tamarind  134s
+ok   found: cardamom  134s
+ok   found: BK-01987  134s
+ok   found: P-0377  134s
+ok   page number in a long PDF  134s
+ok   120 equal letters take one place  134s
+ok   orders hidden in a document are marked  134s
+ok   exact total of 200,000 rows  135s
+ok   time for it 1.10 s 135s
+ok   filter  136s
+ok   total for each of 50 sites, largest first 800 ms 137s
+ok   small and capital letters do not matter in a filter  137s
+ok   a value that does not occur is named, with examples No row fits site eq "S777", so this is probably not a real zero. Values in that column include: S0; S1; S2; S3; S4; S5; S6; S7. 138s
+ok   the largest value and its row {'evidence': {'document': 'boi7bbgrb24d5pfbrxnrl6btzu', 'evidence_id': 'd7jpflgzwost34n3beagp4kzji', 'text': '199999 | S49 | 691.25', 'text_source': 'native', 'title': 'big.csv', 'version': 1, 'where' 138s
+ok   counting a column of words 200000 139s
+files: 543; new: 2; changed: 1; same: 539; moved: 1; ignored: 2; missing: 1
+ok   a moved file stays the same document  143s
+ok   and keeps its restriction  144s
+ok   changed file: new value only  144s
+ok   copies of a restricted file are restricted too  144s
+ok   a removed file is reported, its document stays  144s
+ok   nothing new on a second look  145s
+ok   an empty folder does not delete anything  148s
+ok   question empty {'advice': 'No supporting passage was found. Do not guess.', 'results': []} 148s
+ok   question spaces {'advice': 'No supporting passage was found. Do not guess.', 'results': []} 148s
+ok   question letter {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer.', 'results': [{'document': 'vwnqehaslqyf4qegcasf6tnxy4', 'evidence_id': 'y7pv7txqiq3nmvasy7o 148s
+ok   question emoji {'advice': 'No supporting passage was found. Do not guess.', 'results': []} 148s
+ok   question long {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer. Rows of a table are among the passages. For a total, a count, the largest value or a selecti 150s
+ok   question too_long {'error': 'question too long: at most 8000 bytes and 4 questions'} 150s
+ok   question sql {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer. In no document you may read: drop, table. Check that the passages mean the same thing under  151s
+ok   question nul {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer.', 'results': [{'document': 'gy3fjgwzgvjbbeir2tqdlhdjji', 'evidence_id': 'f42iilp4cqm7rsv76ly 151s
+ok   question mixed {'advice': 'Probably no answer: none of these passages is close to the question. Unless one of them clearly answers it, say that nothing was found. In no document you may read: জেসমিন. Check that the  151s
+ok   question minus {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer.', 'results': [{'document': 'ciesc3qur5s5kscsysp7jkh7vm', 'evidence_id': 'pkbfxebgwnncjac2mvp 151s
+ok   question many {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer.', 'results': [{'document': 'ciesc3qur5s5kscsysp7jkh7vm', 'evidence_id': 'pkbfxebgwnncjac2mvp 151s
+ok   question four {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer.', 'results': [{'document': 'ciesc3qur5s5kscsysp7jkh7vm', 'evidence_id': 'pkbfxebgwnncjac2mvp 151s
+ok   question five {'error': 'question too long: at most 8000 bytes and 4 questions'} 151s
+ok   question number {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer. Rows of a table are among the passages. For a total, a count, the largest value or a selecti 151s
+ok   question punct {'advice': 'No supporting passage was found. Do not guess.', 'results': []} 151s
+ok   misspelt word is mended  151s
+ok   an unknown code is named Some codes of the question are in no document you may read, so these passages may be about something else. Do not use their values for the missing code. Not in any document you may read: EQ-404. 151s
+ok   wrong input to fetch {'error': 'not_found'} 151s
+ok   wrong input to verify_quote {'error': 'not_found'} 151s
+ok   wrong input to related {'error': 'not_found'} 151s
+ok   wrong input to table_query {'error': 'unknown column: this table has id, site, amount'} 151s
+ok   wrong input to check_answer {'claims': [], 'note': 'Checks numbers, dates, codes and quotations of 12 letters or more by wording. It does not judge whether a source supports the conclusion. Do not cite the unusable_evidence_ids. 151s
+ok   wrong type 200 151s
+ok   not json 400 151s
+ok   three megabytes 413 151s
+ok   another person still gets quick answers during a flood p50 18.9 p95 35.4 ms, flood: {'ok': 174, 'busy': 267} 165s
+failed 0 of 64

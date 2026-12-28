@@ -1,0 +1,110 @@
+{
+ "label": "final",
+ "seed": 5,
+ "documents": 62,
+ "planted_found": {
+  "version": "4/4",
+  "references": "21/21",
+  "duplicate": "1/1",
+  "joins_table": "1/1",
+  "conflict": "3/3",
+  "translation (named as such)": "3/3"
+ },
+ "named_and_true": {
+  "changed_value": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  },
+  "conflicts_with": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  },
+  "duplicate": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "joins_table": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "references": {
+   "named": 27,
+   "true": 27,
+   "share": 1.0
+  },
+  "shares_codes": {
+   "named": 46,
+   "true": 46,
+   "share": 1.0
+  },
+  "similar": {
+   "named": 62,
+   "true": 59,
+   "share": 0.95
+  },
+  "translation_of": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  },
+  "version_of": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  }
+ },
+ "newer_right": "4/4",
+ "newer_wrong": 0,
+ "related_ms": {
+  "p50": 4.7,
+  "p95": 7.3
+ },
+ "wrong": [
+  [
+   "similar",
+   "survey Satkhira guard post.docx",
+   "safety walk Satkhira.docx",
+   {
+    "similarity": 0.764,
+    "words_in_common": [
+     "camera",
+     "guard",
+     "post",
+     "has"
+    ]
+   }
+  ],
+  [
+   "similar",
+   "survey Tangail water tank.docx",
+   "safety walk Tangail.docx",
+   {
+    "similarity": 0.732,
+    "words_in_common": [
+     "sensor",
+     "tank",
+     "water",
+     "has"
+    ]
+   }
+  ],
+  [
+   "similar",
+   "survey Pabna loading dock.docx",
+   "safety walk Pabna.docx",
+   {
+    "similarity": 0.745,
+    "words_in_common": [
+     "অংশ",
+     "আছে",
+     "ওঠানো",
+     "কারখানা"
+    ]
+   }
+  ]
+ ]
+}

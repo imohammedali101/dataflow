@@ -1,0 +1,15 @@
+ready after 10 s, run 289123
+209s {'actions': 100, 'requests': 35502, 'looks': 200, 'old tokens tried': 2} wrong 0
+late, not a leak: undelete list r289123_3 too many set() missing {'e24_24.txt'}
+398s {'actions': 200, 'requests': 78124, 'looks': 400, 'old tokens tried': 5, 'shown a moment late': 1} wrong 0
+632s {'actions': 300, 'requests': 123791, 'looks': 600, 'old tokens tried': 6, 'shown a moment late': 1} wrong 0
+late, not a leak: undelete list r289123_3 too many set() missing {'e24_27.txt'}
+854s {'actions': 400, 'requests': 174142, 'looks': 800, 'old tokens tried': 7, 'shown a moment late': 2} wrong 0
+part 1: {'actions': 430, 'requests': 187283, 'looks': 860, 'old tokens tried': 7, 'shown a moment late': 2} {'allow': 70, 'token': 7, 'restrict': 31, 'delete': 22, 'unrestrict': 31, 'user-off': 8, 'undelete': 15, 'deny': 40, 'user-on': 24, 'restart': 13, 'member': 51, 'revoke': 34, 'version': 13, 'undeny': 31, 'isolate': 11, 'rejoin': 11, 'member-remove': 18} on average 14% of the documents were readable locked: None
+Exception ignored while finalizing file <_io.TextIOWrapper name=5 encoding='utf-8'>:
+Traceback (most recent call last):
+  File "C:\Users\<user>\Desktop\projects\dataflow\system\tests\e24_referee.py", line 278, in __call__
+    except (AssertionError,OSError): s.p=None; time.sleep(.2) # the program was killed; every action here may be done twice
+OSError: [Errno 22] Invalid argument
+part 2: {'requests': 79267, 'refused or error': 20705, 'answers with documents': 15292, 'changes of rights': 8113, 'files imported': 1560, 'kills': 15, 'no connection': 639, 'maps': 26426} 19.2 changes/s, 188 requests/s, p50 22.9 p95 129.4 p99 207.7 ms locked: None
+wrong: 0

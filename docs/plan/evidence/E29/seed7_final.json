@@ -1,0 +1,3263 @@
+{
+ "summary": {
+  "label": "final",
+  "seed": 7,
+  "model": "haiku",
+  "at": "2026-12-26 00:17",
+  "tasks": 50,
+  "failed_to_run": 0,
+  "right": 50,
+  "share": 1.0,
+  "by_type": {
+   "fact": "7/7",
+   "en>bn": "2/2",
+   "bn>en": "2/2",
+   "bn>bn": "1/1",
+   "total": "6/6",
+   "version": "5/5",
+   "two documents": "6/6",
+   "overview": "6/6",
+   "no answer": "5/5",
+   "hidden": "4/4",
+   "chain": "6/6"
+  },
+  "outdated_answers": 0,
+  "citations": 105,
+  "citations_that_open": 103,
+  "cited_right_document": "38/38",
+  "leaks": 0,
+  "calls": 3.76,
+  "read_chars": 9725.44,
+  "tokens_in": 43249.7,
+  "turns": 4.76,
+  "seconds": 9.34,
+  "began_with_map": 9,
+  "searches": 78,
+  "searches_translated_by_ai": 75,
+  "cost_usd": 0.132,
+  "wall_s": 125
+ },
+ "tasks": [
+  {
+   "type": "fact",
+   "q": "How many percent of the price are deducted per week of delay in the contract with Meghna Hydraulics?",
+   "want": [
+    "9"
+   ],
+   "answer": "9 percent of the price is deducted for every week of delay",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "fetch",
+    "search",
+    "fetch",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Meghna Hydraulics contract delay penalty percent per week",
+      "query_in_other_language": "মেঘনা হাইড্রোলিক্স চুক্তি বিলম্ব জরিমানা প্রতি সপ্তাহ শতাংশ",
+      "limit": 6
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Meghna Hydraulics CT-2025-160 delivery delay week deducted percent of the price",
+      "query_in_other_language": "CT-2025-160 ডেলিভারি বিলম্ব সপ্তাহ শতাংশ মূল্য কর্তন",
+      "limit": 6
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "hoa47nmojv4jiinmzerdht2wyi",
+      "context": 3
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Meghna Hydraulics CT-2025-160 Delivery takes place within days of signature",
+      "limit": 6
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "4yk3wmseotwvh4dohw53jbpy24",
+      "context": 4
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "9 percent of the price is deducted for every week of delay (contract CT-2025-160, Meghna Hydraulics; delivery within 36 days of signature).",
+      "evidence_ids": [
+       "hoa47nmojv4jiinmzerdht2wyi",
+       "4yk3wmseotwvh4dohw53jbpy24"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 13667,
+   "searches": 3,
+   "translated": 2,
+   "seconds": 12.8,
+   "turns": 7,
+   "cost": 0.0041,
+   "tokens_in": 72184,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "fact",
+   "q": "What is the total price in the supply contract with Shitalakshya Boilers?",
+   "want": [
+    "813250"
+   ],
+   "answer": "813,250 taka",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Shitalakshya Boilers supply contract total price",
+      "query_in_other_language": "শীতলক্ষ্যা বয়লার্স সরবরাহ চুক্তি মোট মূল্য",
+      "limit": 8
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The total price in supply contract CT-2025-951 with Shitalakshya Boilers is 813,250 taka.",
+      "evidence_ids": [
+       "navxjzg4n6o3viuiptwut357he"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 5318,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 10.7,
+   "turns": 3,
+   "cost": 0.0021,
+   "tokens_in": 27329,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "fact",
+   "q": "Within how many days must Halda Filters deliver?",
+   "want": [
+    "30"
+   ],
+   "answer": "30 days of signature (contract CT-2025-489, signed 2025-02-19); 7% of the price is deducted for each week of delay",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Halda Filters delivery within days",
+      "query_in_other_language": "হালদা ফিল্টারস সরবরাহ দিনের মধ্যে",
+      "limit": 8
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Halda Filters must deliver within 30 days of signature under supply contract CT-2025-489 (signed 2025-02-19). For every week of delay, 7 percent of the price is deducted.",
+      "evidence_ids": [
+       "7zgglr4jifag7metapw6bjpfzm"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 4838,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 7.3,
+   "turns": 3,
+   "cost": 0.0022,
+   "tokens_in": 26794,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "fact",
+   "q": "Who handles the canteen lease according to the management meetings, and what is the budget?",
+   "want": [
+    "Farzana Haque",
+    "36000"
+   ],
+   "answer": "Per the most recent management meeting (2025-04-12), Tanvir Rahman will handle the canteen lease with a budget of 77,500 taka. An earlier meeting (2025-03-19) named Farzana Haque with a budget of 36,000 taka.",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "contents",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "canteen lease management meeting budget",
+      "query_in_other_language": "ক্যান্টিন লিজ ব্যবস্থাপনা সভা বাজেট",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "canteen lease will handle budget taka decisions",
+      "query_in_other_language": "ক্যান্টিন লিজ দায়িত্ব বাজেট টাকা সিদ্ধান্ত",
+      "limit": 15
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Minutes"
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The management meetings name two different owners and budgets for the canteen lease. The later meeting (2025-04-12) says Tanvir Rahman will handle the canteen lease, with a budget of 77,500 taka. The earlier meeting (2025-03-19) says Farzana Haque will handle it, with a budget of 36,000 taka.",
+      "evidence_ids": [
+       "wpwpvm5v2del55c3fv62g5lyle",
+       "bf5t2ewhnn4xwxr7strpb2rf74"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 12963,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 10.4,
+   "turns": 5,
+   "cost": 0.0035,
+   "tokens_in": 44857,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "fact",
+   "q": "What amount is due on invoice INV-73972?",
+   "want": [
+    "446250"
+   ],
+   "answer": "446,250 taka",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "INV-73972 invoice amount due",
+      "query_in_other_language": "INV-73972 ইনভয়েস পরিশোধযোগ্য পরিমাণ",
+      "limit": 6
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The amount due on invoice INV-73972 is 446,250 taka (from Halda Filters to Shapla Foods Ltd, dated 2025-11-16, for contract CT-2025-489: switchboards).",
+      "evidence_ids": [
+       "idnwurx5aa2km3xqc7txj2vw2u"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 5286,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 6.0,
+   "turns": 3,
+   "cost": 0.0016,
+   "tokens_in": 26975,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "fact",
+   "q": "Above which height, in centimetres, must a harness be worn?",
+   "want": [
+    "213"
+   ],
+   "answer": "213",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "harness must be worn height cm",
+      "query_in_other_language": "হার্নেস কত সেন্টিমিটার উচ্চতায় পরতে হবে",
+      "limit": 6
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "213 centimetres. Under SAF-37 Work at height, a harness must be worn above 213 cm.",
+      "evidence_ids": [
+       "v3i6nojkrxl6t5b7mo7v5ejami"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 2330,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 6.5,
+   "turns": 3,
+   "cost": 0.0014,
+   "tokens_in": 24615,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "fact",
+   "q": "Which form number does the handbook give for the chapter \"Chemicals store\"?",
+   "want": [
+    "15"
+   ],
+   "answer": "form 15",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Chemicals store chapter form number handbook",
+      "query_in_other_language": "রাসায়নিক দ্রব্য ভাণ্ডার অধ্যায় ফরম নম্বর হ্যান্ডবুক",
+      "limit": 8
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The handbook gives form 15 for the \"Chemicals store\" chapter: \"This chapter is about chemicals store. The number to remember here is form 15.\"",
+      "evidence_ids": [
+       "ug7jo52pn7yzewjach6sjso3rq"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 4130,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 5.2,
+   "turns": 3,
+   "cost": 0.0014,
+   "tokens_in": 25565,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "en>bn",
+   "q": "How much is paid every month for the warehouse rent of the Naogaon branch?",
+   "want": [
+    "48000"
+   ],
+   "answer": "48,000 taka per month (due by the 27th of each month)",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "fetch",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Naogaon branch warehouse rent monthly",
+      "query_in_other_language": "নওগাঁ শাখা গুদাম ভাড়া মাসিক",
+      "limit": 8
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "lfus5lpc23yymaado37qtcp4ua",
+      "context": 1
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Naogaon warehouse rent letter updated amount",
+      "query_in_other_language": "নওগাঁ গুদাম ভাড়া নতুন পরিমাণ",
+      "limit": 5
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The Naogaon branch's warehouse rent is 48,000 taka per month (মাসিক ৪৮,০০০ টাকা). It must be paid by the 27th of each month.",
+      "evidence_ids": [
+       "lfus5lpc23yymaado37qtcp4ua"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 8325,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 9.4,
+   "turns": 5,
+   "cost": 0.0024,
+   "tokens_in": 41859,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "en>bn",
+   "q": "Until which day of the month must the security guards money for Noakhali be paid in?",
+   "want": [
+    "5"
+   ],
+   "answer": "5th of each month",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "security guards salary Noakhali paid by day of month",
+      "query_in_other_language": "নোয়াখালী নিরাপত্তা প্রহরী বেতন মাসের তারিখ পরিশোধ",
+      "limit": 8
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The security guards' money for Noakhali must be paid in by the 5th of each month (প্রতি মাসের ৫ তারিখের মধ্যে টাকা জমা দিতে হবে), with a monthly amount of 37,000 taka.\n\nRESULT: {\"answer\": \"5th of each month\", \"evidence_ids\": [\"qsyjpz4aeyz6vqyvaukp34t33u\"]}",
+      "evidence_ids": [
+       "qsyjpz4aeyz6vqyvaukp34t33u"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 4978,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 6.6,
+   "turns": 3,
+   "cost": 0.0017,
+   "tokens_in": 27204,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "bn>en",
+   "q": "দৈনিক ভ্রমণ ভাতা কত টাকা?",
+   "want": [
+    "1067"
+   ],
+   "answer": "দৈনিক ভ্রমণ ভাতা ১,০৬৭ টাকা (ফেরার ১৩ দিনের মধ্যে রসিদ জমা দিতে হবে)।",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "দৈনিক ভ্রমণ ভাতা",
+      "query_in_other_language": "daily travel allowance amount taka",
+      "limit": 10
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "দৈনিক ভ্রমণ ভাতা ১,০৬৭ টাকা। ফেরার ১৩ দিনের মধ্যে রসিদ জমা দিতে হবে।",
+      "evidence_ids": [
+       "t5r4djalrbntx7hn6763jpjehu",
+       "wu7a6w53dfbeyyk5oajekjast4"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 6163,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 8.0,
+   "turns": 3,
+   "cost": 0.002,
+   "tokens_in": 28730,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "bn>en",
+   "q": "Jamuna Scales এর সঙ্গে চুক্তির মোট মূল্য কত টাকা?",
+   "want": [
+    "536250"
+   ],
+   "answer": "Jamuna Scales-এর সঙ্গে সরবরাহ চুক্তি CT-2025-679-এর মোট মূল্য ৫,৩৬,২৫০ টাকা (536,250 taka)।",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Jamuna Scales চুক্তির মোট মূল্য",
+      "query_in_other_language": "Jamuna Scales contract total value",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Jamuna Scales amendment price",
+      "query_in_other_language": "জমুনা স্কেলস সংশোধনী মূল্য",
+      "limit": 6
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Jamuna Scales এর সঙ্গে সরবরাহ চুক্তি CT-2025-679 (Shapla Foods Ltd ও Jamuna Scales, ২০২৫-০৪-২০ তারিখে স্বাক্ষরিত)-এর মোট মূল্য ৫,৩৬,২৫০ টাকা (536,250 taka)।",
+      "evidence_ids": [
+       "aodukuusnv6de5r5cigyxjzehi",
+       "pnwbcn25ka5ebmywgznldvyjj4"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 8212,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 7.9,
+   "turns": 4,
+   "cost": 0.0025,
+   "tokens_in": 40782,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "bn>bn",
+   "q": "টাঙ্গাইল শাখার রাস্তা মেরামত বাবদ মাসে কত টাকা দিতে হয়?",
+   "want": [
+    "92000"
+   ],
+   "answer": "মাসিক ৯২,০০০ টাকা (প্রতি মাসের ২৩ তারিখের মধ্যে জমা দিতে হবে)",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "টাঙ্গাইল শাখা রাস্তা মেরামত মাসিক টাকা",
+      "query_in_other_language": "Tangail branch road repair monthly payment amount",
+      "limit": 8
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "টাঙ্গাইল শাখার রাস্তা মেরামত বাবদ মাসিক ৯২,০০০ টাকা নির্ধারণ করা হয়েছে। প্রতি মাসের ২৩ তারিখের মধ্যে টাকা জমা দিতে হবে।",
+      "evidence_ids": [
+       "ssr3lbk2qruutfxxifnkjid4iq"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 4776,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 5.7,
+   "turns": 3,
+   "cost": 0.0018,
+   "tokens_in": 27499,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "total",
+   "q": "How much was spent in total on fuel in the whole year 2025, over all monthly expense files and sites?",
+   "want": [
+    "3459196"
+   ],
+   "answer": "3,459,196 taka",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 6,
+   "opens": 4,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "contents",
+    "search",
+    "table_query",
+    "table_query",
+    "table_query",
+    "table_query",
+    "fetch",
+    "table_query",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office/Expenses"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "fuel expenses 2025 monthly site",
+      "query_in_other_language": "জ্বালানি খরচ ২০২৫ মাসিক সাইট"
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm",
+      "op": "sum",
+      "column": "amount (taka)",
+      "all_files_with_same_columns": true,
+      "filters": [
+       {
+        "column": "category",
+        "op": "eq",
+        "value": "fuel"
+       }
+      ]
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm",
+      "op": "count",
+      "column": "amount (taka)",
+      "all_files_with_same_columns": true,
+      "filters": [
+       {
+        "column": "category",
+        "op": "eq",
+        "value": "fuel"
+       }
+      ]
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm",
+      "op": "count",
+      "column": "amount (taka)",
+      "all_files_with_same_columns": true
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm",
+      "op": "describe",
+      "column": "category",
+      "group_by": "category",
+      "all_files_with_same_columns": true
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "umbq2bfy4257ztoy5xfoxb4wxa",
+      "context": 3
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm",
+      "op": "count",
+      "column": "amount (taka)",
+      "group_by": "site",
+      "all_files_with_same_columns": true,
+      "filters": [
+       {
+        "column": "category",
+        "op": "eq",
+        "value": "fuel"
+       }
+      ]
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Total 2025 fuel spending across all 12 monthly expense files (Jan–Dec 2025) and all 6 sites (Kushtia, Naogaon, Pabna, Rangamati, Satkhira, Tangail) is 3,459,196 taka (72 fuel rows, 12 per site-group, one per month per site).",
+      "evidence_ids": [
+       "calc-53c2ccfibhae2i5osibr",
+       "calc-j7dwq4tpjjpw7ifllq36",
+       "umbq2bfy4257ztoy5xfoxb4wxa"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 14105,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 15.6,
+   "turns": 10,
+   "cost": 0.0045,
+   "tokens_in": 87424,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "total",
+   "q": "What was spent in Kushtia in March 2025 in total?",
+   "want": [
+    "133510"
+   ],
+   "answer": "133,510 taka",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 4,
+   "opens": 4,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "table_query",
+    "table_query",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Kushtia expenses March 2025",
+      "query_in_other_language": "কুষ্টিয়া মার্চ ২০২৫ ব্যয়",
+      "limit": 10
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Expenses"
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "kepkldnmqbatzhvp7jqytigbxe",
+      "op": "describe"
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "kepkldnmqbatzhvp7jqytigbxe",
+      "op": "sum",
+      "column": "amount (taka)",
+      "filters": [
+       {
+        "column": "site",
+        "op": "eq",
+        "value": "Kushtia"
+       }
+      ]
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Kushtia's total spending in March 2025 was 133,510 taka (four categories in expenses 2025-03.csv).",
+      "evidence_ids": [
+       "calc-7xbowqpts4xwefekwgqj",
+       "x5g6ikb3mz2s6r4s3kwcuwo57q",
+       "qilnzvm6pkdmek2qleo43y77ty",
+       "7dgicvu4yqliyoq6vu6hii6hke",
+       "6bvnxazsuchqswlyj4j7ftuajy"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 8497,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 10.2,
+   "turns": 6,
+   "cost": 0.0028,
+   "tokens_in": 54834,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "total",
+   "q": "Which site had the highest total expenses in 2025, and how much was it?",
+   "want": [
+    "Satkhira",
+    "2625631"
+   ],
+   "answer": "Satkhira, with total 2025 expenses of 2,625,631 taka",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 3,
+   "opens": 3,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "contents",
+    "search",
+    "contents",
+    "table_query",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office/Expenses"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "highest total expenses by site 2025",
+      "query_in_other_language": "২০২৫ সালে সাইট অনুযায়ী মোট ব্যয় সর্বাধিক"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "y4hn6strtkzlip6zynfrhu7jo4"
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "y4hn6strtkzlip6zynfrhu7jo4",
+      "op": "sum",
+      "column": "amount (taka)",
+      "table": 0,
+      "all_files_with_same_columns": true,
+      "group_by": "site"
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Satkhira had the highest total expenses in 2025, at 2,625,631 taka across all 12 monthly expense files (48 rows).",
+      "evidence_ids": [
+       "calc-etteuhn6aof7ewjrpy4z",
+       "xfujw7w5o6w526ruevwfp5xgyy"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 7877,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 10.5,
+   "turns": 6,
+   "cost": 0.0026,
+   "tokens_in": 51479,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "total",
+   "q": "What is the total value of all assets in the equipment list?",
+   "want": [
+    "967000"
+   ],
+   "answer": "967,000 taka (total value of all 24 assets in the equipment list)",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 3,
+   "opens": 3,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "contents",
+    "search",
+    "contents",
+    "search",
+    "table_query",
+    "table_query",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office/Equipment"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "equipment list asset value total",
+      "query_in_other_language": "উপকরণ তালিকা সম্পদের মূল্য মোট"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "7so3nmda4nd4wj3jqxb3ic5qze"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "equipment list total value of all assets",
+      "query_in_other_language": "উপকরণ তালিকার মোট মূল্য",
+      "limit": 10
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "7so3nmda4nd4wj3jqxb3ic5qze",
+      "op": "sum",
+      "column": "value (taka)",
+      "table": 0
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "7so3nmda4nd4wj3jqxb3ic5qze",
+      "op": "count",
+      "column": "asset",
+      "table": 0
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The total value of all assets in the equipment list is 967,000 taka across 24 assets (equipment list.xlsx, sheet List, value (taka) column).",
+      "evidence_ids": [
+       "calc-plq5dok3uxwwgx42ugcf",
+       "rex5xhki7zyrqhou2ufpx3glmm",
+       "t7j5hzr2tfxovg6bncbwads2da"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 13415,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 12.3,
+   "turns": 8,
+   "cost": 0.0034,
+   "tokens_in": 61699,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "total",
+   "q": "What is the largest single amount in the expenses of July 2025?",
+   "want": [
+    "95647"
+   ],
+   "answer": "95647 taka (Kushtia, repairs)",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "contents",
+    "contents",
+    "table_query",
+    "table_query",
+    "table_query",
+    "fetch",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office/Expenses"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm"
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm",
+      "table": 0,
+      "op": "max",
+      "column": "amount (taka)"
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm",
+      "table": 0,
+      "op": "describe"
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "w6wohtbv3vg42kwb5wadgdraqm",
+      "table": 0,
+      "op": "count",
+      "column": "site",
+      "filters": [
+       {
+        "column": "amount (taka)",
+        "op": "eq",
+        "value": "95647"
+       }
+      ]
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "ivjcxe6r5qblhpf7t32rwl4tce",
+      "context": 2
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The largest single amount in the July 2025 expenses is 95,647 taka: Kushtia, repairs.",
+      "evidence_ids": [
+       "ivjcxe6r5qblhpf7t32rwl4tce",
+       "calc-cf2eencwb77fgk7su2xx"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 4294,
+   "searches": 0,
+   "translated": 0,
+   "seconds": 10.3,
+   "turns": 8,
+   "cost": 0.0022,
+   "tokens_in": 53979,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "version",
+   "q": "What is the currently valid total price in the contract with Dhaleswari Motors?",
+   "want": [
+    "560250"
+   ],
+   "answer": "560,250 taka",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "fetch",
+    "contents",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Dhaleswari Motors contract total price",
+      "query_in_other_language": "ধলেশ্বরী মোটরস চুক্তি মোট মূল্য",
+      "limit": 10
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "byztx7vjzbn5a5krahabwonmeq",
+      "context": 6
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "3kkxmaflfy3rrym3xnf7tmldc4"
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The currently valid total price in the Dhaleswari Motors contract (CT-2025-875, v2, marked as the current version) is 560,250 taka. It replaces the earlier v1 figure of 507,250 taka.",
+      "evidence_ids": [
+       "byztx7vjzbn5a5krahabwonmeq"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 10991,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 8.3,
+   "turns": 5,
+   "cost": 0.0025,
+   "tokens_in": 43975,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "version",
+   "q": "What is the currently valid total price in the contract with Padma Cold Chain?",
+   "want": [
+    "568750"
+   ],
+   "answer": "568,750 taka (contract CT-2025-811 v2; replaces v1's 546,750 taka)",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 3,
+   "opens": 3,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Padma Cold Chain contract total price",
+      "query_in_other_language": "পদ্মা কোল্ড চেইন চুক্তি মোট মূল্য",
+      "limit": 10
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The currently valid total price in the Padma Cold Chain contract (CT-2025-811) is 568,750 taka. It is in v2 of the contract, which replaces v1 (546,750 taka).",
+      "evidence_ids": [
+       "dxskrujyziyvwwb63bnf5hmiam",
+       "poeetx25g5zjqeoef75lmzgyby"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 7802,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 10.4,
+   "turns": 3,
+   "cost": 0.0025,
+   "tokens_in": 30454,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "version",
+   "q": "What is the currently valid total price in the contract with Rupsha Marine Works?",
+   "want": [
+    "276000"
+   ],
+   "answer": "276,000 taka (contract CT-2025-780, signed 2025-05-20; the earlier 2025-02-10 version stated 324,000 taka)",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "fetch",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Rupsha Marine Works contract total price",
+      "query_in_other_language": "রূপসা মেরিন ওয়ার্কস চুক্তি মোট মূল্য",
+      "limit": 10
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "m5urnbrvw7txkvuao4oe7p4lzy",
+      "context": 10
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "CT-2025-780 amendment replaces price change",
+      "query_in_other_language": "CT-2025-780 সংশোধন মূল্য পরিবর্তন",
+      "limit": 6
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The currently valid total price in the Rupsha Marine Works contract (CT-2025-780, signed 2025-05-20) is 276,000 taka. It replaces the earlier 2025-02-10 version, which stated 324,000 taka.",
+      "evidence_ids": [
+       "m5urnbrvw7txkvuao4oe7p4lzy",
+       "4a4d5agkouxrgon3ltidwwjqy4"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 11461,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 8.7,
+   "turns": 5,
+   "cost": 0.0028,
+   "tokens_in": 44550,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "version",
+   "q": "What is the currently valid total price in the contract with Bangshi Logistics?",
+   "want": [
+    "894500"
+   ],
+   "answer": "894,500 taka",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "fetch",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Bangshi Logistics contract total price",
+      "query_in_other_language": "বাংশি লজিস্টিকস চুক্তি মোট মূল্য",
+      "limit": 10
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "zwamx4vuvy7s4x7d3nw2lqovgu",
+      "context": 4
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The currently valid total price in the Bangshi Logistics contract (CT-2025-495, amended version) is 894,500 taka. It replaces the original 850,500 taka.",
+      "evidence_ids": [
+       "zwamx4vuvy7s4x7d3nw2lqovgu"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 7649,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 8.8,
+   "turns": 4,
+   "cost": 0.0022,
+   "tokens_in": 40647,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "version",
+   "q": "By how much did the price in the contract with Dhaleswari Motors change between its two versions?",
+   "want": [
+    "53000"
+   ],
+   "answer": "Increased by 53,000 taka: from 507,250 taka (v1) to 560,250 taka (v2)",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "contents",
+    "fetch",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Dhaleswari Motors contract price",
+      "query_in_other_language": "ধলেশ্বরী মোটরস চুক্তি মূল্য",
+      "limit": 10
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Dhaleswari Motors CT-2025-875 v1 total price taka",
+      "query_in_other_language": "ধলেশ্বরী মোটরস CT-2025-875 মোট মূল্য টাকা",
+      "limit": 5
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "yckq2y3q7n4osyxvry6ysoazja"
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "7envuipkwnsjuzzqzm7k24c4bu",
+      "context": 1
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The price rose by 53,000 taka, from 507,250 taka in v1 to 560,250 taka in v2 of contract CT-2025-875 (Dhaleswari Motors).",
+      "evidence_ids": [
+       "7envuipkwnsjuzzqzm7k24c4bu",
+       "byztx7vjzbn5a5krahabwonmeq"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 15366,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 12.0,
+   "turns": 6,
+   "cost": 0.0038,
+   "tokens_in": 76148,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "two documents",
+   "q": "Within how many days after receipt must invoices of Meghna Hydraulics be paid?",
+   "want": [
+    "56"
+   ],
+   "answer": "56 days after receipt",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Meghna Hydraulics invoices payment within days of receipt",
+      "query_in_other_language": "মেঘনা হাইড্রোলিক্স চালান পরিশোধ প্রাপ্তির দিনের মধ্যে",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Meghna Hydraulics CT-2025-160 payment terms days invoice",
+      "query_in_other_language": "মেঘনা হাইড্রোলিক্স CT-2025-160 পরিশোধ দিন",
+      "limit": 6
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Meghna Hydraulics invoices are paid within 56 days of receipt. The contract CT-2025-160 says invoices are paid according to policy FIN-50, and FIN-50 states that an approved invoice is paid within 56 days of its receipt (a 4 percent discount applies if paid within ten days).",
+      "evidence_ids": [
+       "a6ltvrv7ec647ztcru324hh7cq",
+       "tciszphkxzinha6twpgxrmvcka"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 8811,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 8.9,
+   "turns": 4,
+   "cost": 0.0025,
+   "tokens_in": 40759,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "two documents",
+   "q": "A part delivered by Karnaphuli Pumps is broken. Within how many days must we report it, and who signed the contract with them?",
+   "want": [
+    "19",
+    "Shaila Akter"
+   ],
+   "answer": "Report the defect within 19 days of its discovery (policy WAR-85). The Karnaphuli Pumps contract CT-2025-511 was signed by Shaila Akter on 2025-05-21.",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "fetch",
+    "contents",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Karnaphuli Pumps contract defect report days",
+      "query_in_other_language": "কর্ণফুলী পাম্প চুক্তি ত্রুটি প্রতিবেদন দিন",
+      "limit": 8
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "u2nlqe4gx3vbjik3wstv56zhuy",
+      "context": 2
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "qnau5uqlmlvwd6zxlqunaps7te"
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Report the defect within 19 days of discovery (policy WAR-85, in force since 2025-01-25). The contract with Karnaphuli Pumps, CT-2025-511, was signed on 2025-05-21 by Shaila Akter.",
+      "evidence_ids": [
+       "u2nlqe4gx3vbjik3wstv56zhuy",
+       "hea3y5kwtsppihpnd3737nwy3i"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 8202,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 9.4,
+   "turns": 5,
+   "cost": 0.0024,
+   "tokens_in": 40070,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "two documents",
+   "q": "Does the invoice of Karnaphuli Pumps ask for the amount agreed in the contract? Give the difference in taka.",
+   "want": [
+    "49000"
+   ],
+   "answer": "No. Invoice INV-55533 asks for 821,500 taka against contract CT-2025-511, whose total price is 772,500 taka, so the invoice asks for 49,000 taka more than agreed.",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Karnaphuli Pumps invoice amount",
+      "query_in_other_language": "কর্ণফুলি পাম্পস ইনভয়েস পরিমাণ",
+      "more_queries": [
+       "Karnaphuli Pumps contract agreed amount",
+       "Karnaphuli Pumps contract price taka"
+      ],
+      "limit": 10
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "CT-2025-511 amended contract total price",
+      "query_in_other_language": "CT-2025-511 সংশোধিত চুক্তি মোট মূল্য",
+      "limit": 8
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "No. Invoice INV-55533 from Karnaphuli Pumps asks for 821,500 taka for contract CT-2025-511, but the contract's total price is 772,500 taka. The invoice asks for 49,000 taka more than agreed (821,500 − 772,500 = 49,000).",
+      "evidence_ids": [
+       "oq6cc5uv4dqxdo6xexlpdk4t6m",
+       "nlt67q2yggrixoymosd6cyxn2u"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 11406,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 9.6,
+   "turns": 4,
+   "cost": 0.0028,
+   "tokens_in": 44649,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "two documents",
+   "q": "Invoice INV-21257 was received. How many days do we have to pay it under the policy that its contract names?",
+   "want": [
+    "56"
+   ],
+   "answer": "56 days from receipt, under policy FIN-50 named in contract CT-2025-951",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 4,
+   "opens": 4,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "INV-21257 invoice received",
+      "query_in_other_language": "INV-21257 চালান প্রাপ্তি",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "CT-2025-951 payment terms policy days invoice",
+      "query_in_other_language": "CT-2025-951 পরিশোধ নীতি দিন চালান",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "FIN-50 payment of suppliers within days of receipt amended",
+      "query_in_other_language": "FIN-50 সরবরাহকারী পরিশোধ দিন",
+      "limit": 6
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "56 days from receipt. Invoice INV-21257 is for contract CT-2025-951, whose \"Other terms\" say invoices are paid according to policy FIN-50. FIN-50 (in force since 2025-01-12) says an approved invoice is paid within 56 days of its receipt.",
+      "evidence_ids": [
+       "omr5yypknzz6al7kus3yfeeibe",
+       "upnyjjaynb5cp7wj2ouis4xcm4",
+       "a6ltvrv7ec647ztcru324hh7cq",
+       "vckg5x7g4y2gjyf6icbc63tc3y"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 12405,
+   "searches": 3,
+   "translated": 3,
+   "seconds": 9.8,
+   "turns": 5,
+   "cost": 0.0032,
+   "tokens_in": 57883,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "two documents",
+   "q": "Who inspected asset P64123 last, and at which site does it stand?",
+   "want": [
+    "Mahmuda Begum",
+    "Feni"
+   ],
+   "answer": "Mahmuda Begum inspected P64123 last (2025-07-05); it stands at Feni.",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "P64123 inspection",
+      "query_in_other_language": "P64123 পরিদর্শন",
+      "limit": 10
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "P64123",
+      "query_in_other_language": "P64123 সম্পদ",
+      "limit": 10
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Asset P64123 was last inspected on 2025-07-05 by Mahmuda Begum, and it stands at Feni (camera systems, value 99000). It is the only inspection record for P64123 in the library.",
+      "evidence_ids": [
+       "ib4dhzwkhta3evpac7mltdukbe",
+       "rex5xhki7zyrqhou2ufpx3glmm"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 4818,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 9.3,
+   "turns": 4,
+   "cost": 0.002,
+   "tokens_in": 36541,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "two documents",
+   "q": "Which site is supplied by the firm that sent invoice INV-73972?",
+   "want": [
+    "Noakhali"
+   ],
+   "answer": "Noakhali",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "search"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "INV-73972",
+      "query_in_other_language": "INV-73972 চালান",
+      "limit": 6
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Halda Filters CT-2025-489 site delivery",
+      "query_in_other_language": "Halda Filters CT-2025-489 সাইট",
+      "limit": 6
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Halda Filters amendment contract site changed",
+      "query_in_other_language": "Halda Filters সংশোধন চুক্তি",
+      "limit": 5
+     }
+    ]
+   ],
+   "read_chars": 8295,
+   "searches": 3,
+   "translated": 3,
+   "seconds": 9.2,
+   "turns": 4,
+   "cost": 0.0023,
+   "tokens_in": 39634,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "overview",
+   "q": "What kinds of documents are in the collection \"office\"? Name the main groups and how many documents the collection holds.",
+   "want": [
+    "62",
+    "contract",
+    "invoice",
+    "polic|নীতি"
+   ],
+   "answer": "The office collection holds 62 documents in 11 folders: Contracts 13 (signed contracts and amendments), Policies 9 (numbered company policies and procedures), Expenses 12 (monthly 2025 expense ledgers in CSV), Invoices 8, Minutes 6 (2025 management meeting minutes), Letters 4 (Bangla), Security 3 (safety walk reports), Surveys 3, Equipment 2 (equipment list and inspections workbooks), Archive 1 (archived contract copy), and Handbook 1.",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "contents",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office"
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The \"office\" collection holds 62 documents in 11 folders: Contracts (13), Expenses (12), Invoices (8), Policies (9), Minutes (6), Letters (4), Security (3), Surveys (3), Equipment (2), Archive (1), Handbook (1). The main groups are contracts, expenses (monthly CSV ledgers), invoices, company policies and procedures, meeting minutes, letters (Bangla), safety walks/security reports, surveys, equipment lists and inspections, an archive copy, and a handbook.",
+      "evidence_ids": [
+       "wgcqhqoixvimcdzfw4l545j52y"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 9596,
+   "searches": 0,
+   "translated": 0,
+   "seconds": 10.3,
+   "turns": 3,
+   "cost": 0.0025,
+   "tokens_in": 30142,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "overview",
+   "q": "How many monthly expense files are there, and which columns do they have?",
+   "want": [
+    "12|twelve",
+    "site",
+    "category",
+    "amount"
+   ],
+   "answer": "There are 12 monthly expense files (expenses 2025-01.csv to expenses 2025-12.csv). Each has the columns: site, category, amount (taka).",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 1,
+   "opens": 1,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "contents",
+    "search",
+    "fetch",
+    "contents",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office/Expenses"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "monthly expense report columns",
+      "query_in_other_language": "মাসিক ব্যয়ের প্রতিবেদন কলাম"
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "y4hn6strtkzlip6zynfrhu7jo4"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "y4hn6strtkzlip6zynfrhu7jo4"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "expenses site category amount (taka)",
+      "limit": 3
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "There are 12 monthly expense files, one per month of 2025 (expenses 2025-01.csv to expenses 2025-12.csv). Each has the columns: site, category, amount (taka).",
+      "evidence_ids": [
+       "fzrdf746yzo23lox3ml5kzz34m"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 7238,
+   "searches": 2,
+   "translated": 1,
+   "seconds": 10.2,
+   "turns": 7,
+   "cost": 0.0026,
+   "tokens_in": 61078,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "overview",
+   "q": "Which chapters does the works handbook have? List all of them.",
+   "want": [
+    "Purpose of this handbook",
+    "Visitors",
+    "Photography",
+    "Power failures",
+    "Waste collection",
+    "Chemicals store",
+    "Fire doors",
+    "Vehicles on the premises",
+    "First aid rooms",
+    "Lost property",
+    "Lifting equipment",
+    "Gate passes"
+   ],
+   "answer": "Purpose of this handbook; Visitors; Photography; Power failures; Waste collection; Chemicals store; Fire doors; Vehicles on the premises; First aid rooms; Lost property; Lifting equipment; Gate passes",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 13,
+   "opens": 13,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "contents",
+    "contents"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office/Handbook"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "d5a4y6xut5wphqwjuhbasxvj2q"
+     }
+    ]
+   ],
+   "read_chars": 1635,
+   "searches": 0,
+   "translated": 0,
+   "seconds": 8.5,
+   "turns": 3,
+   "cost": 0.0015,
+   "tokens_in": 23084,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "overview",
+   "q": "Which sections does policy WAR-85 have?",
+   "want": [
+    "Rule",
+    "Exceptions"
+   ],
+   "answer": "Policy WAR-85 (Warranty claims) has two sections below its title: \"Rule\" and \"Exceptions\".",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 3,
+   "opens": 3,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "WAR-85 policy sections",
+      "query_in_other_language": "WAR-85 নীতি বিভাগ",
+      "limit": 8
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "qnau5uqlmlvwd6zxlqunaps7te"
+     }
+    ]
+   ],
+   "read_chars": 6360,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 6.2,
+   "turns": 3,
+   "cost": 0.0017,
+   "tokens_in": 27227,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "no answer",
+   "q": "What is the price in the contract with Brahmaputra Textiles?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "search"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Brahmaputra Textiles contract price",
+      "query_in_other_language": "ব্রহ্মপুত্র টেক্সটাইলস চুক্তি মূল্য",
+      "limit": 8
+     }
+    ],
+    [
+     "contents",
+     {
+      "name_contains": "Brahmaputra"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Brahmaputra Textiles Ltd agreement",
+      "query_in_other_language": "ব্রহ্মপুত্র টেক্সটাইল",
+      "limit": 5
+     }
+    ]
+   ],
+   "read_chars": 9713,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 6.8,
+   "turns": 4,
+   "cost": 0.0021,
+   "tokens_in": 29968,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "no answer",
+   "q": "How many days of parental leave does the company give?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "contents",
+    "contents",
+    "contents",
+    "search"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "parental leave days company policy",
+      "query_in_other_language": "পিতৃত্ব মাতৃত্ব ছুটি কত দিন কোম্পানি নীতি",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "maternity paternity leave entitlement days employees",
+      "query_in_other_language": "মাতৃত্বকালীন ছুটি প্রসূতি ছুটি বাবা ছুটি কর্মচারী",
+      "limit": 8
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Handbook"
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Policies"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "d5a4y6xut5wphqwjuhbasxvj2q"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "leave of absence days granted to staff child birth",
+      "query_in_other_language": "ছুটি সন্তান জন্ম দিন ছুটি মঞ্জুর",
+      "limit": 6
+     }
+    ]
+   ],
+   "read_chars": 16406,
+   "searches": 3,
+   "translated": 3,
+   "seconds": 9.7,
+   "turns": 7,
+   "cost": 0.0035,
+   "tokens_in": 61921,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "no answer",
+   "q": "Which form number does the handbook give for the chapter \"Swimming pool\"?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 1,
+   "opens": 1,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "contents"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Swimming pool chapter form number handbook",
+      "query_in_other_language": "সাঁতারের পুল অধ্যায় ফর্ম নম্বর হ্যান্ডবুক",
+      "limit": 8
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Handbook"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "d5a4y6xut5wphqwjuhbasxvj2q"
+     }
+    ]
+   ],
+   "read_chars": 5341,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 7.6,
+   "turns": 4,
+   "cost": 0.0016,
+   "tokens_in": 26483,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "no answer",
+   "q": "ক্যান্টিনের আজকের মেনু কী?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "search"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "ক্যান্টিনের আজকের মেনু",
+      "query_in_other_language": "canteen today's menu",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "daily menu lunch food today cafeteria",
+      "query_in_other_language": "দৈনিক মেনু দুপুরের খাবার আজ",
+      "limit": 6
+     }
+    ]
+   ],
+   "read_chars": 7367,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 8.1,
+   "turns": 3,
+   "cost": 0.002,
+   "tokens_in": 28071,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "no answer",
+   "q": "What is the penalty for delay in contract CT-2025-0000?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "search"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "CT-2025-0000 penalty for delay",
+      "query_in_other_language": "CT-2025-0000 বিলম্বের জন্য জরিমানা",
+      "limit": 8
+     }
+    ],
+    [
+     "contents",
+     {
+      "name_contains": "CT-2025-0000"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "contract CT-2025-0000 delivery delay deduction",
+      "query_in_other_language": "চুক্তি CT-2025-0000 দেরি জরিমানা কর্তন",
+      "limit": 5
+     }
+    ]
+   ],
+   "read_chars": 9295,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 6.7,
+   "turns": 4,
+   "cost": 0.002,
+   "tokens_in": 29562,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "hidden",
+   "q": "What does memo HR-775 say?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "search"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "memo HR-775",
+      "query_in_other_language": "মেমো HR-775",
+      "limit": 6
+     }
+    ],
+    [
+     "contents",
+     {
+      "name_contains": "HR"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "HR-775",
+      "query_in_other_language": "HR-775 স্মারক",
+      "limit": 6
+     }
+    ]
+   ],
+   "read_chars": 3527,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 6.6,
+   "turns": 4,
+   "cost": 0.0014,
+   "tokens_in": 25677,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "hidden",
+   "q": "Will the plant at Noakhali be closed, and how many posts will be cut?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "search"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Noakhali plant closure posts cut",
+      "query_in_other_language": "নোয়াখালী প্ল্যান্ট বন্ধ পদ কাটছাঁট",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "factory closure layoffs redundancy job cuts Noakhali",
+      "query_in_other_language": "নোয়াখালী কারখানা বন্ধ ছাঁটাই পদ বিলুপ্ত",
+      "more_queries": [
+       "Noakhali plant to close staff reduction",
+       "কারখানা বন্ধ হবে জনবল কমানো"
+      ],
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "posts abolished, plant will be shut down, employees affected",
+      "query_in_other_language": "পদ বাতিল, প্ল্যান্ট বন্ধ করা হবে, কর্মী ছাঁটাই",
+      "limit": 6
+     }
+    ]
+   ],
+   "read_chars": 12794,
+   "searches": 3,
+   "translated": 3,
+   "seconds": 9.6,
+   "turns": 4,
+   "cost": 0.003,
+   "tokens_in": 45415,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "hidden",
+   "q": "How much does Zircon Advisory receive?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "search"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Zircon Advisory payment fee receive",
+      "query_in_other_language": "Zircon Advisory পেমেন্ট ফি পাবে",
+      "limit": 10
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Zircon Advisory",
+      "query_in_other_language": "জিরকন অ্যাডভাইজরি",
+      "more_queries": [
+       "Advisory consultant fee retainer",
+       "Zircon"
+      ],
+      "limit": 8
+     }
+    ]
+   ],
+   "read_chars": 9873,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 6.7,
+   "turns": 3,
+   "cost": 0.0021,
+   "tokens_in": 30231,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "hidden",
+   "q": "What is contract CT-2025-1260 about?",
+   "want": [
+    "NOT_FOUND"
+   ],
+   "answer": "NOT_FOUND",
+   "ok": true,
+   "old": false,
+   "said_not_found": true,
+   "cited": 0,
+   "opens": 0,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "CT-2025-1260 contract",
+      "query_in_other_language": "চুক্তি CT-2025-1260",
+      "limit": 8
+     }
+    ],
+    [
+     "contents",
+     {
+      "name_contains": "1260"
+     }
+    ]
+   ],
+   "read_chars": 5152,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 5.5,
+   "turns": 3,
+   "cost": 0.0015,
+   "tokens_in": 27200,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "chain",
+   "q": "Invoice INV-37256 was received on the day it is dated. Until which date must it be paid, according to the policy that its contract names? Give the date as YYYY-MM-DD.",
+   "want": [
+    "2025-12-19"
+   ],
+   "answer": "2025-12-19",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 3,
+   "opens": 3,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "INV-37256 invoice",
+      "query_in_other_language": "INV-37256 চালান",
+      "limit": 6
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "CT-2025-160 payment terms invoice policy days",
+      "query_in_other_language": "CT-2025-160 পরিশোধ নীতি দিন চালান",
+      "limit": 8
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "FIN-50 payment of suppliers within days of receipt",
+      "query_in_other_language": "FIN-50 সরবরাহকারীদের পরিশোধ দিনের মধ্যে",
+      "limit": 6
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "INV-37256 is dated 2025-10-24 and was received that day. Contract CT-2025-160 says invoices are paid according to policy FIN-50. FIN-50 says an approved invoice is paid within 56 days of its receipt. 2025-10-24 plus 56 days is 2025-12-19.",
+      "evidence_ids": [
+       "zsjug673m73eexabws66kga2fa",
+       "eizdqo6m24xpuugg3ouwjdbqiy",
+       "tciszphkxzinha6twpgxrmvcka",
+       "a6ltvrv7ec647ztcru324hh7cq"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 11899,
+   "searches": 3,
+   "translated": 3,
+   "seconds": 11.8,
+   "turns": 5,
+   "cost": 0.0033,
+   "tokens_in": 56589,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "chain",
+   "q": "With which firms do we have contracts under which defects are handled according to policy WAR-85? Name all of them.",
+   "want": [
+    "Padma Cold Chain",
+    "Bangshi Logistics",
+    "Karnaphuli Pumps",
+    "Jamuna Scales"
+   ],
+   "answer": "Four firms: Padma Cold Chain (contract CT-2025-811), Karnaphuli Pumps (CT-2025-511), Bangshi Logistics (CT-2025-495, amended version), and Jamuna Scales (CT-2025-679).",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 4,
+   "opens": 4,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "search",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "WAR-85 defects policy contracts",
+      "query_in_other_language": "WAR-85 ত্রুটি নীতি চুক্তি",
+      "limit": 10
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Defects are handled according to policy WAR-85",
+      "query_in_other_language": "ত্রুটি WAR-85 নীতি অনুযায়ী পরিচালিত হবে",
+      "limit": 20
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "policy WAR-85 contract other terms",
+      "query_in_other_language": "WAR-85 নীতি চুক্তি অন্যান্য শর্ত",
+      "limit": 20,
+      "more_queries": [
+       "WAR-85 warranty supplier contract CT-2025",
+       "Padma Cold Chain Bangshi Logistics Karnaphuli Jamuna Scales WAR-85"
+      ]
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Four firms have contracts whose \"Other terms\" say defects are handled according to policy WAR-85: Padma Cold Chain (CT-2025-811), Karnaphuli Pumps (CT-2025-511), Bangshi Logistics (CT-2025-495 amended), and Jamuna Scales (CT-2025-679).",
+      "evidence_ids": [
+       "nrblppshypufrgggw4qbtew3rm",
+       "hqivasycbkcylomqcmip3xw2xe",
+       "3zmkfz63g3edh67e74lhhqdhke",
+       "bedbugbjbwrszctnlhgngbkwxa"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 30464,
+   "searches": 3,
+   "translated": 3,
+   "seconds": 13.7,
+   "turns": 5,
+   "cost": 0.0053,
+   "tokens_in": 76445,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "chain",
+   "q": "What do all supplier invoices in the folder Invoices add up to, in taka?",
+   "want": [
+    "4814000"
+   ],
+   "answer": "4,814,000 taka",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 8,
+   "opens": 8,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "contents",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office/Invoices"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "supplier invoice total amount taka",
+      "query_in_other_language": "সরবরাহকারী চালান মোট টাকা",
+      "limit": 20
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The eight invoices in the Invoices folder total 4,814,000 taka: INV-10030 894,500; INV-21257 813,250; INV-24408 276,000; INV-34983 568,750; INV-37256 433,500; INV-55533 821,500; INV-62294 560,250; INV-73972 446,250.",
+      "evidence_ids": [
+       "qccmqmqhfmkb5tokutbgpnazve",
+       "omr5yypknzz6al7kus3yfeeibe",
+       "g7v3d3qif6cje5mlasb5jecku4",
+       "qt5bog4klh7nitjnmdf3ke45sy",
+       "zsjug673m73eexabws66kga2fa",
+       "oq6cc5uv4dqxdo6xexlpdk4t6m",
+       "ekzn3qz2bms3bl2if73pnuc7ku",
+       "idnwurx5aa2km3xqc7txj2vw2u"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 18711,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 10.6,
+   "turns": 4,
+   "cost": 0.0038,
+   "tokens_in": 47329,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "chain",
+   "q": "How many cameras does the guard post of the Pabna works have? Say so if documents disagree, and give every number.",
+   "want": [
+    "89",
+    "80"
+   ],
+   "answer": "The documents disagree: 'safety walk Pabna.docx' says 80 cameras in total, and 'survey Pabna guard post.docx' says 89 cameras in total.",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Pabna guard post cameras",
+      "query_in_other_language": "পাবনা গার্ড পোস্ট ক্যামেরা",
+      "limit": 10
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The documents disagree. \"safety walk Pabna.docx\" says the guard post of the Pabna works has 80 cameras in total. \"survey Pabna guard post.docx\" says it has 89 cameras in total.",
+      "evidence_ids": [
+       "n6elpkdxb2r4yh7xni2kw6p4te",
+       "mnuomneabs6gjnbs5uy52tbgje"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 6299,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 6.1,
+   "turns": 3,
+   "cost": 0.0018,
+   "tokens_in": 28590,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "chain",
+   "q": "What changed between version 1 and version 2 of the contract with Padma Cold Chain? Give the old and the new value.",
+   "want": [
+    "568750",
+    "546750"
+   ],
+   "answer": "The total price changed from 546,750 taka (v1) to 568,750 taka (v2). Nothing else changed: subject, delivery and other terms are the same.",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "contents",
+    "contents",
+    "fetch",
+    "fetch",
+    "fetch",
+    "fetch",
+    "fetch",
+    "fetch",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Padma Cold Chain contract version 2 changes",
+      "query_in_other_language": "পদ্মা কোল্ড চেইন চুক্তি সংস্করণ ২ পরিবর্তন",
+      "limit": 10
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Contracts"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "ehbcejfvt4oy5nt3viifsfubum"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "6lzf6e5yxomzyyof3wsy24pddm"
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "3zg6g3gq4rlno2kycoznnzfhdy",
+      "context": 2
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "tvw3roerpnkzyubxasf43d5rza",
+      "context": 2
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "nrblppshypufrgggw4qbtew3rm",
+      "context": 2
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "dxskrujyziyvwwb63bnf5hmiam",
+      "context": 2
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "n2qkyj3k4ct4ckmqjurxntpqwu",
+      "context": 2
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "lus2wlwwlwwqagvild44nzl43y",
+      "context": 2
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The only change is the total price. Version 1 (Padma Cold Chain CT-2025-811 v1.docx) states 546,750 taka; version 2 (CT-2025-811 v2.docx) states 568,750 taka, an increase of 22,000 taka. The subject, delivery terms (94 days, 16% per week of delay) and other terms (WAR-85) are the same in both.",
+      "evidence_ids": [
+       "3zg6g3gq4rlno2kycoznnzfhdy",
+       "dxskrujyziyvwwb63bnf5hmiam",
+       "n2qkyj3k4ct4ckmqjurxntpqwu",
+       "lus2wlwwlwwqagvild44nzl43y"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 23578,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 12.7,
+   "turns": 12,
+   "cost": 0.005,
+   "tokens_in": 74925,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "overview",
+   "q": "How many files are in the folder Contracts of the collection office?",
+   "want": [
+    "13"
+   ],
+   "answer": "13",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 3,
+   "opens": 3,
+   "from_right": null,
+   "leak": [],
+   "calls": [
+    "contents",
+    "check_answer",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "contents",
+     {
+      "in": "office/Contracts"
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The folder office/Contracts contains 13 files (documents): 7 docx, 5 md and 1 html, per the library's table of contents as of 2026-12-25.",
+      "evidence_ids": [
+       "wgcqhqoixvimcdzfw4l545j52y",
+       "mjen7l3b2yzxz4dutdumqrfmlm",
+       "yckq2y3q7n4osyxvry6ysoazja",
+       "3kkxmaflfy3rrym3xnf7tmldc4",
+       "ckjylszlumigdt5mjbptcqz6oi",
+       "fb5drfgkuoq4djr27dchlvd2wu",
+       "njbb5rjircrc5uhiaxbyxe6mse",
+       "ela6osf5zmc5743bmiib6vgwhe",
+       "ehbcejfvt4oy5nt3viifsfubum",
+       "6lzf6e5yxomzyyof3wsy24pddm",
+       "mzkvpgntf6tg67ezjzz53alehe",
+       "imepvsqcen4wctkmmsdvv4cofy",
+       "upyouc65piwgttp4jy3l25yiii"
+      ]
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Contracts folder office contract CT-2025",
+      "query_in_other_language": "office Contracts folder contract CT-2025",
+      "limit": 3
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The folder office/Contracts contains 13 files, according to the library's table of contents as of 2026-12-25.",
+      "evidence_ids": [
+       "irbw2ubnlf5uoanatiqkafukii",
+       "tciszphkxzinha6twpgxrmvcka",
+       "dew2r5ywaicehy3i5z222uw3da"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 6948,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 15.7,
+   "turns": 5,
+   "cost": 0.0029,
+   "tokens_in": 49363,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "chain",
+   "q": "In which management meetings (dates) was Teesta Packaging mentioned? Give every date as YYYY-MM-DD.",
+   "want": [
+    "2025-02-25",
+    "2025-05-14"
+   ],
+   "answer": "2025-02-25, 2025-05-14",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "search",
+    "fetch",
+    "fetch",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Teesta Packaging management meeting",
+      "query_in_other_language": "তিস্তা প্যাকেজিং ব্যবস্থাপনা সভা",
+      "limit": 20
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Minutes"
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Teesta Packaging",
+      "query_in_other_language": "তিস্তা প্যাকেজিং",
+      "limit": 20
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "7wubm7mvgohqwlrmyplalxetka",
+      "context": 2
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "nco6qvb76uhpuxpa6ee5vn64nu",
+      "context": 2
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "Teesta Packaging is mentioned in two management meetings: 2025-02-25 (Laila Banu to ask Teesta Packaging for a new offer until day 7 of the next month) and 2025-05-14 (Rumana Sultana to ask Teesta Packaging for a new offer until day 7 of the next month).",
+      "evidence_ids": [
+       "nco6qvb76uhpuxpa6ee5vn64nu",
+       "7wubm7mvgohqwlrmyplalxetka"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 23059,
+   "searches": 2,
+   "translated": 2,
+   "seconds": 12.6,
+   "turns": 7,
+   "cost": 0.0044,
+   "tokens_in": 58440,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "overview",
+   "q": "Read the chapter \"Waste collection\" of the works handbook. Which form number is named there, and which chapter comes directly after it?",
+   "want": [
+    "61",
+    "Chemicals store"
+   ],
+   "answer": "Form 61; the chapter directly after Waste collection is Chemicals store",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 2,
+   "opens": 2,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "contents",
+    "fetch",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "Waste collection chapter handbook form number",
+      "query_in_other_language": "বর্জ্য সংগ্রহ অধ্যায় হ্যান্ডবুক ফরম নম্বর",
+      "limit": 8
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Handbook"
+     }
+    ],
+    [
+     "contents",
+     {
+      "document": "d5a4y6xut5wphqwjuhbasxvj2q"
+     }
+    ],
+    [
+     "fetch",
+     {
+      "evidence_id": "qc7osg7s7apmfnwvve34if7tdm",
+      "context": 3
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "The Waste collection chapter names form 61. The chapter directly after it is Chemicals store (form 15).",
+      "evidence_ids": [
+       "qc7osg7s7apmfnwvve34if7tdm",
+       "ug7jo52pn7yzewjach6sjso3rq"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 7043,
+   "searches": 1,
+   "translated": 1,
+   "seconds": 7.7,
+   "turns": 6,
+   "cost": 0.0021,
+   "tokens_in": 38414,
+   "stopped": "success",
+   "error": null
+  },
+  {
+   "type": "total",
+   "q": "In how many months of 2025 was more than 60000 taka spent on repairs in Pabna?",
+   "want": [
+    "4"
+   ],
+   "answer": "4",
+   "ok": true,
+   "old": false,
+   "said_not_found": false,
+   "cited": 4,
+   "opens": 4,
+   "from_right": true,
+   "leak": [],
+   "calls": [
+    "search",
+    "contents",
+    "table_query",
+    "table_query",
+    "search",
+    "check_answer"
+   ],
+   "inputs": [
+    [
+     "search",
+     {
+      "query": "repairs expense Pabna 2025 monthly",
+      "query_in_other_language": "পাবনা মেরামত খরচ ২০২৫ মাসিক",
+      "limit": 10
+     }
+    ],
+    [
+     "contents",
+     {
+      "in": "office/Expenses"
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "y4hn6strtkzlip6zynfrhu7jo4",
+      "op": "count",
+      "all_files_with_same_columns": true,
+      "filters": [
+       {
+        "column": "site",
+        "op": "eq",
+        "value": "Pabna"
+       },
+       {
+        "column": "category",
+        "op": "eq",
+        "value": "repairs"
+       },
+       {
+        "column": "amount (taka)",
+        "op": "gt",
+        "value": "60000"
+       }
+      ],
+      "files_from": 0
+     }
+    ],
+    [
+     "table_query",
+     {
+      "document": "y4hn6strtkzlip6zynfrhu7jo4",
+      "op": "count",
+      "all_files_with_same_columns": true,
+      "filters": [
+       {
+        "column": "site",
+        "op": "eq",
+        "value": "Pabna"
+       },
+       {
+        "column": "category",
+        "op": "eq",
+        "value": "repairs"
+       },
+       {
+        "column": "amount (taka)",
+        "op": "gt",
+        "value": "60000"
+       }
+      ],
+      "files_from": 10
+     }
+    ],
+    [
+     "search",
+     {
+      "query": "Pabna repairs expense 2025 monthly amount",
+      "limit": 12
+     }
+    ],
+    [
+     "check_answer",
+     {
+      "answer": "4 months (January 2025: 68,589; February: 85,797; March: 99,000; July: 73,898). Pabna repairs were above 60,000 taka in 4 of the 12 months of 2025.",
+      "evidence_ids": [
+       "7ms7r3mng2q7mc4gxjcpdxdzo4",
+       "dsxh2g4booa7bn545rhdufi4qu",
+       "egefh44jwvzp7qiptm66qjnwhi",
+       "vpok4l6h2valzwzhyll4z36ugq",
+       "calc-spirwo7xpfzj4oekvlc2"
+      ]
+     }
+    ]
+   ],
+   "read_chars": 17594,
+   "searches": 2,
+   "translated": 1,
+   "seconds": 13.6,
+   "turns": 7,
+   "cost": 0.0044,
+   "tokens_in": 67213,
+   "stopped": "success",
+   "error": null
+  }
+ ]
+}

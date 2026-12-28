@@ -1,0 +1,209 @@
+{
+ "checks": [
+  [
+   "revoke during search",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "revoke during fetch",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "revoke during related",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "revoke during table_query",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "deny during search",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "deny during fetch",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "deny during related",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "deny during table_query",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "group during search",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "group during fetch",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "group during related",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "group during table_query",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "delete during search",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "delete during fetch",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "delete during related",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "delete during table_query",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "lock during search",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "lock during fetch",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "lock during related",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "lock during table_query",
+   true,
+   {
+    "found_before": true,
+    "leaked": false,
+    "change_was_in_time": true,
+    "after": false
+   }
+  ],
+  [
+   "the last right is gone: nothing is left",
+   true,
+   0
+  ]
+ ]
+}

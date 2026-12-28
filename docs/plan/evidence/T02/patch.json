@@ -1,0 +1,76 @@
+[
+ [
+  "both flags together are refused, so the patch is live",
+  true,
+  [
+   102,
+   [],
+   "vector_only and lexical_only are mutually exclusive"
+  ]
+ ],
+ [
+  "keyword leg finds nothing for invented words",
+  true,
+  [
+   0,
+   [],
+   "success"
+  ]
+ ],
+ [
+  "vector leg still returns its nearest passages",
+  true,
+  10
+ ],
+ [
+  "hybrid misses close passages that the vector leg returns",
+  true,
+  [
+   {
+    "q": "How large is the electricity machine budget?",
+    "hybrid": 4,
+    "lexical": 4,
+    "vector": 10,
+    "vector_top5_missing_from_hybrid": 1,
+    "errors": []
+   },
+   {
+    "q": "ঠান্ডা গুদামের যন্ত্রের খরচ কত",
+    "hybrid": 7,
+    "lexical": 7,
+    "vector": 10,
+    "vector_top5_missing_from_hybrid": 2,
+    "errors": []
+   },
+   {
+    "q": "the lifting truck for pallets",
+    "hybrid": 10,
+    "lexical": 0,
+    "vector": 10,
+    "vector_top5_missing_from_hybrid": 0,
+    "errors": []
+   },
+   {
+    "q": "সূর্যের আলো থেকে বিদ্যুৎ তৈরির যন্ত্র",
+    "hybrid": 7,
+    "lexical": 7,
+    "vector": 10,
+    "vector_top5_missing_from_hybrid": 3,
+    "errors": []
+   }
+  ]
+ ],
+ [
+  "the document filter holds on both legs",
+  true,
+  [
+   true,
+   1
+  ]
+ ],
+ [
+  "the default call still works as before",
+  true,
+  null
+ ]
+]

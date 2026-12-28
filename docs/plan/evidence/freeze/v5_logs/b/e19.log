@@ -1,0 +1,31 @@
+files: 3; new: 3
+ok   before: everything can be found  13s
+ok   the document disappears at once 2 piece(s) of text will be isolated:
+  page 3: Salaries of the directors The director Karim earns 912,345 t… ... Salaries of the directors The director Karim earns 912,345 t…
+  page 4: The deputy Salma earns 733,210 taka, see contract HB-7781. ... The deputy Salma earns 733,210 taka, see contract HB-7781.
+The whole document is hidden from now on, and comes back without the section as soon as it has been read again.
+The section is the document rnwipf2zkhqhpxbfhftadh2mxa
+Allow somebody to read it with: allow NAME doc:rnwipf2zkhqhpxbfhftadh2mxa
+Exact copies of the file are restricted as well. Other documents that repeat a whole paragraph of the section follow after the reading; see: problems 13s
+ok   the rest is back without the sections  14s
+ok   the rest can still be found  14s
+ok   no trace of the sections for a normal reader  17s
+ok   an old citation into the section is dead  17s
+ok   and gives the same answer as an invented one  17s
+ok   who has the right finds the section, with the true page  17s
+ok   its table can be calculated  17s
+ok   but not the section without a right  17s
+ok   lifting a restriction does not open the section  21s
+files: 3; changed: 1; same: 2
+ok   a change elsewhere: new version, section still out  26s
+ok   the section follows  26s
+files: 3; changed: 1; same: 2
+ok   a change inside the section: the new version waits, nothing leaks  29s
+ok   the owner is told needs_review	D:/sec/report.pdf	the isolated section "Pay" is not where it was: say again where it is, with isolate	5eowgezgctdkhzj3yjig6xcrem 30s
+ok   approving is refused  30s
+ok   after saying again where it is  32s
+files: 5; new: 2; same: 3
+ok   a copy of the file, and a file that quotes the section, are restricted by themselves  37s
+ok   put back: visible again  39s
+database ok, rights journal ok
+failed 0 of 19

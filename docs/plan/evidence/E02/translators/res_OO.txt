@@ -1,0 +1,19 @@
+first/in5                         0
+all                     0.82/0.94  
+cross_language/bn>en    0.68/0.90  
+cross_language/en>bn    0.81/0.88  
+exact_id/bn             0.95/0.95  
+exact_id/en             0.95/0.95  
+new_wording/bn>en       0.78/0.88  
+new_wording/en          0.90/0.97  
+new_wording/en>bn       0.12/0.81  
+paraphrase/en           0.55/0.82  
+semantic/bn             0.82/1.00  
+semantic/en             0.93/1.00  
+semantic/mix            0.93/0.97  
+table/en                1.00/1.00  
+warned below 0.3 no answer 9 / 31 has answer 0 / 432 Counter()
+warned below 0.35 no answer 11 / 31 has answer 0 / 432 Counter()
+warned below 0.4 no answer 14 / 31 has answer 0 / 432 Counter()
+warned below 0.45 no answer 14 / 31 has answer 1 / 432 Counter({'paraphrase': 1})
+warned below 0.5 no answer 14 / 31 has answer 9 / 432 Counter({'paraphrase': 8, 'new_wording': 1})

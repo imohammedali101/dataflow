@@ -1,0 +1,153 @@
+{
+ "hours": 0.68,
+ "requests": 5648,
+ "errors": {},
+ "leaks": [],
+ "rights_changes": 104,
+ "batches": 156,
+ "restarts_or_kills": [],
+ "per_hour": [
+  {
+   "hour": 0,
+   "check_answer": {
+    "n": 448,
+    "mean": 16.6,
+    "p50": 9.1,
+    "p95": 53.5,
+    "p99": 166.8,
+    "max": 239
+   },
+   "connecting": {
+    "n": 348,
+    "mean": 427.2,
+    "p50": 374.8,
+    "p95": 865.7,
+    "p99": 1289.3,
+    "max": 1876
+   },
+   "contents of a collection": {
+    "n": 348,
+    "mean": 152.5,
+    "p50": 8.8,
+    "p95": 702.8,
+    "p99": 889.0,
+    "max": 1156
+   },
+   "contents of a document": {
+    "n": 348,
+    "mean": 149.0,
+    "p50": 40.0,
+    "p95": 682.3,
+    "p99": 1110.3,
+    "max": 1580
+   },
+   "contents of the library": {
+    "n": 348,
+    "mean": 237.2,
+    "p50": 52.9,
+    "p95": 797.2,
+    "p99": 1029.2,
+    "max": 1321
+   },
+   "fetch": {
+    "n": 875,
+    "mean": 10.6,
+    "p50": 5.6,
+    "p95": 30.1,
+    "p99": 131.0,
+    "max": 220
+   },
+   "related": {
+    "n": 437,
+    "mean": 47.2,
+    "p50": 35.6,
+    "p95": 114.7,
+    "p99": 229.1,
+    "max": 304
+   },
+   "search, AI translates": {
+    "n": 1169,
+    "mean": 134.6,
+    "p50": 102.5,
+    "p95": 318.1,
+    "p99": 462.9,
+    "max": 819
+   },
+   "search, translated here": {
+    "n": 1041,
+    "mean": 514.4,
+    "p50": 471.7,
+    "p95": 1040.6,
+    "p99": 1364.2,
+    "max": 1724
+   },
+   "table_query": {
+    "n": 26,
+    "mean": 117.4,
+    "p50": 118.7,
+    "p95": 225.0,
+    "p99": 258.5,
+    "max": 258
+   },
+   "total over all files": {
+    "n": 260,
+    "mean": 114.5,
+    "p50": 97.3,
+    "p95": 249.1,
+    "p99": 334.6,
+    "max": 503
+   },
+   "memory_mb": {
+    "gateway": [
+     45,
+     63,
+     95
+    ],
+    "brain": [
+     840,
+     870,
+     876
+    ],
+    "reader": [
+     46,
+     133,
+     206
+    ],
+    "importer": [
+     51,
+     78,
+     94
+    ],
+    "vectors": [
+     56,
+     369,
+     394
+    ]
+   }
+  }
+ ],
+ "gateway_memory_last_hour_against_three_hours_before": null,
+ "settled_s": 0.2,
+ "steps": [
+  [
+   "active",
+   3466
+  ]
+ ],
+ "check": "database ok, rights journal ok",
+ "reports": [
+  [
+   "repair_texts",
+   "{\"originals\": 415, \"texts\": 427, \"repaired\": 0, \"at\": 1798282352598}"
+  ],
+  [
+   "repair_vectors",
+   "{\"checked\": 638, \"repaired\": 0, \"at\": 1798282360555}"
+  ],
+  [
+   "self_test",
+   "{\"asked\":20,\"at\":1798282356652,\"found\":20}"
+  ]
+ ],
+ "documents": 13552
+}

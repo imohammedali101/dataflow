@@ -1,0 +1,650 @@
+[
+ {
+  "label": "inter 1 threads 2",
+  "at": "2026-12-25 03:11",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 204.1,
+    "p50": 189.3,
+    "p95": 382.4,
+    "p99": 452.7,
+    "max": 453,
+    "refused": 0,
+    "per_s": 4.9
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 458.2,
+    "p50": 436.3,
+    "p95": 780.0,
+    "p99": 986.7,
+    "max": 987,
+    "refused": 0,
+    "per_s": 6.4
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 2689.1,
+    "p50": 2931.7,
+    "p95": 3596.8,
+    "p99": 3691.1,
+    "max": 3691,
+    "refused": 0,
+    "per_s": 6.3
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 6.9,
+    "p50": 6.7,
+    "p95": 8.8,
+    "p99": 11.3,
+    "max": 11,
+    "refused": 0,
+    "per_s": 143.7
+   }
+  },
+  "memory": [
+   "kgt-importer-1 49.14MiB / 1.074GiB",
+   "kgt-reader-1 46.83MiB / 1.758GiB",
+   "kgt-gateway-1 55MiB / 1.172GiB",
+   "kgt-vectors-1 56.2MiB / 900MiB",
+   "kgt-brain-1 841.1MiB / 1.172GiB"
+  ]
+ },
+ {
+  "label": "inter 3 threads 2",
+  "at": "2026-12-25 03:11",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 197.6,
+    "p50": 189.4,
+    "p95": 330.3,
+    "p99": 432.7,
+    "max": 433,
+    "refused": 0,
+    "per_s": 5.1
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 94.2,
+    "p50": 28.9,
+    "p95": 294.0,
+    "p99": 519.3,
+    "max": 519,
+    "refused": 0,
+    "per_s": 13.0
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 180.1,
+    "p50": 143.2,
+    "p95": 339.5,
+    "p99": 472.3,
+    "max": 472,
+    "refused": 0,
+    "per_s": 59.8
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 8.7,
+    "p50": 8.0,
+    "p95": 14.6,
+    "p99": 16.7,
+    "max": 17,
+    "refused": 0,
+    "per_s": 114.4
+   }
+  },
+  "memory": [
+   "kgt-brain-1 858.8MiB / 1.172GiB",
+   "kgt-importer-1 49.5MiB / 1.074GiB",
+   "kgt-reader-1 46.85MiB / 1.758GiB",
+   "kgt-gateway-1 60.72MiB / 1.172GiB",
+   "kgt-vectors-1 56.13MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 3 threads 1",
+  "at": "2026-12-25 03:12",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 216.7,
+    "p50": 199.8,
+    "p95": 375.2,
+    "p99": 383.2,
+    "max": 383,
+    "refused": 0,
+    "per_s": 4.6
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 92.2,
+    "p50": 29.0,
+    "p95": 282.5,
+    "p99": 350.1,
+    "max": 350,
+    "refused": 0,
+    "per_s": 13.5
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 153.4,
+    "p50": 159.6,
+    "p95": 227.9,
+    "p99": 475.5,
+    "max": 475,
+    "refused": 0,
+    "per_s": 69.2
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 6.6,
+    "p50": 6.5,
+    "p95": 9.3,
+    "p99": 10.1,
+    "max": 10,
+    "refused": 0,
+    "per_s": 149.7
+   }
+  },
+  "memory": [
+   "kgt-brain-1 859.5MiB / 1.172GiB",
+   "kgt-importer-1 49.68MiB / 1.074GiB",
+   "kgt-reader-1 46.85MiB / 1.758GiB",
+   "kgt-gateway-1 62.04MiB / 1.172GiB",
+   "kgt-vectors-1 55.88MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 1 threads 2",
+  "at": "2026-12-25 03:13",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 192.1,
+    "p50": 183.6,
+    "p95": 284.6,
+    "p99": 489.5,
+    "max": 489,
+    "refused": 0,
+    "per_s": 5.2
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 98.0,
+    "p50": 47.2,
+    "p95": 278.0,
+    "p99": 415.1,
+    "max": 415,
+    "refused": 0,
+    "per_s": 13.9
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 179.3,
+    "p50": 143.5,
+    "p95": 357.9,
+    "p99": 510.4,
+    "max": 510,
+    "refused": 0,
+    "per_s": 56.5
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 13.8,
+    "p50": 13.0,
+    "p95": 27.2,
+    "p99": 41.9,
+    "max": 42,
+    "refused": 0,
+    "per_s": 71.7
+   }
+  },
+  "memory": [
+   "kgt-brain-1 814.7MiB / 1.172GiB",
+   "kgt-importer-1 50.18MiB / 1.074GiB",
+   "kgt-reader-1 46.35MiB / 1.758GiB",
+   "kgt-gateway-1 61.2MiB / 1.172GiB",
+   "kgt-vectors-1 234.2MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 3 threads 2",
+  "at": "2026-12-25 03:13",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 188.2,
+    "p50": 180.7,
+    "p95": 327.2,
+    "p99": 389.6,
+    "max": 390,
+    "refused": 0,
+    "per_s": 5.3
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 100.7,
+    "p50": 34.5,
+    "p95": 315.0,
+    "p99": 627.4,
+    "max": 627,
+    "refused": 0,
+    "per_s": 12.6
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 214.5,
+    "p50": 171.0,
+    "p95": 432.5,
+    "p99": 490.6,
+    "max": 491,
+    "refused": 0,
+    "per_s": 54.4
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 9.7,
+    "p50": 9.5,
+    "p95": 15.0,
+    "p99": 17.2,
+    "max": 17,
+    "refused": 0,
+    "per_s": 102.6
+   }
+  },
+  "memory": [
+   "kgt-brain-1 859MiB / 1.172GiB",
+   "kgt-importer-1 49.43MiB / 1.074GiB",
+   "kgt-reader-1 46.6MiB / 1.758GiB",
+   "kgt-gateway-1 65.56MiB / 1.172GiB",
+   "kgt-vectors-1 56.63MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 3 threads 1",
+  "at": "2026-12-25 03:14",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 207.8,
+    "p50": 205.2,
+    "p95": 315.8,
+    "p99": 433.8,
+    "max": 434,
+    "refused": 0,
+    "per_s": 4.8
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 85.0,
+    "p50": 21.9,
+    "p95": 275.7,
+    "p99": 311.4,
+    "max": 311,
+    "refused": 0,
+    "per_s": 14.0
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 170.7,
+    "p50": 148.2,
+    "p95": 367.7,
+    "p99": 566.6,
+    "max": 567,
+    "refused": 0,
+    "per_s": 61.1
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 6.8,
+    "p50": 6.7,
+    "p95": 9.9,
+    "p99": 10.4,
+    "max": 10,
+    "refused": 0,
+    "per_s": 145.5
+   }
+  },
+  "memory": [
+   "kgt-brain-1 858.8MiB / 1.172GiB",
+   "kgt-importer-1 48.93MiB / 1.074GiB",
+   "kgt-reader-1 47.1MiB / 1.758GiB",
+   "kgt-gateway-1 61.94MiB / 1.172GiB",
+   "kgt-vectors-1 55.89MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 1 threads 2",
+  "at": "2026-12-25 03:15",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 195.2,
+    "p50": 177.8,
+    "p95": 298.7,
+    "p99": 414.4,
+    "max": 414,
+    "refused": 0,
+    "per_s": 5.1
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 461.1,
+    "p50": 415.2,
+    "p95": 832.5,
+    "p99": 1038.4,
+    "max": 1038,
+    "refused": 0,
+    "per_s": 6.4
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 2586.5,
+    "p50": 2863.9,
+    "p95": 3516.3,
+    "p99": 3591.8,
+    "max": 3592,
+    "refused": 0,
+    "per_s": 6.5
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 7.7,
+    "p50": 7.6,
+    "p95": 10.0,
+    "p99": 10.9,
+    "max": 11,
+    "refused": 0,
+    "per_s": 129.1
+   }
+  },
+  "memory": [
+   "kgt-brain-1 844.2MiB / 1.172GiB",
+   "kgt-importer-1 48.93MiB / 1.074GiB",
+   "kgt-reader-1 47.35MiB / 1.758GiB",
+   "kgt-gateway-1 55.65MiB / 1.172GiB",
+   "kgt-vectors-1 56.14MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 3 threads 2",
+  "at": "2026-12-25 03:15",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 193.6,
+    "p50": 184.9,
+    "p95": 294.0,
+    "p99": 486.9,
+    "max": 487,
+    "refused": 0,
+    "per_s": 5.2
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 436.4,
+    "p50": 414.4,
+    "p95": 696.4,
+    "p99": 1062.2,
+    "max": 1062,
+    "refused": 0,
+    "per_s": 6.8
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 2378.9,
+    "p50": 2642.6,
+    "p95": 3448.3,
+    "p99": 3554.5,
+    "max": 3555,
+    "refused": 0,
+    "per_s": 6.8
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 7.1,
+    "p50": 7.2,
+    "p95": 10.1,
+    "p99": 10.6,
+    "max": 11,
+    "refused": 0,
+    "per_s": 139.4
+   }
+  },
+  "memory": [
+   "kgt-brain-1 892.4MiB / 1.172GiB",
+   "kgt-importer-1 49.43MiB / 1.074GiB",
+   "kgt-reader-1 46.6MiB / 1.758GiB",
+   "kgt-gateway-1 54.28MiB / 1.172GiB",
+   "kgt-vectors-1 56.39MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 3 threads 1",
+  "at": "2026-12-25 03:16",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 213.7,
+    "p50": 204.3,
+    "p95": 368.0,
+    "p99": 435.3,
+    "max": 435,
+    "refused": 0,
+    "per_s": 4.7
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 412.5,
+    "p50": 394.0,
+    "p95": 653.6,
+    "p99": 750.7,
+    "max": 751,
+    "refused": 0,
+    "per_s": 7.1
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 2109.5,
+    "p50": 2360.9,
+    "p95": 2903.3,
+    "p99": 4008.7,
+    "max": 4009,
+    "refused": 0,
+    "per_s": 7.8
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 7.2,
+    "p50": 7.1,
+    "p95": 10.7,
+    "p99": 11.6,
+    "max": 12,
+    "refused": 0,
+    "per_s": 136.6
+   }
+  },
+  "memory": [
+   "kgt-brain-1 887.5MiB / 1.172GiB",
+   "kgt-importer-1 49.19MiB / 1.074GiB",
+   "kgt-reader-1 46.85MiB / 1.758GiB",
+   "kgt-gateway-1 54.03MiB / 1.172GiB",
+   "kgt-vectors-1 56.14MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 1 threads 2",
+  "at": "2026-12-25 03:17",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 190.4,
+    "p50": 182.3,
+    "p95": 286.3,
+    "p99": 323.8,
+    "max": 324,
+    "refused": 0,
+    "per_s": 5.2
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 462.1,
+    "p50": 424.1,
+    "p95": 882.9,
+    "p99": 1048.2,
+    "max": 1048,
+    "refused": 0,
+    "per_s": 6.4
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 2570.3,
+    "p50": 2766.6,
+    "p95": 3590.0,
+    "p99": 4008.2,
+    "max": 4008,
+    "refused": 0,
+    "per_s": 6.4
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 6.3,
+    "p50": 6.2,
+    "p95": 9.4,
+    "p99": 10.7,
+    "max": 11,
+    "refused": 0,
+    "per_s": 157.4
+   }
+  },
+  "memory": [
+   "kgt-brain-1 843.6MiB / 1.172GiB",
+   "kgt-importer-1 49.69MiB / 1.074GiB",
+   "kgt-reader-1 46.85MiB / 1.758GiB",
+   "kgt-gateway-1 53.97MiB / 1.172GiB",
+   "kgt-vectors-1 55.89MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 3 threads 2",
+  "at": "2026-12-25 03:18",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 193.5,
+    "p50": 177.2,
+    "p95": 369.4,
+    "p99": 494.7,
+    "max": 495,
+    "refused": 0,
+    "per_s": 5.2
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 440.6,
+    "p50": 402.2,
+    "p95": 814.1,
+    "p99": 1022.7,
+    "max": 1023,
+    "refused": 0,
+    "per_s": 6.7
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 2495.3,
+    "p50": 2705.7,
+    "p95": 3361.3,
+    "p99": 3411.2,
+    "max": 3411,
+    "refused": 0,
+    "per_s": 6.9
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 7.7,
+    "p50": 7.6,
+    "p95": 10.6,
+    "p99": 11.0,
+    "max": 11,
+    "refused": 0,
+    "per_s": 128.6
+   }
+  },
+  "memory": [
+   "kgt-brain-1 890.7MiB / 1.172GiB",
+   "kgt-importer-1 49.44MiB / 1.074GiB",
+   "kgt-reader-1 47.1MiB / 1.758GiB",
+   "kgt-gateway-1 53.22MiB / 1.172GiB",
+   "kgt-vectors-1 56.14MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "inter 3 threads 1",
+  "at": "2026-12-25 03:19",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 60,
+    "mean": 203.9,
+    "p50": 198.0,
+    "p95": 320.0,
+    "p99": 360.1,
+    "max": 360,
+    "refused": 0,
+    "per_s": 4.9
+   },
+   "three at once": {
+    "n": 60,
+    "mean": 428.0,
+    "p50": 415.2,
+    "p95": 623.0,
+    "p99": 704.5,
+    "max": 704,
+    "refused": 0,
+    "per_s": 6.9
+   },
+   "twenty at once": {
+    "n": 60,
+    "mean": 2170.3,
+    "p50": 2458.8,
+    "p95": 2785.8,
+    "p99": 2927.0,
+    "max": 2927,
+    "refused": 0,
+    "per_s": 7.5
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 12.6,
+    "p50": 10.5,
+    "p95": 32.6,
+    "p99": 42.3,
+    "max": 42,
+    "refused": 0,
+    "per_s": 79.0
+   }
+  },
+  "memory": [
+   "kgt-brain-1 891MiB / 1.172GiB",
+   "kgt-importer-1 48.94MiB / 1.074GiB",
+   "kgt-reader-1 47.1MiB / 1.758GiB",
+   "kgt-gateway-1 54.3MiB / 1.172GiB",
+   "kgt-vectors-1 55.89MiB / 900MiB"
+  ]
+ }
+]

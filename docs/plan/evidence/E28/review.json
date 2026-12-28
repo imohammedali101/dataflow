@@ -1,0 +1,592 @@
+{
+ "tests": 117,
+ "failed": [],
+ "seconds": 515,
+ "all": [
+  [
+   "control: both can be found (waited 2.28 s)",
+   true,
+   null
+  ],
+  [
+   "isolated and restricted",
+   true,
+   null
+  ],
+  [
+   "a change that is undone does not bring the isolated paragraph back",
+   true,
+   null
+  ],
+  [
+   "old content of a restricted document under a new name is closed",
+   true,
+   null
+  ],
+  [
+   "nor does an invisible character help",
+   true,
+   null
+  ],
+  [
+   "undone_change: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "control: the sheet can be found",
+   true,
+   null
+  ],
+  [
+   "a page number of another version is never used",
+   true,
+   null
+  ],
+  [
+   "and the owner is told",
+   true,
+   null
+  ],
+  [
+   "said again, the rest comes back without it",
+   true,
+   null
+  ],
+  [
+   "isolate_while_a_change_waits: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "control: the document is found",
+   true,
+   null
+  ],
+  [
+   "only the right \"excerpt\" on a linked document: answers go on",
+   true,
+   null
+  ],
+  [
+   "and with \"excerpt\" alone it is not named",
+   true,
+   null
+  ],
+  [
+   "only the right \"search\" on a linked document: answers go on",
+   true,
+   null
+  ],
+  [
+   "and with \"search\" alone it is not named",
+   true,
+   null
+  ],
+  [
+   "one right taken away on the sister: answers go on",
+   true,
+   null
+  ],
+  [
+   "rights_on_linked_documents: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "two questions, each answered in another edition: both answers are there",
+   true,
+   null
+  ],
+  [
+   "two_editions: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "control: erased for good while the new version is written",
+   true,
+   null
+  ],
+  [
+   "nothing of the text is left",
+   true,
+   null
+  ],
+  [
+   "the words that marked an isolated section are kept nowhere",
+   true,
+   null
+  ],
+  [
+   "purge_while_writing: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "one enormous value: answers stay small and the gateway goes on",
+   true,
+   null
+  ],
+  [
+   "316 abandoned questions: another person still gets answers (middle 1085, longest 1197 ms)",
+   true,
+   null
+  ],
+  [
+   "and search by meaning is back within 2.5 s (before 718 ms)",
+   true,
+   null
+  ],
+  [
+   "six abandoned calculations do not go on (others 311 ms, processor 1% after 3 s)",
+   true,
+   null
+  ],
+  [
+   "one_person_against_all: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "not supported: The profit was 500 taka.",
+   true,
+   null
+  ],
+  [
+   "not supported: 31 people died and 1003 were injured.",
+   true,
+   null
+  ],
+  [
+   "not supported: There were 44 cases and 12 deaths.",
+   true,
+   null
+  ],
+  [
+   "not supported: The price was -$250.",
+   true,
+   null
+  ],
+  [
+   "not supported: It has 1987 members.",
+   true,
+   null
+  ],
+  [
+   "not supported: The report says ‘the shop earned a very large profit’ this year.",
+   true,
+   null
+  ],
+  [
+   "not supported: The report says „the shop earned a very large profit“ this year.",
+   true,
+   null
+  ],
+  [
+   "supported: The result was -500 taka.",
+   true,
+   null
+  ],
+  [
+   "supported: The price was $250.",
+   true,
+   null
+  ],
+  [
+   "supported: The meeting was on 2026-03-31.",
+   true,
+   null
+  ],
+  [
+   "supported: The machine is EQ-1003.",
+   true,
+   null
+  ],
+  [
+   "supported_or_not: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "two tables below each other are two tables: stacked.xlsx",
+   true,
+   null
+  ],
+  [
+   "two tables below each other are two tables: stacked.csv",
+   true,
+   null
+  ],
+  [
+   "one table with an empty line stays one",
+   true,
+   null
+  ],
+  [
+   "a row with the total is not added without a word: t1.csv",
+   true,
+   null
+  ],
+  [
+   "a row with the total is not added without a word: t2.csv",
+   true,
+   null
+  ],
+  [
+   "a row with the total is not added without a word: t3.csv",
+   true,
+   null
+  ],
+  [
+   "a row with the total is not added without a word: t4.csv",
+   true,
+   null
+  ],
+  [
+   "a quotation mark that is never closed: the owner looks at it first",
+   true,
+   null
+  ],
+  [
+   "the long minus sign is a minus",
+   true,
+   null
+  ],
+  [
+   "markdown: empty first cell and \\| stay in their columns",
+   true,
+   null
+  ],
+  [
+   "json: a name given twice keeps both values",
+   true,
+   null
+  ],
+  [
+   "totals: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "found: EQ-1777",
+   true,
+   null
+  ],
+  [
+   "found: finance officer",
+   true,
+   null
+  ],
+  [
+   "found: investment",
+   true,
+   null
+  ],
+  [
+   "found: 10kg",
+   true,
+   null
+  ],
+  [
+   "found: 500ml glue",
+   true,
+   null
+  ],
+  [
+   "found: ১০কেজি",
+   true,
+   null
+  ],
+  [
+   "found: COVID-19",
+   true,
+   null
+  ],
+  [
+   "words: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "plain.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "plain.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "plain.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "crop.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "crop.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "crop.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "half.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "half.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "half.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "turn90.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "turn90.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "turn90.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "turn180.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "turn180.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "turn180.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "turn270.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "turn270.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "turn270.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "side90.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "side90.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "side90.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "side180.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "side180.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "side180.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "side270.pdf: every line once, the table once, 10⁶ is not 106",
+   true,
+   null
+  ],
+  [
+   "side270.pdf: every place lies on the page",
+   true,
+   null
+  ],
+  [
+   "side270.pdf: the table can be calculated",
+   true,
+   null
+  ],
+  [
+   "an isolated part of such a page takes its table with it",
+   true,
+   null
+  ],
+  [
+   "pdf_pages: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "control: the section can be read",
+   true,
+   null
+  ],
+  [
+   "a section inside it is hidden at once",
+   true,
+   null
+  ],
+  [
+   "and after the cut, also from old citations; the rest is back",
+   true,
+   null
+  ],
+  [
+   "control: page 1 can be read",
+   true,
+   null
+  ],
+  [
+   "a name used again does not show the old part",
+   true,
+   null
+  ],
+  [
+   "nor later; the new part can be read",
+   true,
+   null
+  ],
+  [
+   "sections_of_one_document: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "control",
+   true,
+   null
+  ],
+  [
+   "formulas that use the sheet are named",
+   true,
+   null
+  ],
+  [
+   "a file that holds the same rows is closed too",
+   true,
+   null
+  ],
+  [
+   "a second part: the owner is told that formulas could not be looked at",
+   true,
+   null
+  ],
+  [
+   "copy_of_a_section: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "control: both are named with all rights",
+   true,
+   null
+  ],
+  [
+   "related does not name what may not be searched",
+   true,
+   null
+  ],
+  [
+   "nor does a calculation over all files",
+   true,
+   null
+  ],
+  [
+   "named_only_if_found: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "a part of a table with 40,000 rows is cut in 31 s, a small file waits 6 s",
+   true,
+   null
+  ],
+  [
+   "and exactly this part is missing",
+   true,
+   null
+  ],
+  [
+   "long_table: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "the stored original is gone",
+   true,
+   null
+  ],
+  [
+   "a backup after erasing is complete",
+   true,
+   null
+  ],
+  [
+   "going back does not bring the erased original back",
+   true,
+   null
+  ],
+  [
+   "erased_and_backup: the system is not locked",
+   true,
+   null
+  ],
+  [
+   "control",
+   true,
+   null
+  ],
+  [
+   "a sheet in front of it: still closed",
+   true,
+   null
+  ],
+  [
+   "after going back to a copy from before: closed",
+   true,
+   null
+  ],
+  [
+   "restored_before_isolate: the system is not locked",
+   true,
+   null
+  ]
+ ]
+}

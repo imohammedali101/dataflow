@@ -1,0 +1,26 @@
+files: 42; new: 42
+settled after 27.5
+files: 42; new: 42
+kills {'all': 8, 'vectors': 8, 'importer': 27, 'reader': 11, 'gateway': 5, 'brain': 1} state after the last one [['active', 75], ['found', 8], ['reading', 1]]
+ok   every file accounted for 42 156s
+ok   the same documents as without faults 42 and 42 156s
+ok   every text, table, picture and vector identical  156s
+ok   no document twice  156s
+ok   one current version each  156s
+ok   no half versions  157s
+ok   nothing marked as failed because of a kill  157s
+database ok, rights journal ok
+ok   database sound  158s
+ok   a second importer steps back 12:24:22 another importer is running already 159s
+ok   search works  159s
+ok   without the question model words still work, and the answer says so 854 ms 160s
+ok   a damaged original is noticed 2 317s
+ok   damaged texts, tables and vectors are made again  317s
+files: 42; same: 42 files: 42; same: 42
+ok   all as before the damage  334s
+ok   repaired in their place: no new versions, all citations still valid  335s
+ok   damaged blocks of the index are made again 1 343s
+ok   with the same answers  343s
+ok   a damaged database is recognised *** in database main ***
+Tree 18 page 986: btreeInitPage() returns error code 11 343s
+failed 0 of 18 343s

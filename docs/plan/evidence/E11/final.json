@@ -1,0 +1,110 @@
+[
+ {
+  "label": "translated here",
+  "at": "2026-12-25 07:50",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 90,
+    "mean": 228.6,
+    "p50": 215.0,
+    "p95": 365.3,
+    "p99": 550.3,
+    "max": 550,
+    "refused": 0,
+    "per_s": 4.4
+   },
+   "three at once": {
+    "n": 90,
+    "mean": 435.9,
+    "p50": 404.3,
+    "p95": 682.6,
+    "p99": 827.7,
+    "max": 828,
+    "refused": 0,
+    "per_s": 6.8
+   },
+   "twenty at once": {
+    "n": 80,
+    "mean": 2632.1,
+    "p50": 2778.3,
+    "p95": 3326.9,
+    "p99": 3719.5,
+    "max": 3720,
+    "refused": 0,
+    "per_s": 6.7
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 6.9,
+    "p50": 6.7,
+    "p95": 10.9,
+    "p99": 14.5,
+    "max": 14,
+    "refused": 0,
+    "per_s": 140.5
+   }
+  },
+  "memory": [
+   "kgt-gateway-1 91.11MiB / 1.172GiB",
+   "kgt-importer-1 206.3MiB / 1.074GiB",
+   "kgt-reader-1 85.95MiB / 1.758GiB",
+   "kgt-vectors-1 60.16MiB / 900MiB",
+   "kgt-brain-1 923MiB / 1.367GiB"
+  ]
+ },
+ {
+  "label": "the AI translates",
+  "at": "2026-12-25 07:51",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 90,
+    "mean": 48.7,
+    "p50": 40.3,
+    "p95": 94.4,
+    "p99": 171.6,
+    "max": 172,
+    "refused": 0,
+    "per_s": 20.4
+   },
+   "three at once": {
+    "n": 90,
+    "mean": 81.1,
+    "p50": 78.9,
+    "p95": 99.7,
+    "p99": 122.9,
+    "max": 123,
+    "refused": 0,
+    "per_s": 36.5
+   },
+   "twenty at once": {
+    "n": 80,
+    "mean": 436.6,
+    "p50": 400.7,
+    "p95": 703.7,
+    "p99": 813.4,
+    "max": 813,
+    "refused": 0,
+    "per_s": 41.5
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 7.0,
+    "p50": 6.7,
+    "p95": 10.3,
+    "p99": 10.4,
+    "max": 10,
+    "refused": 0,
+    "per_s": 137.7
+   }
+  },
+  "memory": [
+   "kgt-gateway-1 103.6MiB / 1.172GiB",
+   "kgt-importer-1 206.5MiB / 1.074GiB",
+   "kgt-reader-1 85.45MiB / 1.758GiB",
+   "kgt-vectors-1 60.66MiB / 900MiB",
+   "kgt-brain-1 926.5MiB / 1.367GiB"
+  ]
+ }
+]

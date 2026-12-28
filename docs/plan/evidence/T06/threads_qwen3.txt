@@ -1,0 +1,3 @@
+threads 2 passage tok/s 33 query ms median 461
+threads 4 passage tok/s 42 query ms median 378
+threads 6 passage tok/s 39 query ms median 1135

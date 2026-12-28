@@ -1,0 +1,1355 @@
+{
+ "files": 23,
+ "checks": 173,
+ "failed": 2,
+ "failures": [
+  [
+   "digital_bn.pdf",
+   [
+    "text",
+    false,
+    "চুক্তি নম্বর MG-২০২৬-০১৭ অনুযায়ী কাজ ৩১ মার্চের মধ্যে শেষ ক"
+   ]
+  ],
+  [
+   "digital_bn.pdf",
+   [
+    "raw_exact",
+    false,
+    null
+   ]
+  ]
+ ],
+ "detail": {
+  "digital_en.pdf": {
+   "seconds": 0.12,
+   "state": "ready",
+   "reasons": [],
+   "flags": [],
+   "route": [
+    "text_layer",
+    "text_layer"
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     2
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "table_row",
+     true,
+     [
+      "Khulna",
+      "86,400"
+     ]
+    ],
+    [
+     "table_row",
+     true,
+     [
+      "Dhaka",
+      "120,500"
+     ]
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "digital_bn.pdf": {
+   "seconds": 3.048,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "ocr"
+   ],
+   "route": [
+    "ocr",
+    "ocr"
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     2
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     false,
+     "চুক্তি নম্বর MG-২০২৬-০১৭ অনুযায়ী কাজ ৩১ মার্চের মধ্যে শেষ ক"
+    ],
+    [
+     "raw_exact",
+     false,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "two_column.pdf": {
+   "seconds": 0.072,
+   "state": "ready",
+   "reasons": [],
+   "flags": [],
+   "route": [
+    "text_layer"
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     1
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "reading_order",
+     true,
+     [
+      15,
+      56,
+      98,
+      139
+     ]
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "scan_en.pdf": {
+   "seconds": 2.577,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "ocr"
+   ],
+   "route": [
+    "ocr"
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     1
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "scan_bn.pdf": {
+   "seconds": 2.59,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "ocr"
+   ],
+   "route": [
+    "ocr"
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     1
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.029
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "image_mixed.png": {
+   "seconds": 3.609,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "ocr",
+    "picture"
+   ],
+   "route": [
+    "ocr"
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     1
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "mixed_digital_scan.pdf": {
+   "seconds": 2.584,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "ocr"
+   ],
+   "route": [
+    "text_layer",
+    "ocr"
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     2
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "ocr_text",
+     true,
+     0.029
+    ],
+    [
+     "ocr_text",
+     true,
+     0.0
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "budget.xlsx": {
+   "seconds": 0.07,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "hidden_rows",
+    "formula_without_value",
+    "hidden_sheet"
+   ],
+   "route": [
+    null,
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     2
+    ],
+    [
+     "cell",
+     true,
+     [
+      "Budget!B3",
+      [
+       50000,
+       null,
+       "#,##0.00 \"BDT\""
+      ]
+     ]
+    ],
+    [
+     "cell",
+     true,
+     [
+      "Budget!D4",
+      [
+       -700,
+       "=B4-C4",
+       "#,##0.00 \"BDT\""
+      ]
+     ]
+    ],
+    [
+     "cell",
+     true,
+     [
+      "Budget!B7",
+      [
+       101250,
+       "=SUM(B3:B6)",
+       "#,##0.00 \"BDT\""
+      ]
+     ]
+    ],
+    [
+     "cell",
+     true,
+     [
+      "Budget!C7",
+      [
+       91000.5,
+       "=SUM(C3:C6)",
+       "#,##0.00 \"BDT\""
+      ]
+     ]
+    ],
+    [
+     "cell",
+     true,
+     [
+      "Budget!A5",
+      [
+       "পরিবহন",
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "cell",
+     true,
+     [
+      "Budget!E3",
+      [
+       "2026-03-03",
+       null,
+       "yyyy-mm-dd"
+      ]
+     ]
+    ],
+    [
+     "cell",
+     true,
+     [
+      "Rates!B2",
+      [
+       0.075,
+       null,
+       "0.0%"
+      ]
+     ]
+    ],
+    [
+     "uncached_flagged",
+     true,
+     null
+    ],
+    [
+     "merged",
+     true,
+     null
+    ],
+    [
+     "hidden_row",
+     true,
+     null
+    ],
+    [
+     "hidden_sheet",
+     true,
+     null
+    ],
+    [
+     "chart_title",
+     true,
+     "Spend by department"
+    ],
+    [
+     "chart_values",
+     true,
+     {
+      "Weaving": "42000.5",
+      "Dyeing": "31200",
+      "পরিবহন": "9800",
+      "Audit": "8000"
+     }
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "stock.csv": {
+   "seconds": 0.013,
+   "state": "ready",
+   "reasons": [],
+   "flags": [],
+   "route": [
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     4
+    ],
+    [
+     "record",
+     true,
+     [
+      "A-002",
+      "সিমেন্ট",
+      "300",
+      "520",
+      "line one\nline two"
+     ]
+    ],
+    [
+     "record",
+     true,
+     [
+      "A-004",
+      "Cable",
+      "",
+      "88.10",
+      "qty missing"
+     ]
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "semicolon_cp1252.csv": {
+   "seconds": 0.013,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "encoding_guessed"
+   ],
+   "route": [
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     2
+    ],
+    [
+     "record",
+     true,
+     [
+      "F-1",
+      "Café crème",
+      "3,50"
+     ]
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "policy.docx": {
+   "seconds": 0.048,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "tracked_changes_final_view"
+   ],
+   "route": [
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "table_row",
+     true,
+     [
+      "Welder",
+      "8"
+     ]
+    ],
+    [
+     "heading",
+     true,
+     "Site Safety Policy"
+    ],
+    [
+     "heading",
+     true,
+     "ছুটি নীতি"
+    ],
+    [
+     "absent",
+     true,
+     "twelve"
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "legacy_bijoy.docx": {
+   "seconds": 0.042,
+   "state": "needs_review",
+   "reasons": [
+    "legacy_font"
+   ],
+   "flags": [],
+   "route": [
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     "needs_review"
+    ],
+    [
+     "reason",
+     true,
+     [
+      "legacy_font"
+     ]
+    ]
+   ]
+  },
+  "review.pptx": {
+   "seconds": 0.04,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "hidden_slide"
+   ],
+   "route": [
+    null,
+    null,
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "units",
+     true,
+     3
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "table_row",
+     true,
+     [
+      "PS-14",
+      "38.6"
+     ]
+    ],
+    [
+     "hidden_slide",
+     true,
+     null
+    ],
+    [
+     "chart_title",
+     true,
+     null
+    ],
+    [
+     "chart_values",
+     true,
+     {
+      "Q1": "12.5",
+      "Q2": "18.25",
+      "Q3": "16",
+      "Q4": "21.75"
+     }
+    ],
+    [
+     "chart_values",
+     true,
+     {
+      "Q1": "12",
+      "Q2": "16",
+      "Q3": "18",
+      "Q4": "22"
+     }
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "page.html": {
+   "seconds": 0.015,
+   "state": "ready",
+   "reasons": [],
+   "flags": [
+    "hidden_text"
+   ],
+   "route": [
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "table_row",
+     true,
+     [
+      "Khulna",
+      "86,400"
+     ]
+    ],
+    [
+     "absent",
+     true,
+     "steal()"
+    ],
+    [
+     "flag",
+     true,
+     [
+      "hidden_text"
+     ]
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "notes.md": {
+   "seconds": 0.01,
+   "state": "ready",
+   "reasons": [],
+   "flags": [],
+   "route": [
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "text",
+     true,
+     null
+    ],
+    [
+     "raw_exact",
+     true,
+     null
+    ],
+    [
+     "table_row",
+     true,
+     [
+      "V-9",
+      "3.14"
+     ]
+    ],
+    [
+     "heading",
+     true,
+     "Handover"
+    ],
+    [
+     "heading",
+     true,
+     "তালিকা"
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "config.json": {
+   "seconds": 0.009,
+   "state": "ready",
+   "reasons": [],
+   "flags": [],
+   "route": [
+    null
+   ],
+   "checks": [
+    [
+     "state",
+     true,
+     [
+      "ready",
+      [],
+      null
+     ]
+    ],
+    [
+     "pointer",
+     true,
+     "/plant/limits/0/max"
+    ],
+    [
+     "pointer",
+     true,
+     "/plant/a~1b"
+    ],
+    [
+     "every_span_located",
+     true,
+     null
+    ],
+    [
+     "chunks_cover_all",
+     true,
+     []
+    ]
+   ]
+  },
+  "bad_truncated.pdf": {
+   "seconds": 0.008,
+   "state": "failed",
+   "reasons": [
+    "corrupt"
+   ],
+   "flags": [],
+   "route": [],
+   "checks": [
+    [
+     "state",
+     true,
+     "failed"
+    ],
+    [
+     "reason",
+     true,
+     [
+      "corrupt"
+     ]
+    ]
+   ]
+  },
+  "bad_empty.pdf": {
+   "seconds": 0.008,
+   "state": "failed",
+   "reasons": [
+    "empty"
+   ],
+   "flags": [],
+   "route": [],
+   "checks": [
+    [
+     "state",
+     true,
+     "failed"
+    ],
+    [
+     "reason",
+     true,
+     [
+      "empty"
+     ]
+    ]
+   ]
+  },
+  "bad_wrong_type.pdf": {
+   "seconds": 0.009,
+   "state": "failed",
+   "reasons": [
+    "type_mismatch"
+   ],
+   "flags": [],
+   "route": [],
+   "checks": [
+    [
+     "state",
+     true,
+     "failed"
+    ],
+    [
+     "reason",
+     true,
+     [
+      "type_mismatch"
+     ]
+    ]
+   ]
+  },
+  "bad_encrypted.pdf": {
+   "seconds": 0.012,
+   "state": "failed",
+   "reasons": [
+    "encrypted"
+   ],
+   "flags": [],
+   "route": [],
+   "checks": [
+    [
+     "state",
+     true,
+     "failed"
+    ],
+    [
+     "reason",
+     true,
+     [
+      "encrypted"
+     ]
+    ]
+   ]
+  },
+  "bad_bomb.xlsx": {
+   "seconds": 0.01,
+   "state": "failed",
+   "reasons": [
+    "too_large_expanded"
+   ],
+   "flags": [],
+   "route": [],
+   "checks": [
+    [
+     "state",
+     true,
+     "failed"
+    ],
+    [
+     "reason",
+     true,
+     [
+      "too_large_expanded"
+     ]
+    ]
+   ]
+  },
+  "bad_xxe.docx": {
+   "seconds": 0.009,
+   "state": "failed",
+   "reasons": [
+    "unsafe_xml"
+   ],
+   "flags": [],
+   "route": [],
+   "checks": [
+    [
+     "state",
+     true,
+     "failed"
+    ],
+    [
+     "reason",
+     true,
+     [
+      "unsafe_xml"
+     ]
+    ]
+   ]
+  },
+  "bad_traversal.docx": {
+   "seconds": 0.011,
+   "state": "failed",
+   "reasons": [
+    "unsafe_archive"
+   ],
+   "flags": [],
+   "route": [],
+   "checks": [
+    [
+     "state",
+     true,
+     "failed"
+    ],
+    [
+     "reason",
+     true,
+     [
+      "unsafe_archive"
+     ]
+    ]
+   ]
+  }
+ }
+}

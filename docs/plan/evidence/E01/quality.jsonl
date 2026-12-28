@@ -1,0 +1,4 @@
+{"model": "model_int8.onnx", "language": "bn", "questions": 60, "passages": 6000, "first": 0.517, "in5": 0.9, "in20": 0.967, "in50": 0.983, "mrr": 0.674, "passages_per_s": 6.0}
+{"model": "model.onnx", "language": "bn", "questions": 60, "passages": 6000, "first": 0.517, "in5": 0.95, "in20": 0.967, "in50": 0.983, "mrr": 0.689, "passages_per_s": 4.8}
+{"model": "model_int8.onnx", "language": "en", "questions": 60, "passages": 6000, "first": 0.533, "in5": 0.85, "in20": 0.95, "in50": 0.983, "mrr": 0.681, "passages_per_s": 5.5}
+{"model": "model.onnx", "language": "en", "questions": 60, "passages": 6000, "first": 0.517, "in5": 0.85, "in20": 0.95, "in50": 0.983, "mrr": 0.674, "passages_per_s": 4.6}

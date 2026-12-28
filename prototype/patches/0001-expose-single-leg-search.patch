@@ -1,0 +1,69 @@
+diff -ru a/internal/service/dataset/search.go b/internal/service/dataset/search.go
+--- a/internal/service/dataset/search.go	2026-12-24 03:47:17.433970400 +0600
++++ b/internal/service/dataset/search.go	2026-12-24 03:47:17.775423500 +0600
+@@ -93,6 +93,12 @@
+ 		rerankID = *req.RerankID
+ 	}
+ 
++	vectorOnly := req.VectorOnly != nil && *req.VectorOnly
++	lexicalOnly := req.LexicalOnly != nil && *req.LexicalOnly
++	if vectorOnly && lexicalOnly {
++		return nil, fmt.Errorf("vector_only and lexical_only are mutually exclusive")
++	}
++
+ 	question := req.Question
+ 	datasetIDs := req.DatasetIDs
+ 	metadataFilter := req.MetadataFilter
+@@ -362,6 +368,15 @@
+ 			Highlight:                  req.Highlight,
+ 			Language:                   entity.KnowledgebasesLanguage(kbRecords),
+ 		}
++		if vectorOnly {
++			retrievalReq.VectorOnly = true
++			weight := 1.0
++			retrievalReq.VectorSimilarityWeight = &weight
++		} else if lexicalOnly {
++			retrievalReq.EmbeddingModel = nil
++			weight := 0.0
++			retrievalReq.VectorSimilarityWeight = &weight
++		}
+ 		retrievalReq.Filter = knowledgeCompilationFilter(req.IncludeCompiledChunks, req.KnowledgeCompilationScope)
+ 		if includeDatasetProducts {
+ 			// Dataset artifacts use dataset IDs instead of source document IDs.
+diff -ru a/internal/service/dataset_types.go b/internal/service/dataset_types.go
+--- a/internal/service/dataset_types.go	2026-12-24 03:47:17.066488400 +0600
++++ b/internal/service/dataset_types.go	2026-12-24 03:47:17.772322300 +0600
+@@ -64,6 +64,11 @@
+ 	IncludeCompiledChunks    *bool                  `json:"include_knowledge_compilation,omitempty"`
+ 
+ 	KnowledgeCompilationScope string `json:"knowledge_compilation_scope,omitempty"`
++
++	// VectorOnly runs the dense leg alone; LexicalOnly runs the keyword leg alone.
++	// They let a caller fuse two independent candidate lists. Mutually exclusive.
++	VectorOnly  *bool `json:"vector_only,omitempty"`
++	LexicalOnly *bool `json:"lexical_only,omitempty"`
+ }
+ 
+ // SearchDatasetsResponse is the response structure for dataset search results.
+@@ -99,6 +104,11 @@
+ 	IncludeCompiledChunks    *bool                  `json:"include_knowledge_compilation,omitempty"`
+ 
+ 	KnowledgeCompilationScope string `json:"knowledge_compilation_scope,omitempty"`
++
++	// VectorOnly runs the dense leg alone; LexicalOnly runs the keyword leg alone.
++	// They let a caller fuse two independent candidate lists. Mutually exclusive.
++	VectorOnly  *bool `json:"vector_only,omitempty"`
++	LexicalOnly *bool `json:"lexical_only,omitempty"`
+ }
+ 
+ // ToSearchDatasetsRequest converts a single-dataset search request into the multi-dataset form.
+@@ -131,6 +141,9 @@
+ 		IncludeCompiledChunks:    req.IncludeCompiledChunks,
+ 
+ 		KnowledgeCompilationScope: req.KnowledgeCompilationScope,
++
++		VectorOnly:  req.VectorOnly,
++		LexicalOnly: req.LexicalOnly,
+ 	}
+ }
+ 

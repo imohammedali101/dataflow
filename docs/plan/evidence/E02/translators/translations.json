@@ -1,0 +1,2317 @@
+{
+ "After how many hours of operation must the boiler at Mongla stop?": [
+  "en",
+  "মোংলা স্টপে কত ঘন্টা অপারেশন অবশ্যই বয়লার থাকতে হবে?",
+  "কত ঘন্টা কাজ করার পর মংলায় বয়লারটি থামাতে হবে ?"
+ ],
+ "After how many hours of operation must the cold storage at Mongla stop?": [
+  "en",
+  "মোংলা স্টপে কত ঘন্টা অপারেশন অবশ্যই কোল্ড স্টোরেজ থাকতে হবে?",
+  "কত ঘন্টা কাজ করার পর মংলায় কোল্ড স্টোরেজ বন্ধ করতে হবে ?"
+ ],
+ "After how many hours of operation must the forklift at Sylhet stop?": [
+  "en",
+  "সিলেট স্টপে কত ঘন্টা অপারেশন করতে হবে?",
+  "কত ঘন্টা অপারেশন করার পর সিলেটে কাঁটাচামচ থামাতে হবে ?"
+ ],
+ "After how many hours of operation must the solar panel at Bogura stop?": [
+  "en",
+  "বোগুরা স্টপে সৌর প্যানেলকে কত ঘন্টা অপারেশন করতে হবে?",
+  "কত ঘন্টা কাজ করার পর বোগুরায় সৌর প্যানেলটি থামতে হবে ?"
+ ],
+ "After how many hours of operation must the solar panel at Mongla stop?": [
+  "en",
+  "মোংলা স্টপে কত ঘন্টা অপারেশন করতে হবে সৌর প্যানেল?",
+  "কত ঘন্টা কাজ করার পর মোংলায় সৌর প্যানেলটি থামতে হবে ?"
+ ],
+ "After how many hours of operation must the weighbridge at Cumilla stop?": [
+  "en",
+  "কত ঘন্টা অপারেশন পরে Cumilla স্টপ এ ওজন সেতু করতে হবে?",
+  "কত ঘন্টা কাজ করার পর কমিলায় ওয়েইব্রিজটি থামাতে হবে ?"
+ ],
+ "EQ-1037 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1037 EQ-",
+  "What is the insured value ? EQ-1037 EQ-"
+ ],
+ "EQ-1101 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1101 EQ-",
+  "What is the duration of its run ? EQ-1101 EQ-"
+ ],
+ "EQ-1184 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1184 EQ-",
+  "What is its daily production ? EQ-1184 EQ-"
+ ],
+ "EQ-1198 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1198 EQ-",
+  "What is the annual maintenance budget ? EQ-1198 EQ-"
+ ],
+ "EQ-1255 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1255 EQ-",
+  "What is its daily production ? EQ-1255 EQ-"
+ ],
+ "EQ-1264 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1264 EQ-",
+  "What is its daily production ? EQ-1264 EQ-"
+ ],
+ "EQ-1283 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1283 EQ-",
+  "What is the annual maintenance budget ? EQ-1283 EQ-"
+ ],
+ "EQ-1316 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1316 EQ-",
+  "What is the duration of its run ? EQ-1316 EQ-"
+ ],
+ "EQ-1438 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1438 EQ-",
+  "What is the insured value ? EQ-1438 EQ-"
+ ],
+ "EQ-1443 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1443 EQ-",
+  "What is the duration of its run ? EQ-1443 EQ-"
+ ],
+ "EQ-1482 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1482 EQ-",
+  "What is the annual maintenance budget ? EQ-1482 EQ-"
+ ],
+ "EQ-1600 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1600 EQ-",
+  "What is its daily production ? EQ-1600 EQ-"
+ ],
+ "EQ-1611 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1611 EQ-",
+  "What is its daily production ? EQ-1611 EQ-"
+ ],
+ "EQ-1642 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1642 EQ-",
+  "What is its daily production ? EQ-1642 EQ-"
+ ],
+ "EQ-1691 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1691 EQ-",
+  "What is its daily production ? EQ-1691 EQ-"
+ ],
+ "EQ-1710 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1710 EQ-",
+  "What is its daily production ? EQ-1710 EQ-"
+ ],
+ "EQ-1781 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1781 EQ-",
+  "What is the insured value ? EQ-1781 EQ-"
+ ],
+ "EQ-1846 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1846 EQ-",
+  "What is the duration of its run ? EQ-1846 EQ-"
+ ],
+ "EQ-1921 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1921 EQ-",
+  "What is the annual maintenance budget ? EQ-1921 EQ-"
+ ],
+ "EQ-1949 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1949 EQ-",
+  "What is the duration of its run ? EQ-1949 EQ-"
+ ],
+ "Explain the theory of relativity": [
+  "en",
+  "আপেক্ষিকতার তত্ত্ব ব্যাখ্যা কর",
+  "আপেক্ষিকতা তত্ত্ব ব্যাখ্যা করুন ।"
+ ],
+ "How many players are in a cricket team?": [
+  "en",
+  "একটি ক্রিকেট দলে কতজন খেলোয়াড় আছে?",
+  "একটি ক্রিকেট দলে কতজন খেলোয়াড় থাকে ?"
+ ],
+ "How much is the annual maintenance budget for the Barishal generator?": [
+  "en",
+  "বরিশাল জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "বরিশাল জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Bogura boiler?": [
+  "en",
+  "বোগুরা বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "বগুড়ার বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Bogura generator?": [
+  "en",
+  "বোগুরা জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "বোগুরা জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Cumilla generator?": [
+  "en",
+  "কুমিল্লা জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "ক্যামিলা জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Dinajpur cold storage?": [
+  "en",
+  "দিনাজপুর কোল্ড স্টোরেজের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "দিনাজপুর কোল্ড স্টোরেজের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Jashore cold storage?": [
+  "en",
+  "যশোর কোল্ড স্টোরেজের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "যশোরে কোল্ড স্টোরেজের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Mongla boiler?": [
+  "en",
+  "মোংলা বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "মোংলা বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Rangpur water pump?": [
+  "en",
+  "রংপুরের পানি পাম্পের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "রংপুরের জল পাম্পের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Sylhet weighbridge?": [
+  "en",
+  "সিলেটের ওজনব্রিজের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "সিলেট ওয়াইব্রিজ - এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the daily output for the Barishal water pump?": [
+  "en",
+  "বরিশাল জল পাম্পের জন্য দৈনিক আউটপুট কত?",
+  "বরিশাল জলের পাম্পের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Bogura cold storage?": [
+  "en",
+  "বোগুরা কোল্ড স্টোরেজের জন্য প্রতিদিনের আউটপুট কত?",
+  "বোগুরা কোল্ড স্টোরেজের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Bogura forklift?": [
+  "en",
+  "বোগুরা ফর্কলিফ্টের জন্য প্রতিদিনের আউটপুট কত?",
+  "বোগুরা ফোর্কলিফ্টের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Dinajpur boiler?": [
+  "en",
+  "দিনাজপুর বয়লারের জন্য দৈনিক আউটপুট কত?",
+  "দিনাজপুর বয়লারের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Dinajpur water pump?": [
+  "en",
+  "দিনাজপুর ওয়াটার পাম্পের জন্য দৈনিক আউটপুট কত?",
+  "দিনাজপুর জলের পাম্পের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Jashore solar panel?": [
+  "en",
+  "যশোর সৌর প্যানেলের জন্য দৈনিক আউটপুট কত?",
+  "যশোর সৌর প্যানেলের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Rangpur generator?": [
+  "en",
+  "রংপুর জেনারেটরের জন্য দৈনিক আউটপুট কত?",
+  "রংপুর জেনারেটরের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Sylhet water pump?": [
+  "en",
+  "সিলেটের পানি পাম্পের জন্য দৈনিক উৎপাদন কত?",
+  "সিলেট জল পাম্পের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the insured value for the Bogura conveyor belt?": [
+  "en",
+  "বোগুরা কনভেয়ার বেল্টের জন্য বীমাকৃত মান কত?",
+  "বোগুরা পরিবাহক বেল্টের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Cumilla boiler?": [
+  "en",
+  "কুমিল্লা বয়লারের জন্য বীমাকৃত মূল্য কত?",
+  "ক্যামিলা বয়লারের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Dinajpur forklift?": [
+  "en",
+  "দিনাজপুর ফর্কলিফ্টের জন্য বীমাকৃত মূল্য কত?",
+  "দিনাজপুর ফোর্কলিফ্টের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Jashore solar panel?": [
+  "en",
+  "যশোর সৌর প্যানেলের জন্য বীমাকৃত মূল্য কত?",
+  "যশোরে সৌর প্যানেলের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Mongla solar panel?": [
+  "en",
+  "মোংলা সৌর প্যানেলের জন্য বীমাকৃত মান কত?",
+  "মোংলা সৌর প্যানেলের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Sylhet weighbridge?": [
+  "en",
+  "সিলেটের ওজনব্রিজের জন্য বীমাকৃত মূল্য কত?",
+  "সিলেট ওয়াইব্রিজের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the running hours limit for the Cumilla forklift?": [
+  "en",
+  "কুমিল্লা ফর্কলিফ্টের জন্য চলমান ঘন্টা সীমা কত?",
+  "কমিলা ফোর্কলিফ্ট চালানোর সময় সীমা কত ?"
+ ],
+ "How much is the running hours limit for the Dinajpur generator?": [
+  "en",
+  "দিনাজপুর জেনারেটরের চলমান সময়সীমা কত?",
+  "দিনাজপুর জেনারেটর চালানোর সময়সীমা কত ?"
+ ],
+ "How much is the running hours limit for the Jashore cold storage?": [
+  "en",
+  "যশোর কোল্ড স্টোরেজের জন্য চলমান ঘন্টা সীমা কত?",
+  "জশোরে কোল্ড স্টোরেজের জন্য চালানোর সময় সীমা কত ?"
+ ],
+ "How much is the running hours limit for the Mongla cold storage?": [
+  "en",
+  "মোংলা কোল্ড স্টোরেজের জন্য চলমান ঘন্টা সীমা কত?",
+  "মোংলা কোল্ড স্টোরেজের জন্য চালানোর সময় সীমা কত ?"
+ ],
+ "How much is the running hours limit for the Sylhet forklift?": [
+  "en",
+  "সিলেট ফর্কলিফ্টের জন্য চলমান ঘন্টা সীমা কত?",
+  "সিলেট ফোর্কলিফ্টের জন্য দৌড়ের সময় সীমা কত ?"
+ ],
+ "How much money is set aside every year to keep the boiler at Cumilla in working order?": [
+  "en",
+  "কামিলায় বয়লারকে কাজের ক্রমে রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "কমিলার বয়লারকে কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the conveyor belt at Dinajpur in working order?": [
+  "en",
+  "কাজের ক্রমে দিনাজপুরে কনভেয়ার বেল্ট রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "দিনাজপুরে পরিবাহক বেল্টটি কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the generator at Barishal in working order?": [
+  "en",
+  "কর্মের আদেশে বারিশালে জেনারেটর রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "বরিশালে জেনারেটরকে কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the generator at Cumilla in working order?": [
+  "en",
+  "কামিলায় জেনারেটরকে কাজের ক্রমে রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "কমিলায় জেনারেটরকে কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the water pump at Rangpur in working order?": [
+  "en",
+  "কর্মের আদেশে রংপুরে পানি পাম্প রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "রংপুরের জল পাম্পটি কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the weighbridge at Sylhet in working order?": [
+  "en",
+  "সিলেটে ওজন কমানোর নির্দেশে প্রতি বছর কত টাকা বরাদ্দ রাখা হয়?",
+  "সিলেটে ওয়াইব্রিজকে কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "If the boiler at Dinajpur were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি দিনাজপুরের বয়লারটি ধ্বংস হয়ে যায়, তবে এটি কোন পরিমাণটি আচ্ছাদিত?",
+  "দিনাজপুরের বয়লারটি যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা দিয়ে ঢেকে দেওয়া হয় ?"
+ ],
+ "If the conveyor belt at Barishal were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি বারিশালের কনভেয়ার বেল্টটি ধ্বংস হয়ে যায়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "যদি বরিশালে পরিবাহক বেল্টটি ধ্বংস হয়ে যায় , তবে এটি কত টাকায় আচ্ছাদিত হয় ?"
+ ],
+ "If the forklift at Dinajpur were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি দিনাজপুরে ফর্কলিফ্ট ধ্বংস হয়ে যায়, কারণ এটি কোন পরিমাণ আচ্ছাদিত?",
+  "দিনাজপুরের কাঁটাচামচটি যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "If the solar panel at Bogura were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি বোগুরার সৌর প্যানেল ধ্বংস হয়ে যায়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "বোগুরায় সৌর প্যানেলটি যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "If the solar panel at Jashore were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি যশোরের সৌর প্যানেল ধ্বংস হয়ে যায়, তবে এটি কোন পরিমাণটি আচ্ছাদিত?",
+  "যদি যশোরে সৌর প্যানেলটি ধ্বংস হয়ে যায় , তাহলে তা কত টাকায় ঢেকে দেওয়া হবে ?"
+ ],
+ "If the solar panel at Rangpur were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি রংপুরের সৌর প্যানেল ধ্বংস হয়ে যায়, তাহলে এর পরিমাণ কোন পরিমাণ ঢেকে রাখা হয়েছে?",
+  "রংপুরের সৌর প্যানেলটি যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "If the water pump at Cumilla were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি কামিলায় জল পাম্প ধ্বংস করা হয়, কারণ এটি কোন সমষ্টি আচ্ছাদিত করা হয়?",
+  "যদি কামিলার জলের পাম্পটি ধ্বংস হয়ে যায় , তাহলে তা কত টাকার জন্য ঢেকে দেওয়া হবে ?"
+ ],
+ "If the water pump at Rangpur were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি রংপুরের পানির পাম্প ধ্বংস হয়ে যায়, তবে এর পরিমাণ কোন পরিমাণ ঢেকে রাখা হয়েছে?",
+  "রংপুরের জল পাম্পটি যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "In one day, how much does the boiler in Bogura deliver?": [
+  "en",
+  "এক দিনে, বোগুরার বয়লারটি কত সরবরাহ করে?",
+  "একদিনে বোগুরার বয়লার কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the boiler in Rangpur deliver?": [
+  "en",
+  "এক দিনে রংপুরের বয়লার কত টাকা সরবরাহ করে?",
+  "একদিনে রংপুরের বয়লার কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the cold storage in Bogura deliver?": [
+  "en",
+  "এক দিনে, বোগুরার কোল্ড স্টোরেজ কতটা সরবরাহ করে?",
+  "একদিনে , বোগুরার কোল্ড স্টোরেজ কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the generator in Bogura deliver?": [
+  "en",
+  "এক দিনে, বোগুরাতে জেনারেটর কতটা সরবরাহ করে?",
+  "একদিনে বোগুরায় জেনারেটর কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the generator in Rangpur deliver?": [
+  "en",
+  "এক দিনে রংপুরে জেনারেটর কত টাকা খরচ করে?",
+  "একদিনে রংপুরে জেনারেটর কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the water pump in Bogura deliver?": [
+  "en",
+  "এক দিনে, বোগুরাতে জল পাম্প কতটা সরবরাহ করে?",
+  "একদিনে বোগুরার জল পাম্প কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the water pump in Jashore deliver?": [
+  "en",
+  "এক দিনে, জাশোরের জল পাম্প কতটা সরবরাহ করে?",
+  "জশোরে একদিনে কত জল সরবরাহ করা হয় ?"
+ ],
+ "In one day, how much does the water pump in Sylhet deliver?": [
+  "en",
+  "একদিন সিলেটে পানি পাম্প কতটা সরবরাহ করে?",
+  "একদিনে সিলেটে কত জল সরবরাহ করা হয় ?"
+ ],
+ "What is the amount covered by insurance of the machine that moves water in Dinajpur?": [
+  "en",
+  "দিনাজপুরে পানি চলাচলকারী মেশিনের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "দিনাজপুরে জল পরিবহনের যন্ত্রের বীমা কত ?"
+ ],
+ "What is the amount covered by insurance of the pallet lifting truck in Dinajpur?": [
+  "en",
+  "দিনাজপুরে প্যালেট উত্তোলন ট্রাকের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "দিনাজপুরে প্যালেট উত্তোলন ট্রাকের বীমা কত টাকা ?"
+ ],
+ "What is the amount covered by insurance of the refrigerated warehouse in Mongla?": [
+  "en",
+  "মোংলায় রেফ্রিজারেটেড গুদামের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "মোংলায় রেফ্রিজারেটেড গুদামের বীমা কত টাকা ?"
+ ],
+ "What is the amount covered by insurance of the steam-making unit in Dinajpur?": [
+  "en",
+  "দিনাজপুরে স্টিম-মেকিং ইউনিটের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "দিনাজপুরে বাষ্প তৈরির ইউনিটের বীমা দ্বারা কত টাকা কভার করা হয় ?"
+ ],
+ "What is the amount covered by insurance of the sunlight electricity panel in Rangpur?": [
+  "en",
+  "রংপুরে সূর্যালোক বিদ্যুৎ প্যানেলের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "রংপুরে সূর্যালোক বিদ্যুৎ প্যানেলের বীমা দ্বারা কত টাকা অন্তর্ভুক্ত ?"
+ ],
+ "What is the annual maintenance budget for asset EQ-1029-01?": [
+  "en",
+  "সম্পদের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত? EQ-1029-01",
+  "সম্পদের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? EQ-1029-01"
+ ],
+ "What is the annual maintenance budget for asset EQ-1150-04?": [
+  "en",
+  "সম্পদের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত? EQ-1150-04",
+  "সম্পদের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? EQ-1150-04"
+ ],
+ "What is the annual maintenance budget for asset EQ-1501-03?": [
+  "en",
+  "সম্পদের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত? EQ-1501-03",
+  "সম্পদের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? EQ-1501-03"
+ ],
+ "What is the annual maintenance budget for asset EQ-1715-01?": [
+  "en",
+  "সম্পদের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত? EQ-1715-01",
+  "সম্পদের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? EQ-1715-01"
+ ],
+ "What is the annual maintenance budget of the elevator in Sylhet?": [
+  "en",
+  "সিলেটে লিফটের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "সিলেটে লিফটের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "What is the annual maintenance budget of the tractor in Mongla?": [
+  "en",
+  "মোংলায় ট্রাক্টরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "মোংলায় ট্র্যাক্টরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "What is the daily output for asset EQ-1062-11?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1062-11",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1062-11"
+ ],
+ "What is the daily output for asset EQ-1285-03?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1285-03",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1285-03"
+ ],
+ "What is the daily output for asset EQ-1347-02?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1347-02",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1347-02"
+ ],
+ "What is the daily output for asset EQ-1427-03?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1427-03",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1427-03"
+ ],
+ "What is the daily output for asset EQ-1634-12?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1634-12",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1634-12"
+ ],
+ "What is the daily output for asset EQ-1839-04?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1839-04",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1839-04"
+ ],
+ "What is the daily output of the boiler in Khulna?": [
+  "en",
+  "খুলনায় বয়লারের দৈনিক উৎপাদন কত?",
+  "খুলনায় বয়লারের দৈনিক উৎপাদন কত ?"
+ ],
+ "What is the daily output of the generator in Narsingdi?": [
+  "en",
+  "নরসিংদিতে জেনারেটরের দৈনিক আউটপুট কত?",
+  "নরসিংদিতে দৈনিক উৎপাদন কত ?"
+ ],
+ "What is the insured value for asset EQ-1025-04?": [
+  "en",
+  "সম্পদের জন্য বীমাকৃত মূল্য কত? EQ-1025-04",
+  "সম্পদের বীমাকৃত মূল্য কত ? EQ-1025-04"
+ ],
+ "What is the insured value for asset EQ-1128-12?": [
+  "en",
+  "সম্পদের জন্য বীমাকৃত মূল্য কত? EQ-1128-12",
+  "সম্পদের বীমাকৃত মূল্য কত ? EQ-1128-12"
+ ],
+ "What is the insured value for asset EQ-1592-02?": [
+  "en",
+  "সম্পদের জন্য বীমাকৃত মূল্য কত? EQ-1592-02",
+  "সম্পদের বীমাকৃত মূল্য কত ? EQ-1592-02"
+ ],
+ "What is the insured value for asset EQ-1649-01?": [
+  "en",
+  "সম্পদের জন্য বীমাকৃত মূল্য কত? EQ-1649-01",
+  "সম্পদের বীমাকৃত মূল্য কত ? EQ-1649-01"
+ ],
+ "What is the insured value of the elevator in Sylhet?": [
+  "en",
+  "সিলেটে লিফটের বীমাকৃত মূল্য কত?",
+  "সিলেটে লিফটের বীমাকৃত মূল্য কত ?"
+ ],
+ "What is the insured value of the tractor in Mongla?": [
+  "en",
+  "মোংলায় ট্রাক্টরের বীমাকৃত মূল্য কত?",
+  "মোংলায় ট্র্যাক্টরের বীমাকৃত মূল্য কত ?"
+ ],
+ "What is the longest time it may operate of the pallet lifting truck in Sylhet?": [
+  "en",
+  "সিলেটে প্যালেট উত্তোলনের ট্রাকটি সবচেয়ে বেশি সময় কাজ করতে পারে?",
+  "সিলেটে প্যালেট উত্তোলন ট্রাকটি সবচেয়ে দীর্ঘ সময় ধরে চলতে পারে ?"
+ ],
+ "What is the longest time it may operate of the refrigerated warehouse in Sylhet?": [
+  "en",
+  "সিলেটে রেফ্রিজারেটেড গুদামে সবচেয়ে বেশি সময় কাজ করতে পারে কোনটি?",
+  "সিলেটে রেফ্রিজারেটেড গুদামে এটি কতদিন কাজ করতে পারে ?"
+ ],
+ "What is the longest time it may operate of the sunlight electricity panel in Jashore?": [
+  "en",
+  "যশোরে সূর্যের আলো বিদ্যুৎ প্যানেলে সবচেয়ে বেশি সময় কাজ করতে পারে কোনটি?",
+  "জশোরে সূর্যালোকের বিদ্যুৎ প্যানেলটি কতক্ষণ কাজ করতে পারে ?"
+ ],
+ "What is the longest time it may operate of the truck weighing scale in Bogura?": [
+  "en",
+  "বোগুরায় ট্রাকের ওজন স্কেলের সবচেয়ে বেশি সময় এটি পরিচালনা করতে পারে?",
+  "বোগুরায় ওজন স্কেলের দীর্ঘতম সময় এটি চলতে পারে ?"
+ ],
+ "What is the longest time it may operate of the truck weighing scale in Dinajpur?": [
+  "en",
+  "দিনাজপুরে ট্রাকের ওজন স্কেলের সবচেয়ে বেশি সময় কাজ করতে পারে কোনটি?",
+  "দিনাজপুরে ওজন স্কেলের ট্রাকটি সবচেয়ে দীর্ঘ সময় ধরে চলতে পারে ?"
+ ],
+ "What is the production per day of the backup power unit in Jashore?": [
+  "en",
+  "যশোরে ব্যাকআপ পাওয়ার ইউনিটের প্রতিদিন উৎপাদন কত?",
+  "যশোরে ব্যাকআপ পাওয়ার ইউনিটের প্রতিদিন উৎপাদন কত ?"
+ ],
+ "What is the production per day of the machine that moves water in Bogura?": [
+  "en",
+  "বোগুরায় জল স্থানান্তরকারী মেশিনের প্রতিদিন উত্পাদন কী?",
+  "বোগুরায় প্রতিদিন যে যন্ত্রটি জল পরিবহন করে তার উৎপাদন কত ?"
+ ],
+ "What is the production per day of the machine that moves water in Rangpur?": [
+  "en",
+  "রংপুরে পানি চলাচলকারী যন্ত্রের প্রতিদিন উৎপাদন কত?",
+  "রংপুরে প্রতিদিন যে যন্ত্রটি জল পরিবহন করে তার উৎপাদন কত ?"
+ ],
+ "What is the production per day of the refrigerated warehouse in Bogura?": [
+  "en",
+  "বগুড়ায় রেফ্রিজারেটেড গুদামের প্রতিদিন উৎপাদন কত?",
+  "বোগুরায় প্রতিদিন রেফ্রিজারেটেড গুদামের উৎপাদন কত ?"
+ ],
+ "What is the production per day of the steam-making unit in Rangpur?": [
+  "en",
+  "রংপুরে স্টিম-মেকিং ইউনিটের উৎপাদন কত?",
+  "রংপুরে প্রতিদিন বাষ্প উৎপাদন কত ?"
+ ],
+ "What is the running hours limit for asset EQ-1119-01?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1119-01",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1119-01"
+ ],
+ "What is the running hours limit for asset EQ-1158-11?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1158-11",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1158-11"
+ ],
+ "What is the running hours limit for asset EQ-1210-01?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1210-01",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1210-01"
+ ],
+ "What is the running hours limit for asset EQ-1428-03?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1428-03",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1428-03"
+ ],
+ "What is the running hours limit for asset EQ-1515-04?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1515-04",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1515-04"
+ ],
+ "What is the running hours limit for asset EQ-1831-04?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1831-04",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1831-04"
+ ],
+ "What is the running hours limit for asset EQ-1935-04?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1935-04",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1935-04"
+ ],
+ "What is the running hours limit of the elevator in Sylhet?": [
+  "en",
+  "সিলেটে লিফটের চলমান ঘণ্টাসীমা কত?",
+  "সিলেটে লিফটের দৌড়ের সময়সীমা কত ?"
+ ],
+ "What is the running hours limit of the tractor in Mongla?": [
+  "en",
+  "মোংলায় ট্র্যাক্টরের চলমান ঘন্টা সীমা কত?",
+  "মোংলায় ট্র্যাক্টর চালানোর সময়সীমা কত ?"
+ ],
+ "What is the yearly upkeep money of the backup power unit in Cumilla?": [
+  "en",
+  "কুমিল্লার ব্যাকআপ পাওয়ার ইউনিটের বার্ষিক ঊণপক্কিত টাকা কত?",
+  "ক্যামিলায় ব্যাকআপ পাওয়ার ইউনিটের বার্ষিক রক্ষণাবেক্ষণ অর্থ কত ?"
+ ],
+ "What is the yearly upkeep money of the moving transport belt in Dinajpur?": [
+  "en",
+  "দিনাজপুরে চলমান পরিবহন বেল্টের বার্ষিক রক্ষণাবেক্ষণের অর্থ কী?",
+  "দিনাজপুরে চলমান পরিবহন বেল্টের বার্ষিক রক্ষণাবেক্ষণ অর্থ কত ?"
+ ],
+ "What is the yearly upkeep money of the refrigerated warehouse in Dinajpur?": [
+  "en",
+  "দিনাজপুরে রেফ্রিজারেটেড গুদামের বার্ষিক রক্ষণাবেক্ষণের অর্থ কী?",
+  "দিনাজপুরে রেফ্রিজারেটেড গুদামের বার্ষিক রক্ষণাবেক্ষণের অর্থ কত ?"
+ ],
+ "What is the yearly upkeep money of the truck weighing scale in Cumilla?": [
+  "en",
+  "কুমিল্লায় ট্রাকের ওজন স্কেলের বার্ষিক ঊণপক্কির টাকা কত?",
+  "কমিলায় ওজনের ট্রাকটির বার্ষিক রক্ষণাবেক্ষণের অর্থ কত ?"
+ ],
+ "When does the train to Khulna leave?": [
+  "en",
+  "খুলনার ট্রেন কখন ছাড়বে?",
+  "খুলনার ট্রেন কখন ছাড়বে ?"
+ ],
+ "Who won the football world cup in 1998?": [
+  "en",
+  "১৯৯৮ সালে ফুটবল বিশ্বকাপ কে জিতেছিলেন?",
+  "1998 সালে কে ফুটবল বিশ্বকাপ জিতেছিল ?"
+ ],
+ "annual maintenance budget of EQ-1284": [
+  "en",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1284",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1284"
+ ],
+ "annual maintenance budget of EQ-1533": [
+  "en",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1533",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1533"
+ ],
+ "asset EQ-9999999": [
+  "en",
+  "সম্পদ EQ-9999999",
+  "সম্পদ EQ-9999999"
+ ],
+ "daily output of EQ-1041": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1041",
+  "দৈনিক উৎপাদন EQ-1041"
+ ],
+ "daily output of EQ-1066": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1066",
+  "দৈনিক উৎপাদন EQ-1066"
+ ],
+ "daily output of EQ-1476": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1476",
+  "দৈনিক উৎপাদন EQ-1476"
+ ],
+ "daily output of EQ-1698": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1698",
+  "দৈনিক উৎপাদন EQ-1698"
+ ],
+ "daily output of EQ-1876": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1876",
+  "দৈনিক উৎপাদন EQ-1876"
+ ],
+ "daily output of EQ-1897": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1897",
+  "দৈনিক উৎপাদন EQ-1897"
+ ],
+ "insured value of EQ-1123": [
+  "en",
+  "বীমাকৃত মান EQ-1123",
+  "এর বীমাকৃত মূল্য EQ-1123"
+ ],
+ "insured value of EQ-1188": [
+  "en",
+  "বীমাকৃত মান EQ-1188",
+  "এর বীমাকৃত মূল্য EQ-1188"
+ ],
+ "insured value of EQ-1222": [
+  "en",
+  "বীমাকৃত মান EQ-1222",
+  "এর বীমাকৃত মূল্য EQ-1222"
+ ],
+ "insured value of EQ-1257": [
+  "en",
+  "বীমাকৃত মান EQ-1257",
+  "এর বীমাকৃত মূল্য EQ-1257"
+ ],
+ "insured value of EQ-1471": [
+  "en",
+  "বীমাকৃত মান EQ-1471",
+  "এর বীমাকৃত মূল্য EQ-1471"
+ ],
+ "recipe for chocolate cake": [
+  "en",
+  "চকলেট কেক জন্য রেসিপি",
+  "চকলেট কেকের রেসিপি"
+ ],
+ "running hours limit of EQ-1038": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1038",
+  "দৌড়ের সময় সীমা EQ-1038"
+ ],
+ "running hours limit of EQ-1205": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1205",
+  "দৌড়ের সময় সীমা EQ-1205"
+ ],
+ "running hours limit of EQ-1343": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1343",
+  "দৌড়ের সময় সীমা EQ-1343"
+ ],
+ "running hours limit of EQ-1390": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1390",
+  "দৌড়ের সময় সীমা EQ-1390"
+ ],
+ "running hours limit of EQ-1572": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1572",
+  "দৌড়ের সময় সীমা EQ-1572"
+ ],
+ "running hours limit of EQ-1720": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1720",
+  "দৌড়ের সময় সীমা EQ-1720"
+ ],
+ "আমার ব্যাংক হিসাব কীভাবে খুলব?": [
+  "bn",
+  "How to open my bank account?",
+  "How do I open a bank account ?"
+ ],
+ "কুমিল্লা site এর weighbridge এর daily output কত?": [
+  "en",
+  "সাইট এর ওজনব্রিজ দৈনিক আউটপুট এর? site weighbridge daily output",
+  "কমিলা সাইট আর উইব্রিজ এবং দৈনিক আউটপুট কত ? site weighbridge daily output"
+ ],
+ "কুমিল্লা এর ওজন সেতু এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of the Weight Bridge of Comilla?",
+  "What is the annual maintenance budget of Comilla 's Weigh Bridge ?"
+ ],
+ "কুমিল্লা এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of the generator of Comilla?",
+  "What is the annual maintenance budget of Comilla 's generator ?"
+ ],
+ "কুমিল্লা এর বয়লার এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of daily production of the boiler of Comilla?",
+  "What is the daily production of Comilla 's boilers ?"
+ ],
+ "কুমিল্লা এর বয়লার এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price of the boiler of Comilla?",
+  "What is the insured value of Comilla 's boiler ?"
+ ],
+ "কুমিল্লার ওজন সেতু সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of hours of bridge in Comilla?",
+  "What is the maximum number of hours that a weight bridge in Comilla can run ?"
+ ],
+ "কুমিল্লার পানির পাম্প কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is in the water pump in Cumilla?",
+  "How much is the water pump insured for in Comilla ?"
+ ],
+ "কুমিল্লার বয়লার ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year to keep the boiler in Kuala Lumpur?",
+  "How much is allocated every year to keep the Comilla boilers in order ?"
+ ],
+ "চাঁদে প্রথম কে হেঁটেছিলেন?": [
+  "bn",
+  "Who was the first to walk on the moon?",
+  "Who was the first to walk on the moon ?"
+ ],
+ "দিনাজপুর site এর cold storage এর daily output কত?": [
+  "en",
+  "দিনাজ সাইট এর কোল্ড স্টোরেজ দৈনিক আউটপুট এর? site cold storage daily output",
+  "দিনজপুর সাইট কি কোল্ড স্টোরেজ এবং দৈনিক আউটপুট কত ? site cold storage daily output"
+ ],
+ "দিনাজপুর site এর conveyor belt এর insured value কত?": [
+  "en",
+  "১০০০০০০০০০০০০০০০০০০০০০০০০০০০০০০০�� site conveyor belt insured value",
+  "দিনাজপুর সাইট আর পরিবাহক বেল্ট আর বীমাকৃত মূল্য কত ? site conveyor belt insured value"
+ ],
+ "দিনাজপুর site এর generator এর daily output কত?": [
+  "en",
+  "দিনাজ যুগ যুগান্তরের সাইট জেনারেটরের দৈনিক এর আউটপুট? site generator daily output",
+  "দিনজপুর সাইট আর জেনারেটর এবং দৈনিক আউটপুট কত ? site generator daily output"
+ ],
+ "দিনাজপুর এর ওজন সেতু এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the bridge of Dinajpur?",
+  "What is the duration of Dinajpur 's weight bridge ?"
+ ],
+ "দিনাজপুর এর কনভেয়র বেল্ট এর চলার সময়সীমা কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of money or money spent on the conveyor belt of Dinajpur?",
+  "What is the duration of Dinajpur 's conveyor belt ?"
+ ],
+ "দিনাজপুর এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of Dinajpur generator?",
+  "What is the annual maintenance budget of Dinajpur 's generator ?"
+ ],
+ "দিনাজপুর এর পানির পাম্প এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price of Dinajpur's water pump?",
+  "What is the insured value of Dinajpur 's water pump ?"
+ ],
+ "দিনাজপুর এর ফর্কলিফট এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price of forklift in Dinajpur?",
+  "What is the insured value of Dinajpur 's forklift ?"
+ ],
+ "দিনাজপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of the insured value of the solar panel of Dinajpur?",
+  "What is the insured value of solar panels in Dinajpur ?"
+ ],
+ "দিনাজপুরর ওজন সেতু সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of hours of Dinajpur's weight bridge?",
+  "What is the maximum number of hours that a weight bridge in Dinajpur can run ?"
+ ],
+ "দিনাজপুরর পানির পাম্প কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured by the water pump in Dinajpur?",
+  "How much is the water pump insured in Dinajpur ?"
+ ],
+ "দিনাজপুরর বয়লার কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured in Dinajpur?",
+  "How much is the Dinajpur boiler insured for ?"
+ ],
+ "বগুড়া site এর boiler এর insured value কত?": [
+  "en",
+  "সাইট এর বয়লার এর বীমাকৃত মান? site boiler insured value",
+  "বগুড়ার বয়লার এবং বীমাকৃত মূল্য কত ? site boiler insured value"
+ ],
+ "বগুড়া site এর water pump এর annual maintenance budget কত?": [
+  "en",
+  "সাইট এর জল পাম্প বার্ষিক রক্ষণাবেক্ষণ বাজেট? site water pump annual maintenance budget",
+  "বাগড়া সাইট আর ওয়াটার পাম্প আর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? site water pump annual maintenance budget"
+ ],
+ "বগুড়া এর ওজন সেতু এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the length of the bridge?",
+  "What is the duration of Bogra 's weight bridge ?"
+ ],
+ "বগুড়া এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of Bogra generator?",
+  "What is the annual maintenance budget of Bogra 's generator ?"
+ ],
+ "বগুড়া এর পানির পাম্প এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of insured in the water pump of Bogra?",
+  "What is the insured value of a Bogra water pump ?"
+ ],
+ "বগুড়া এর সৌর প্যানেল এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the solar panel of Bogra?",
+  "What is the running time of Bogra 's solar panel ?"
+ ],
+ "বগুড়া এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price of Bogra's solar panel?",
+  "What is the insured price of solar panels in Bogra ?"
+ ],
+ "বগুড়ার ওজন সেতু সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of hours of bridge running in Bogra?",
+  "What is the maximum number of hours that Bogra weight bridge can run ?"
+ ],
+ "বগুড়ার পানির পাম্প দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much water pumps are produced in a day?",
+  "How much does the water pump in Bogra produce per day ?"
+ ],
+ "বগুড়ার সৌর প্যানেল কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured by Bogra's solar panel?",
+  "How much is Bogra 's solar panel insured ?"
+ ],
+ "বগুড়ার হিমাগার দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much is the production of the day?",
+  "How much does the refrigerator in Bogra produce per day ?"
+ ],
+ "বরিশাল site এর forklift এর annual maintenance budget কত?": [
+  "en",
+  "সাইট এর ফর্কলিফ্ট বার্ষিক রক্ষণাবেক্ষণ বাজেট? site forklift annual maintenance budget",
+  "বারিসাল সাইট এবং বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? site forklift annual maintenance budget"
+ ],
+ "বরিশাল site এর generator এর daily output কত?": [
+  "en",
+  "সাইট এর জেনারেটর দৈনিক আউটপুট? site generator daily output",
+  "বাজার সাইট এবং জেনারেটর দৈনিক আউটপুট কত ? site generator daily output"
+ ],
+ "বরিশাল এর ওজন সেতু এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the daily production of the weight of the bridge?",
+  "What is the daily production of Barisal 's weight bridge ?"
+ ],
+ "বরিশাল এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of the generator of Barisal?",
+  "What is the annual maintenance budget of Barisal 's generator ?"
+ ],
+ "বরিশাল এর ফর্কলিফট এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of the insurance insured of Barisal?",
+  "What is the insured value of Barisal 's Forklift ?"
+ ],
+ "বরিশাল এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of insured in the boiler of Barisal?",
+  "What is the insured value of a boiler in Barisal ?"
+ ],
+ "বরিশাল এর হিমাগার এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of the iceberg?",
+  "What is the daily production of Barisal 's glacier ?"
+ ],
+ "বরিশালর হিমাগার দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much is the production of the iceberg in the day?",
+  "How much does the Barisal glacier produce in a day ?"
+ ],
+ "মোংলা site এর conveyor belt এর annual maintenance budget কত?": [
+  "en",
+  "উ০০০০০০০০০০০০০০০০০০০০০০০০০০০০০০০�� site conveyor belt annual maintenance budget",
+  "মেলা সাইট এবং পরিবাহক বেল্ট বা বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? site conveyor belt annual maintenance budget"
+ ],
+ "মোংলা site এর generator এর daily output কত?": [
+  "en",
+  "মো��ধ সাইট জেনারেটরের দৈনিক এর আউটপুট এর? site generator daily output",
+  "মেলা সাইট এআর জেনারেটর এবং দৈনিক আউটপুট কত ? site generator daily output"
+ ],
+ "মোংলা site এর water pump এর insured value কত?": [
+  "en",
+  "উনালা সাইট এর জল পাম্প এর বীমা মূল্য? site water pump insured value",
+  "মেলা সাইট আর জলের পাম্পের বীমাকৃত মূল্য কত ? site water pump insured value"
+ ],
+ "মোংলা এর ফর্কলিফট এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price of Forklift of Mongla?",
+  "What is the insured value of Mongla 's forklift ?"
+ ],
+ "মোংলা এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of money or insured value of Mongla's boiler?",
+  "What is the insured value of Mongla 's boiler ?"
+ ],
+ "মোংলা এর সৌর প্যানেল এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of money or insured value of Mongla's solar panel?",
+  "What is the insured value of Mongla 's solar panels ?"
+ ],
+ "মোংলা এর হিমাগার এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of daily production of Mongla?",
+  "What is the daily production of Mongla 's refrigerator ?"
+ ],
+ "মোংলার ফর্কলিফট কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured by Mongla?",
+  "How much is a Mongler Forklift insured for ?"
+ ],
+ "মোংলার হিমাগার কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured by Mongla?",
+  "How much is the Mongla refrigerator insured ?"
+ ],
+ "যশোর site এর boiler এর daily output কত?": [
+  "en",
+  "সাইট এর বয়লার এর দৈনিক আউটপুট? site boiler daily output",
+  "ইশোয়ার সাইট এর বয়লার এবং দৈনিক আউটপুট কত ? site boiler daily output"
+ ],
+ "যশোর site এর generator এর annual maintenance budget কত?": [
+  "en",
+  "সাইট এর জেনারেটর বার্ষিক রক্ষণাবেক্ষণ বাজেট এর? site generator annual maintenance budget",
+  "ইশোয়ার সাইট এআর জেনারেটর এবং বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? site generator annual maintenance budget"
+ ],
+ "যশোর site এর weighbridge এর annual maintenance budget কত?": [
+  "en",
+  "সাইট এর ওজন ব্রিজ বার্ষিক রক্ষণাবেক্ষণ বাজেট? site weighbridge annual maintenance budget",
+  "যশোর সাইট আর ওয়াইব্রিজ বা বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? site weighbridge annual maintenance budget"
+ ],
+ "যশোর এর কনভেয়র বেল্ট এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the daily production of the conveyor belt of Jessore?",
+  "What is the daily output of Jessore 's conveyor belt ?"
+ ],
+ "যশোর এর জেনারেটর এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of Jessore's generator?",
+  "What is the daily output of Jessore 's generator ?"
+ ],
+ "যশোর এর পানির পাম্প এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of water pumps in Jessore?",
+  "What is the daily output of water pump in Jessore ?"
+ ],
+ "যশোর এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of insured in the boiler of Jessore?",
+  "What is the insured value of a boiler in Jessore ?"
+ ],
+ "যশোর এর সৌর প্যানেল এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the daily production of the solar panel of Jessore?",
+  "What is the daily production of solar panels in Jessore ?"
+ ],
+ "যশোর এর হিমাগার এর চলার সময়সীমা কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of money or money spent on the iceberg?",
+  "What is the running time of Jessore 's refrigerator ?"
+ ],
+ "যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much water pumps are produced in a day?",
+  "How much does the water pump in Jessore produce per day ?"
+ ],
+ "রংপুর site এর boiler এর insured value কত?": [
+  "en",
+  "সাইট এর বয়লার এর বীমা মূল্য? site boiler insured value",
+  "বয়লার এবং বীমা মূল্য কত ? site boiler insured value"
+ ],
+ "রংপুর site এর conveyor belt এর insured value কত?": [
+  "en",
+  "সাইট এর পরিবাহক বেল্ট এরের মান বীমাকৃত মান? site conveyor belt insured value",
+  "পরিবাহক বেল্ট এবং বীমা মূল্য কত ? site conveyor belt insured value"
+ ],
+ "রংপুর site এর weighbridge এর annual maintenance budget কত?": [
+  "en",
+  "সাইট এর ওজনব্রিজ এর বার্ষিক রক্ষণাবেক্ষণ বাজেট? site weighbridge annual maintenance budget",
+  "র্যানপুর সাইট আর ওয়াইব্রিজ বা বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? site weighbridge annual maintenance budget"
+ ],
+ "রংপুর এর জেনারেটর এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the generator of Rangpur?",
+  "What is the running time of Rangpur 's generator ?"
+ ],
+ "রংপুর এর পানির পাম্প এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of water pumps in Rangpur?",
+  "What is the daily output of water pump in Rangpur ?"
+ ],
+ "রংপুর এর পানির পাম্প এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the cost of the water pump in Rangpur?",
+  "What is the insured value of Rangpur 's water pump ?"
+ ],
+ "রংপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of Rangpur?",
+  "What is the annual maintenance budget of Rangpur 's forklift ?"
+ ],
+ "রংপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the price of the solar panel of Rangpur?",
+  "What is the insured value of Rangpur 's solar panels ?"
+ ],
+ "রংপুরর জেনারেটর দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much of the generators in Rangpur produce every day?",
+  "How much does the generator in Rangpur produce per day ?"
+ ],
+ "রংপুরর পানির পাম্প কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured by the water pump in Rangpur?",
+  "How much is the water pump in Rangpur insured for ?"
+ ],
+ "রংপুরর পানির পাম্প দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much water pumps in Rangpur are produced per day?",
+  "How much does the water pump in Rangpur produce per day ?"
+ ],
+ "রংপুরর বয়লার দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much is the production of the day in Rangpur?",
+  "How much does the Rangpur boiler produce in a day ?"
+ ],
+ "সিলেট site এর boiler এর annual maintenance budget কত?": [
+  "en",
+  "সাইট এর বয়লার এর বার্ষিক রক্ষণাবেক্ষণ বাজেট? site boiler annual maintenance budget",
+  "সিলেট সাইট বা বয়লার অথবা বার্ষিক রক্ষণাবেক্ষণ বাজেট ? site boiler annual maintenance budget"
+ ],
+ "সিলেট site এর cold storage এর insured value কত?": [
+  "en",
+  "সাইট এর ঠান্ডা স্টোরেজ এর বীমা মূল্য? site cold storage insured value",
+  "সিলেট সাইট আর কোল্ড স্টোরেজ এর বীমা মূল্য কত ? site cold storage insured value"
+ ],
+ "সিলেট site এর forklift এর insured value কত?": [
+  "en",
+  "সাইট এর ফর্কলিফ্টের মধ্যে এর বীমাকৃত মান? site forklift insured value",
+  "সেলেট সাইট আর ফোর্কলিফ্ট এর বীমাকৃত মূল্য কত ? site forklift insured value"
+ ],
+ "সিলেট site এর water pump এর running hours limit কত?": [
+  "en",
+  "সাইট এর জল পাম্প চলমান ঘন্টা সীমা? site water pump running hours limit",
+  "সিলেট সাইট বা জল পাম্প এবং চালানোর সময় সীমা কত ? site water pump running hours limit"
+ ],
+ "সিলেট এর ওজন সেতু এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the cost of the insured bridge?",
+  "What is the insured value of Sylhet 's weight bridge ?"
+ ],
+ "সিলেট এর কনভেয়র বেল্ট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of Sylhet's conveyor belt?",
+  "What is the annual maintenance budget of Sylhet 's conveyor belt ?"
+ ],
+ "সিলেট এর পানির পাম্প এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of Sylhet's water pump?",
+  "What is the annual maintenance budget of Sylhet 's water pump ?"
+ ],
+ "সিলেট এর ফর্কলিফট এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of daily production of forklift in Sylhet?",
+  "What is the daily production of Sylhet 's forklift ?"
+ ],
+ "সিলেট এর হিমাগার এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the silhouette?",
+  "What is the running time of Sylhet 's cold storage ?"
+ ],
+ "সিলেটর ওজন সেতু ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year on the bridge?",
+  "How much is allocated each year to keep the Sylhet weight bridge in order ?"
+ ],
+ "সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of hours in Sylhet?",
+  "What is the maximum number of hours that a Sylhet refrigerator can run ?"
+ ],
+ "After how many hours of operation must the cold storage at Jashore stop?": [
+  "en",
+  "জাশোর স্টপে কত ঘন্টা অপারেশন অবশ্যই কোল্ড স্টোরেজ থাকতে হবে?",
+  "কত ঘন্টা কাজ করার পর যশোরে কোল্ড স্টোরেজ বন্ধ করতে হবে ?"
+ ],
+ "After how many hours of operation must the cold storage at Sylhet stop?": [
+  "en",
+  "সিলেট স্টপে কত ঘন্টা অস্ত্রোপচারের পরে কোল্ড স্টোরেজ থাকতে হবে?",
+  "কত ঘন্টা কাজ করার পর সিলেটে কোল্ড স্টোরেজ বন্ধ করতে হবে ?"
+ ],
+ "After how many hours of operation must the generator at Rangpur stop?": [
+  "en",
+  "রংপুর স্টপে জেনারেটরের কত ঘন্টা অপারেশন করতে হবে?",
+  "কত ঘন্টা কাজ করার পর রংপুরে জেনারেটরটি থামতে হবে ?"
+ ],
+ "After how many hours of operation must the solar panel at Jashore stop?": [
+  "en",
+  "জাশোর স্টপে কত ঘন্টা অপারেশন করতে হবে সৌর প্যানেল?",
+  "কত ঘন্টা কাজ করার পর যশোরে সৌর প্যানেলটি থামাতে হবে ?"
+ ],
+ "After how many hours of operation must the weighbridge at Bogura stop?": [
+  "en",
+  "বোগুরা স্টপে কত ঘন্টা অপারেশনের পরে ওজনব্রিজটি অবশ্যই?",
+  "কত ঘন্টা কাজ করার পর বগুড়ায় ওয়াইব্রিজটি থামতে হবে ?"
+ ],
+ "After how many hours of operation must the weighbridge at Dinajpur stop?": [
+  "en",
+  "দিনাজপুর স্টপে কত ঘন্টা অপারেশন অবশ্যই ওজনব্রিজ করতে হবে?",
+  "কত ঘন্টা কাজ করার পর দিনাজপুরে ওয়াইব্রিজটি থামতে হবে ?"
+ ],
+ "EQ-1086 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1086 EQ-",
+  "What is the insured value ? EQ-1086 EQ-"
+ ],
+ "EQ-1133 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1133 EQ-",
+  "What is the duration of its run ? EQ-1133 EQ-"
+ ],
+ "EQ-1192 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1192 EQ-",
+  "What is its daily production ? EQ-1192 EQ-"
+ ],
+ "EQ-1217 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1217 EQ-",
+  "What is the duration of its run ? EQ-1217 EQ-"
+ ],
+ "EQ-1262 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1262 EQ-",
+  "What is the annual maintenance budget ? EQ-1262 EQ-"
+ ],
+ "EQ-1273 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1273 EQ-",
+  "What is the annual maintenance budget ? EQ-1273 EQ-"
+ ],
+ "EQ-1302 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1302 EQ-",
+  "What is the duration of its run ? EQ-1302 EQ-"
+ ],
+ "EQ-1317 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1317 EQ-",
+  "What is the annual maintenance budget ? EQ-1317 EQ-"
+ ],
+ "EQ-1440 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1440 EQ-",
+  "What is the insured value ? EQ-1440 EQ-"
+ ],
+ "EQ-1457 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1457 EQ-",
+  "What is the insured value ? EQ-1457 EQ-"
+ ],
+ "EQ-1485 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1485 EQ-",
+  "What is its daily production ? EQ-1485 EQ-"
+ ],
+ "EQ-1607 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1607 EQ-",
+  "What is the annual maintenance budget ? EQ-1607 EQ-"
+ ],
+ "EQ-1625 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1625 EQ-",
+  "What is the insured value ? EQ-1625 EQ-"
+ ],
+ "EQ-1672 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1672 EQ-",
+  "What is the insured value ? EQ-1672 EQ-"
+ ],
+ "EQ-1692 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1692 EQ-",
+  "What is the annual maintenance budget ? EQ-1692 EQ-"
+ ],
+ "EQ-1767 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1767 EQ-",
+  "What is the insured value ? EQ-1767 EQ-"
+ ],
+ "EQ-1811 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget? EQ-1811 EQ-",
+  "What is the annual maintenance budget ? EQ-1811 EQ-"
+ ],
+ "EQ-1862 এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the movement? EQ-1862 EQ-",
+  "What is the duration of its run ? EQ-1862 EQ-"
+ ],
+ "EQ-1931 এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price? EQ-1931 EQ-",
+  "What is the insured value ? EQ-1931 EQ-"
+ ],
+ "EQ-1951 এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production? EQ-1951 EQ-",
+  "What is its daily production ? EQ-1951 EQ-"
+ ],
+ "How do I renew a passport?": [
+  "en",
+  "আমি কিভাবে পাসপোর্ট নবায়ন করব?",
+  "আমি কিভাবে পাসপোর্ট নবায়ন করব ?"
+ ],
+ "How much is the annual maintenance budget for the Barishal boiler?": [
+  "en",
+  "বরিশাল বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "বরিশাল বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Barishal water pump?": [
+  "en",
+  "বরিশাল জল পাম্পের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "বরিশাল জল পাম্পের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Bogura forklift?": [
+  "en",
+  "বোগুরা ফর্কলিফ্টের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "বগুড়ার কাঁটাচামচের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Cumilla boiler?": [
+  "en",
+  "কুমিল্লা বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "ক্যামিলা বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Cumilla solar panel?": [
+  "en",
+  "কুমিল্লা সোলার প্যানেলের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "কমিলা সৌর প্যানেলের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Jashore boiler?": [
+  "en",
+  "যশোর বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "যশোরে বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Jashore solar panel?": [
+  "en",
+  "যশোর সৌর প্যানেলের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "যশোরে সৌর প্যানেলের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Rangpur solar panel?": [
+  "en",
+  "রংপুর সৌর প্যানেলের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "রংপুর সৌর প্যানেলের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the annual maintenance budget for the Sylhet generator?": [
+  "en",
+  "সিলেট জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "সিলেট জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "How much is the daily output for the Barishal boiler?": [
+  "en",
+  "বরিশাল বয়লারের জন্য দৈনিক উৎপাদন কত?",
+  "বরিশাল বয়লারের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Bogura boiler?": [
+  "en",
+  "বোগুরা বয়লারের জন্য প্রতিদিনের আউটপুট কত?",
+  "বোগুরা বয়লারের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Bogura conveyor belt?": [
+  "en",
+  "বোগুরা কনভেয়ার বেল্টের জন্য দৈনিক আউটপুট কত?",
+  "বোগুরা পরিবাহক বেল্টের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Cumilla generator?": [
+  "en",
+  "কুমিল্লা জেনারেটরের জন্য দৈনিক আউটপুট কত?",
+  "ক্যামিলা জেনারেটরের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Dinajpur conveyor belt?": [
+  "en",
+  "দিনাজপুর কনভেয়ার বেল্টের জন্য দৈনিক আউটপুট কত?",
+  "দিনাজপুর পরিবাহক বেল্টের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Jashore cold storage?": [
+  "en",
+  "যশোর কোল্ড স্টোরেজের জন্য দৈনিক আউটপুট কত?",
+  "যশোরে কোল্ড স্টোরেজের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Mongla boiler?": [
+  "en",
+  "মোংলা বয়লারের জন্য দৈনিক আউটপুট কত?",
+  "মোংলা বয়লারের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the daily output for the Sylhet generator?": [
+  "en",
+  "সিলেট জেনারেটরের জন্য দৈনিক উৎপাদন কত?",
+  "সিলেট জেনারেটরের দৈনিক উৎপাদন কত ?"
+ ],
+ "How much is the insured value for the Barishal conveyor belt?": [
+  "en",
+  "বরিশাল পরিবাহক বেল্টের জন্য বীমাকৃত মূল্য কত?",
+  "বরিশাল পরিবাহক বেল্টের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Bogura water pump?": [
+  "en",
+  "বোগুরা জল পাম্পের জন্য বীমাকৃত মান কত?",
+  "বগুড়ার জল পাম্পের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Dinajpur boiler?": [
+  "en",
+  "দিনাজপুর বয়লারের জন্য বীমাকৃত মূল্য কত?",
+  "দিনাজপুর বয়লারের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Dinajpur solar panel?": [
+  "en",
+  "দিনাজপুর সৌর প্যানেলের জন্য বীমাকৃত মূল্য কত?",
+  "দিনাজপুর সৌর প্যানেলের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Mongla conveyor belt?": [
+  "en",
+  "মোংলা কনভেয়ার বেল্টের জন্য বীমাকৃত মান কত?",
+  "মোংলা পরিবাহক বেল্টের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the insured value for the Rangpur solar panel?": [
+  "en",
+  "রংপুর সৌর প্যানেলের জন্য বীমাকৃত মূল্য কত?",
+  "রংপুর সৌর প্যানেলের বীমাকৃত মূল্য কত ?"
+ ],
+ "How much is the running hours limit for the Barishal solar panel?": [
+  "en",
+  "বরিশাল সৌর প্যানেলের জন্য চলমান ঘন্টা সীমা কত?",
+  "বরিশাল সৌর প্যানেলের চালনার সময়সীমা কত ?"
+ ],
+ "How much is the running hours limit for the Dinajpur boiler?": [
+  "en",
+  "দিনাজপুর বয়লারের জন্য চলমান ঘন্টা সীমা কত?",
+  "দিনাজপুর বয়লার চালানোর সময়সীমা কত ?"
+ ],
+ "How much is the running hours limit for the Jashore boiler?": [
+  "en",
+  "যশোর বয়লারের জন্য চলমান ঘন্টা সীমা কত?",
+  "যশোরে বয়লার চালানোর সময়সীমা কত ?"
+ ],
+ "How much is the running hours limit for the Mongla boiler?": [
+  "en",
+  "মোংলা বয়লারের জন্য চলমান ঘন্টা সীমা কত?",
+  "মোংলা বয়লারের চালানোর সময় সীমা কত ?"
+ ],
+ "How much is the running hours limit for the Rangpur generator?": [
+  "en",
+  "রংপুর জেনারেটরের জন্য চলমান ঘন্টা সীমা কত?",
+  "রংপুর জেনারেটর চালানোর সময়সীমা কত ?"
+ ],
+ "How much money is set aside every year to keep the boiler at Barishal in working order?": [
+  "en",
+  "কর্মের আদেশে বারিশালে বয়লার রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "বরিশালে বয়লারটি কাজ করার জন্য প্রতি বছর কত টাকা আলাদা করে রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the cold storage at Dinajpur in working order?": [
+  "en",
+  "কর্মের আদেশে দিনাজপুরে কোল্ড স্টোরেজ রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "দিনাজপুরের কোল্ড স্টোরেজকে কার্যকরী রাখতে প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the forklift at Rangpur in working order?": [
+  "en",
+  "কর্মের আদেশে রংপুরে ফর্কলিফ্ট রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "রংপুরে কাঁটাচামচকে কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the generator at Bogura in working order?": [
+  "en",
+  "কাজের ক্রমে বোগুরায় জেনারেটর রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "বোগুরায় জেনারেটরকে কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the water pump at Barishal in working order?": [
+  "en",
+  "কর্মের আদেশে বরিশালে পানির পাম্প রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "বরিশালে জলের পাম্পকে কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "How much money is set aside every year to keep the weighbridge at Cumilla in working order?": [
+  "en",
+  "কামিলায় ওজনব্রিজকে কাজের ক্রমে রাখার জন্য প্রতি বছর কত টাকা আলাদা করা হয়?",
+  "কমিলার ওয়েইব্রিজকে কার্যকরী রাখার জন্য প্রতি বছর কত টাকা আলাদা রাখা হয় ?"
+ ],
+ "If the boiler at Cumilla were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি কামিলার বয়লারটি ধ্বংস করা হয়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "যদি কমিলার বয়লারটি ধ্বংস হয়ে যায় , তাহলে কত টাকার জন্য তা ঢেকে দেওয়া হয় ?"
+ ],
+ "If the cold storage at Mongla were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি মোংলার কোল্ড স্টোরেজ ধ্বংস করা হয়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "যদি মোংলার শীতল ভাণ্ডার ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "If the conveyor belt at Mongla were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি মোংলার কনভেয়ার বেল্টটি ধ্বংস করা হয়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "মোংলার পরিবাহক বেল্টটি যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "If the forklift at Mongla were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি মোংলার ফর্কলিফ্ট ধ্বংস হয়ে যায়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "যদি মোংলায় কাঁটাচামচ ধ্বংস হয়ে যায় , তাহলে তা কত টাকার জন্য ঢেকে দেওয়া হয় ?"
+ ],
+ "If the solar panel at Dinajpur were destroyed, for what sum is it covered?": [
+  "en",
+  "দিনাজপুরে সৌর প্যানেল যদি ধ্বংস হয়ে যায়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "দিনাজপুরের সৌর প্যানেল যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "If the solar panel at Mongla were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি মোংলার সৌর প্যানেল ধ্বংস করা হয়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "মোংলায় সৌর প্যানেলটি যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "If the water pump at Bogura were destroyed, for what sum is it covered?": [
+  "en",
+  "যদি বোগুরার জল পাম্প ধ্বংস করা হয়, তবে এটি কোন পরিমাণটি আচ্ছাদিত করা হয়?",
+  "যদি বোগুরার জলের পাম্পটি ধ্বংস হয়ে যায় , তাহলে তা কত টাকায় ঢেকে দেওয়া হয় ?"
+ ],
+ "If the water pump at Dinajpur were destroyed, for what sum is it covered?": [
+  "en",
+  "দিনাজপুরে পানি পাম্প যদি ধ্বংস হয়ে যায়, তবে এর পরিমাণ কী কভার করা হয়েছে?",
+  "দিনাজপুরের জল পাম্পটি যদি ধ্বংস হয়ে যায় , তা হলে কত টাকা খরচ হবে ?"
+ ],
+ "If the weighbridge at Sylhet were destroyed, for what sum is it covered?": [
+  "en",
+  "সিলেটের ওজনব্রিজ যদি ধ্বংস হয়ে যায়, তবে এর পরিমাণ কোন পরিমাণ কভার করা হয়েছে?",
+  "যদি সিলেটে ওয়াইব্রিজটি ধ্বংস করা হয় , তাহলে তা কত টাকার জন্য ঢেকে দেওয়া হবে ?"
+ ],
+ "In one day, how much does the boiler in Mongla deliver?": [
+  "en",
+  "এক দিনে, মোংলার বয়লারটি কত সরবরাহ করে?",
+  "একদিনে , মোংলার বয়লার কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the cold storage in Barishal deliver?": [
+  "en",
+  "এক দিনে, বরিশালে কোল্ড স্টোরেজ কতটা সরবরাহ করে?",
+  "একদিনে , বরিশালে কোল্ড স্টোরেজ কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the cold storage in Jashore deliver?": [
+  "en",
+  "একদিনে, জাশোরের কোল্ড স্টোরেজ কতটা সরবরাহ করে?",
+  "যশোরে একদিনে কত কোল্ড স্টোরেজ পাওয়া যায় ?"
+ ],
+ "In one day, how much does the generator in Jashore deliver?": [
+  "en",
+  "একদিনে, জাশোরের জেনারেটরটি কত সরবরাহ করে?",
+  "একদিনে , যশোরে জেনারেটর কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the solar panel in Jashore deliver?": [
+  "en",
+  "এক দিনে, জাশোরের সৌর প্যানেল কতটা সরবরাহ করে?",
+  "জশোরে সৌর প্যানেল একদিনে কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the water pump in Dinajpur deliver?": [
+  "en",
+  "একদিন দিনাজপুরে পানি পাম্প কতটা সরবরাহ করে?",
+  "একদিনে দিনাজপুরের জল পাম্প কত সরবরাহ করে ?"
+ ],
+ "In one day, how much does the water pump in Rangpur deliver?": [
+  "en",
+  "এক দিনে রংপুরে পানি পাম্প কতটা সরবরাহ করে?",
+  "একদিনে রংপুরের জল পাম্প কত সরবরাহ করে ?"
+ ],
+ "What is the amount covered by insurance of the machine that moves water in Cumilla?": [
+  "en",
+  "কুমিল্লায় পানি চলাচলকারী মেশিনের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "কমিলায় জল পরিবহনের যন্ত্রের বীমা কত ?"
+ ],
+ "What is the amount covered by insurance of the machine that moves water in Rangpur?": [
+  "en",
+  "রংপুরে পানি চলাচলকারী মেশিনের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "রংপুরে জল পরিবহনের যন্ত্রের বীমা কত টাকা ?"
+ ],
+ "What is the amount covered by insurance of the pallet lifting truck in Mongla?": [
+  "en",
+  "মোংলায় প্যালেট উত্তোলন ট্রাকের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "মোংলায় প্যালেট উত্তোলন ট্রাকের বীমা কত টাকা ?"
+ ],
+ "What is the amount covered by insurance of the steam-making unit in Cumilla?": [
+  "en",
+  "কুমিল্লায় স্টিম-মেয়িং ইউনিটের বীমার পরিমাণ কত?",
+  "কমিলায় বাষ্প তৈরির ইউনিটের বীমা দ্বারা কত টাকা অন্তর্ভুক্ত ?"
+ ],
+ "What is the amount covered by insurance of the sunlight electricity panel in Bogura?": [
+  "en",
+  "বগুড়ায় সূর্যালোক বিদ্যুৎ প্যানেলের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "বোগুরায় সূর্যালোকের বিদ্যুৎ প্যানেলের বীমা দ্বারা কত টাকা আচ্ছাদিত ?"
+ ],
+ "What is the amount covered by insurance of the truck weighing scale in Sylhet?": [
+  "en",
+  "সিলেটে ট্রাকের ওজন স্কেলের বীমা দ্বারা আচ্ছাদিত পরিমাণ কত?",
+  "সিলেটে ওজন স্কেলের ট্রাকের বীমা দ্বারা কত টাকা কভার করা হয় ?"
+ ],
+ "What is the annual maintenance budget for asset EQ-1052-03?": [
+  "en",
+  "সম্পদের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত? EQ-1052-03",
+  "সম্পদের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? EQ-1052-03"
+ ],
+ "What is the annual maintenance budget for asset EQ-1375-03?": [
+  "en",
+  "সম্পদের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত? EQ-1375-03",
+  "সম্পদের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? EQ-1375-03"
+ ],
+ "What is the annual maintenance budget for asset EQ-1660-02?": [
+  "en",
+  "সম্পদের জন্য বার্ষিক রক্ষণাবেক্ষণ বাজেট কত? EQ-1660-02",
+  "সম্পদের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? EQ-1660-02"
+ ],
+ "What is the annual maintenance budget of the boiler in Khulna?": [
+  "en",
+  "খুলনায় বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "খুলনায় বয়লারের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "What is the annual maintenance budget of the generator in Narsingdi?": [
+  "en",
+  "নরসিংদিতে জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+  "নরসিংদিতে জেনারেটরের বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ?"
+ ],
+ "What is the capital of Peru?": [
+  "en",
+  "পেরুর রাজধানী কোনটি?",
+  "পেরুর রাজধানী কোনটি ?"
+ ],
+ "What is the daily output for asset EQ-1146-06?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1146-06",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1146-06"
+ ],
+ "What is the daily output for asset EQ-1298-10?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1298-10",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1298-10"
+ ],
+ "What is the daily output for asset EQ-1423-01?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1423-01",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1423-01"
+ ],
+ "What is the daily output for asset EQ-1605-06?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1605-06",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1605-06"
+ ],
+ "What is the daily output for asset EQ-1777-03?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1777-03",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1777-03"
+ ],
+ "What is the daily output for asset EQ-1874-07?": [
+  "en",
+  "সম্পদের জন্য দৈনিক আউটপুট কি? EQ-1874-07",
+  "সম্পদের দৈনিক উৎপাদন কত ? EQ-1874-07"
+ ],
+ "What is the daily output of the elevator in Sylhet?": [
+  "en",
+  "সিলেটে লিফটের দৈনিক উৎপাদন কত?",
+  "সিলেটে লিফটের দৈনিক উৎপাদন কত ?"
+ ],
+ "What is the daily output of the tractor in Mongla?": [
+  "en",
+  "মোংলায় ট্র্যাক্টরের দৈনিক আউটপুট কী?",
+  "মোংলায় ট্র্যাক্টরের দৈনিক উৎপাদন কত ?"
+ ],
+ "What is the insured value for asset EQ-1048-04?": [
+  "en",
+  "সম্পদের জন্য বীমাকৃত মূল্য কত? EQ-1048-04",
+  "সম্পদের বীমাকৃত মূল্য কত ? EQ-1048-04"
+ ],
+ "What is the insured value for asset EQ-1207-03?": [
+  "en",
+  "সম্পদের জন্য বীমাকৃত মূল্য কত? EQ-1207-03",
+  "সম্পদের বীমাকৃত মূল্য কত ? EQ-1207-03"
+ ],
+ "What is the insured value for asset EQ-1624-11?": [
+  "en",
+  "সম্পদের জন্য বীমাকৃত মূল্য কত? EQ-1624-11",
+  "সম্পদের বীমাকৃত মূল্য কত ? EQ-1624-11"
+ ],
+ "What is the insured value of the boiler in Khulna?": [
+  "en",
+  "খুলনায় বয়লারের বীমাকৃত মূল্য কত?",
+  "খুলনায় বয়লারের বীমাকৃত মূল্য কত ?"
+ ],
+ "What is the insured value of the generator in Narsingdi?": [
+  "en",
+  "নরসিংদিতে জেনারেটরের বীমাকৃত মূল্য কত?",
+  "নরসিংদিতে জেনারেটরের বীমাকৃত মূল্য কত ?"
+ ],
+ "What is the longest time it may operate of the backup power unit in Rangpur?": [
+  "en",
+  "রংপুরে ব্যাকআপ পাওয়ার ইউনিটে সবচেয়ে বেশি সময় কাজ করতে পারে কোনটি?",
+  "রংপুরে ব্যাকআপ পাওয়ার ইউনিটটি কতদিন কাজ করতে পারে ?"
+ ],
+ "What is the longest time it may operate of the refrigerated warehouse in Mongla?": [
+  "en",
+  "মোংলায় রেফ্রিজারেটেড গুদামটি সবচেয়ে বেশি সময় কাজ করতে পারে এমন দীর্ঘতম সময় কোনটি?",
+  "মোংলায় রেফ্রিজারেটেড গুদামঘরটি সবচেয়ে দীর্ঘ সময় ধরে কাজ করতে পারে ?"
+ ],
+ "What is the longest time it may operate of the sunlight electricity panel in Bogura?": [
+  "en",
+  "বোগুরায় সূর্যের আলো বিদ্যুৎ প্যানেলে সবচেয়ে বেশি সময় কাজ করতে পারে এমন সবচেয়ে বেশি সময় কী?",
+  "বোগুরায় সূর্যালোকের বিদ্যুৎ প্যানেলটি সবচেয়ে দীর্ঘ সময় ধরে কাজ করতে পারে ?"
+ ],
+ "What is the longest time it may operate of the sunlight electricity panel in Mongla?": [
+  "en",
+  "মোংলায় সূর্যের আলো বিদ্যুৎ প্যানেলে সবচেয়ে বেশি সময় কাজ করতে পারে এমন দীর্ঘতম সময় কোনটি?",
+  "মোংলায় সূর্যালোকের বিদ্যুৎ প্যানেলটি কতক্ষণ কাজ করতে পারে ?"
+ ],
+ "What is the longest time it may operate of the truck weighing scale in Cumilla?": [
+  "en",
+  "কুমিল্লায় ট্রাকের ওজন স্কেলের সবচেয়ে বেশি সময় কাজ করতে পারে এমন সবচেয়ে বেশি সময় কী?",
+  "কমিলায় ওজন স্কেলের ট্রাকটি সবচেয়ে দীর্ঘ সময় ধরে চলতে পারে ?"
+ ],
+ "What is the production per day of the backup power unit in Bogura?": [
+  "en",
+  "বগুড়ায় ব্যাকআপ পাওয়ার ইউনিটের প্রতিদিন উৎপাদন কত?",
+  "বোগুরায় ব্যাকআপ পাওয়ার ইউনিটের প্রতিদিন উৎপাদন কত ?"
+ ],
+ "What is the production per day of the backup power unit in Rangpur?": [
+  "en",
+  "রংপুরে ব্যাকআপ পাওয়ার ইউনিটের প্রতিদিন উৎপাদন কত?",
+  "রংপুরে ব্যাকআপ পাওয়ার ইউনিটের প্রতিদিন উৎপাদন কত ?"
+ ],
+ "What is the production per day of the machine that moves water in Jashore?": [
+  "en",
+  "জাশোরে পানি চলাচলকারী মেশিনের প্রতিদিন কী উৎপাদন হয়?",
+  "জশোরে প্রতিদিন যে যন্ত্রটি জল পরিবহন করে তার উৎপাদন কত ?"
+ ],
+ "What is the production per day of the refrigerated warehouse in Barishal?": [
+  "en",
+  "বরিশালে রেফ্রিজারেটেড গুদামের প্রতিদিন উৎপাদন কত?",
+  "বরিশালে প্রতিদিন রেফ্রিজারেটেড গুদামের উৎপাদন কত ?"
+ ],
+ "What is the production per day of the steam-making unit in Bogura?": [
+  "en",
+  "বগুড়ায় স্টিম-মেকিং ইউনিটের উৎপাদন কত?",
+  "বোগুরায় প্রতিদিন বাষ্প উৎপাদন কত ?"
+ ],
+ "What is the running hours limit for asset EQ-1050-08?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1050-08",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1050-08"
+ ],
+ "What is the running hours limit for asset EQ-1151-04?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1151-04",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1151-04"
+ ],
+ "What is the running hours limit for asset EQ-1193-07?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1193-07",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1193-07"
+ ],
+ "What is the running hours limit for asset EQ-1297-01?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1297-01",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1297-01"
+ ],
+ "What is the running hours limit for asset EQ-1472-06?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1472-06",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1472-06"
+ ],
+ "What is the running hours limit for asset EQ-1539-08?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1539-08",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1539-08"
+ ],
+ "What is the running hours limit for asset EQ-1877-02?": [
+  "en",
+  "সম্পদের জন্য চলমান ঘন্টা সীমা কি? EQ-1877-02",
+  "সম্পদের জন্য চলমান সময়ের সীমা কত ? EQ-1877-02"
+ ],
+ "What is the running hours limit of the boiler in Khulna?": [
+  "en",
+  "খুলনায় বয়লারের চলমান ঘন্টা সীমা কত?",
+  "খুলনায় বয়লার চালানোর সময়সীমা কত ?"
+ ],
+ "What is the running hours limit of the generator in Narsingdi?": [
+  "en",
+  "নরসিংদিতে জেনারেটরের চলমান ঘন্টা সীমা কত?",
+  "নরসিংদিতে জেনারেটর চালানোর সময়সীমা কত ?"
+ ],
+ "What is the yearly upkeep money of the backup power unit in Barishal?": [
+  "en",
+  "বরিশালে ব্যাকআপ পাওয়ার ইউনিটের বার্ষিক ঊণদানের অর্থ কী?",
+  "বরিশালে ব্যাকআপ পাওয়ার ইউনিটের বার্ষিক রক্ষণাবেক্ষণ অর্থ কত ?"
+ ],
+ "What is the yearly upkeep money of the machine that moves water in Rangpur?": [
+  "en",
+  "রংপুরে পানি চলাচলকারী মেশিনের বার্ষিক ঊণপিট টাকা কত?",
+  "রংপুরে জল পরিবহনের যন্ত্রটির বার্ষিক রক্ষণাবেক্ষণের অর্থ কত ?"
+ ],
+ "What is the yearly upkeep money of the pallet lifting truck in Rangpur?": [
+  "en",
+  "রংপুরে প্যালেট উত্তোলন ট্রাকের বার্ষিক রক্ষণাবেক্ষণের অর্থ কী?",
+  "রংপুরে প্যালেট উত্তোলন ট্রাকের বার্ষিক রক্ষণাবেক্ষণ অর্থ কত ?"
+ ],
+ "What is the yearly upkeep money of the steam-making unit in Cumilla?": [
+  "en",
+  "কুমিল্লায় স্টিম-মেয়িং ইউনিটের বার্ষিক ঊণপক্কিত টাকা কত?",
+  "ক্যামিলায় বাষ্প - তৈরীর ইউনিটের বার্ষিক রক্ষণাবেক্ষণ অর্থ কত ?"
+ ],
+ "What is the yearly upkeep money of the truck weighing scale in Sylhet?": [
+  "en",
+  "সিলেটে ট্রাকের ওজন স্কেলের বার্ষিক ঊণকিপের অর্থ কী?",
+  "সিলেটে ওজন স্কেলের ট্রাকটির বার্ষিক রক্ষণাবেক্ষণের অর্থ কত ?"
+ ],
+ "Which vitamins are in an orange?": [
+  "en",
+  "কমলালেবুতে কোন ভিটামিন রয়েছে?",
+  "কমলালেবুতে কোন ভিটামিন থাকে ?"
+ ],
+ "annual maintenance budget of EQ-1250": [
+  "en",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1250",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1250"
+ ],
+ "annual maintenance budget of EQ-1420": [
+  "en",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1420",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1420"
+ ],
+ "annual maintenance budget of EQ-1763": [
+  "en",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1763",
+  "বার্ষিক রক্ষণাবেক্ষণ বাজেট EQ-1763"
+ ],
+ "daily output of EQ-1016": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1016",
+  "দৈনিক উৎপাদন EQ-1016"
+ ],
+ "daily output of EQ-1046": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1046",
+  "দৈনিক উৎপাদন EQ-1046"
+ ],
+ "daily output of EQ-1171": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1171",
+  "দৈনিক উৎপাদন EQ-1171"
+ ],
+ "daily output of EQ-1604": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1604",
+  "দৈনিক উৎপাদন EQ-1604"
+ ],
+ "daily output of EQ-1869": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1869",
+  "দৈনিক উৎপাদন EQ-1869"
+ ],
+ "daily output of EQ-1889": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1889",
+  "দৈনিক উৎপাদন EQ-1889"
+ ],
+ "daily output of EQ-1923": [
+  "en",
+  "দৈনিক উৎপাদন EQ-1923",
+  "দৈনিক উৎপাদন EQ-1923"
+ ],
+ "insured value of EQ-1152": [
+  "en",
+  "বীমাকৃত মান EQ-1152",
+  "এর বীমাকৃত মূল্য EQ-1152"
+ ],
+ "insured value of EQ-1212": [
+  "en",
+  "বীমাকৃত মান EQ-1212",
+  "এর বীমাকৃত মূল্য EQ-1212"
+ ],
+ "insured value of EQ-1240": [
+  "en",
+  "বীমাকৃত মান EQ-1240",
+  "এর বীমাকৃত মূল্য EQ-1240"
+ ],
+ "insured value of EQ-1380": [
+  "en",
+  "বীমাকৃত মান EQ-1380",
+  "এর বীমাকৃত মূল্য EQ-1380"
+ ],
+ "insured value of EQ-1742": [
+  "en",
+  "বীমাকৃত মান EQ-1742",
+  "এর বীমাকৃত মূল্য EQ-1742"
+ ],
+ "running hours limit of EQ-1032": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1032",
+  "দৌড়ের সময় সীমা EQ-1032"
+ ],
+ "running hours limit of EQ-1104": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1104",
+  "দৌড়ের সময় সীমা EQ-1104"
+ ],
+ "running hours limit of EQ-1325": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1325",
+  "দৌড়ের সময় সীমা EQ-1325"
+ ],
+ "running hours limit of EQ-1362": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1362",
+  "দৌড়ের সময় সীমা EQ-1362"
+ ],
+ "running hours limit of EQ-1511": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1511",
+  "দৌড়ের সময় সীমা EQ-1511"
+ ],
+ "running hours limit of EQ-1628": [
+  "en",
+  "চলমান ঘন্টা সীমা EQ-1628",
+  "দৌড়ের সময় সীমা EQ-1628"
+ ],
+ "symptoms of dengue fever": [
+  "en",
+  "ডেঙ্গু জ্বরের লক্ষণ",
+  "ডেঙ্গু জ্বরের লক্ষণ"
+ ],
+ "কুমিল্লা site এর conveyor belt এর daily output কত?": [
+  "en",
+  "সাইট এর পরিবাহক বেল্ট দৈনিক আউটপুট? site conveyor belt daily output",
+  "কমিলা সাইট আর পরিবাহক বেল্ট এবং দৈনিক আউটপুট কত ? site conveyor belt daily output"
+ ],
+ "কুমিল্লা এর ওজন সেতু এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the length of the bridge?",
+  "What is the running time of Comilla 's Weight Bridge ?"
+ ],
+ "কুমিল্লা এর ওজন সেতু এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of insured in the weight of Comilla Bridge?",
+  "What is the insured value of Comilla 's weight bridge ?"
+ ],
+ "কুমিল্লা এর পানির পাম্প এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the cost of the water pump in Cumilla?",
+  "What is the insured value of Comilla 's water pump ?"
+ ],
+ "কুমিল্লা এর বয়লার এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of the boiler of Comilla?",
+  "What is the annual maintenance budget of Comilla 's Boiler ?"
+ ],
+ "কুমিল্লার ওজন সেতু ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year on the bridge of the slums?",
+  "How much money is allocated every year to keep the weight bridge of Comilla intact ?"
+ ],
+ "কুমিল্লার জেনারেটর ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year on the right to clean up the generator of Comilla?",
+  "How much money is allocated every year to keep the generator in Comilla ?"
+ ],
+ "কুমিল্লার বয়লার কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured in the boiler of Comilla?",
+  "How much is the boiler insured in Comilla ?"
+ ],
+ "কোন দল বিপিএল জিতেছে?": [
+  "bn",
+  "Which team has won the BPL?",
+  "Which team won the BPL ?"
+ ],
+ "ঢাকার আজকের আবহাওয়া কেমন?": [
+  "bn",
+  "What's the weather in Dhaka today?",
+  "What is the weather like in Dhaka today ?"
+ ],
+ "দিনাজপুর site এর cold storage এর insured value কত?": [
+  "en",
+  "১০০০০০০০০০০০০০০০০০০০০০০০০০০০০০০০�� site cold storage insured value",
+  "দিনজপুর সাইট কি শীতাগার এবং বীমা মূল্য কত ? site cold storage insured value"
+ ],
+ "দিনাজপুর site এর forklift এর running hours limit কত?": [
+  "en",
+  "দিন বছরের সাইট এর ফর্কলিফ্ট চলমান ঘন্টা সীমা? site forklift running hours limit",
+  "দিনজপুর সাইট আর কাঁটাচামচ এবং দৌড়ের সময় ? site forklift running hours limit"
+ ],
+ "দিনাজপুর site এর solar panel এর running hours limit কত?": [
+  "en",
+  "১১১১১১১১১১১য়১য় সোলার প্যানেল এর চলমান ঘন্টা সীমা? site solar panel running hours limit",
+  "দিনজপুর সাইট আর সৌর প্যানেল এবং চালানোর সময় সীমা কত ? site solar panel running hours limit"
+ ],
+ "দিনাজপুর এর ওজন সেতু এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of money or insured in the weight bridge of Dinajpur?",
+  "What is the insured value of Dinajpur 's weight bridge ?"
+ ],
+ "দিনাজপুর এর কনভেয়র বেল্ট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of the Conveyor Belt of Dinajpur?",
+  "What is the annual maintenance budget of Dinajpur 's conveyor belt ?"
+ ],
+ "দিনাজপুর এর জেনারেটর এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of money or insured value of Dinajpur's generator?",
+  "What is the insured value of a generator in Dinajpur ?"
+ ],
+ "দিনাজপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of Dinajpur?",
+  "What is the annual maintenance budget of Dinajpur 's forklift ?"
+ ],
+ "দিনাজপুর এর বয়লার এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price of Dinajpur Boiler?",
+  "What is the insured value of a boiler in Dinajpur ?"
+ ],
+ "দিনাজপুর এর হিমাগার এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of Dinajpur?",
+  "What is the annual maintenance budget of Dinajpur 's refrigerator ?"
+ ],
+ "দিনাজপুরর কনভেয়র বেল্ট ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year to keep the conveyor belt of Dinajpur?",
+  "How much is allocated every year to keep the conveyor belt of Dinajpur in order ?"
+ ],
+ "দিনাজপুরর ফর্কলিফট কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured in Dinajpur?",
+  "How much is Dinajpur Forklift insured ?"
+ ],
+ "দিনাজপুরর হিমাগার ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year to keep the d'injar in Dinajpur?",
+  "How much money is allocated every year to keep the Dinajpur cold storage ?"
+ ],
+ "বগুড়া site এর solar panel এর daily output কত?": [
+  "en",
+  "সাইট এর সৌর প্যানেল দৈনিক আউটপুট? site solar panel daily output",
+  "বাগড়া সাইট আর সৌর প্যানেল এবং দৈনিক আউটপুট কত ? site solar panel daily output"
+ ],
+ "বগুড়া site এর weighbridge এর insured value কত?": [
+  "en",
+  "সাইট এর ওজন সেতু এর বীমা মূল্য? site weighbridge insured value",
+  "বাগড়া সাইট আর ওয়াইব্রিজ এর বীমা মূল্য কত ? site weighbridge insured value"
+ ],
+ "বগুড়া এর জেনারেটর এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of Bogra generator?",
+  "What is the daily output of Bogra 's generator ?"
+ ],
+ "বগুড়া এর পানির পাম্প এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of Bogra water pump?",
+  "What is the daily output of water pump in Bogra ?"
+ ],
+ "বগুড়া এর বয়লার এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of Bogra boiler?",
+  "What is the daily output of Bogra 's boiler ?"
+ ],
+ "বগুড়া এর সৌর প্যানেল এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of Bogra's solar panel?",
+  "What is the annual maintenance budget of Bogra 's solar panels ?"
+ ],
+ "বগুড়া এর হিমাগার এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of Bogra's freezer?",
+  "What is the daily production of the refrigerator in Bogra ?"
+ ],
+ "বগুড়ার জেনারেটর দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much of the generators in the day are produced in Bogra?",
+  "How much does the generator in Bogra produce per day ?"
+ ],
+ "বগুড়ার বয়লার দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much is the production of Bogra boilers in a day?",
+  "How much does Bogra 's boiler produce in a day ?"
+ ],
+ "বগুড়ার সৌর প্যানেল সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of solar panels in Bogra?",
+  "What is the maximum number of hours that Bogra 's solar panel can run ?"
+ ],
+ "বরিশাল site এর cold storage এর insured value কত?": [
+  "en",
+  "সাইট এর ঠান্ডা স্টোরেজ এর বীমা মূল্য? site cold storage insured value",
+  "বারিসাল সাইট আর কোল্ড স্টোরেজ এর বীমা মূল্য কত ? site cold storage insured value"
+ ],
+ "বরিশাল site এর forklift এর daily output কত?": [
+  "en",
+  "সাইট এর ফর্কলিফ্ট দৈনিক আউটপুট? site forklift daily output",
+  "বারিসাল সাইট আর কাঁটাচামচ এবং দৈনিক আউটপুট কত ? site forklift daily output"
+ ],
+ "বরিশাল site এর generator এর insured value কত?": [
+  "en",
+  "সাইট এর জেনারেটরের বীমাকৃত মান? site generator insured value",
+  "বারিসাল সাইট এআর জেনারেটর এবং বীমা মূল্য কত ? site generator insured value"
+ ],
+ "বরিশাল এর কনভেয়র বেল্ট এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of the insured value of the conveyor belt of Barisal?",
+  "What is the insured value of a conveyor belt in Barisal ?"
+ ],
+ "বরিশাল এর পানির পাম্প এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of the water pump?",
+  "What is the annual maintenance budget of Barisal 's water pump ?"
+ ],
+ "বরিশাল এর বয়লার এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of the boiler of Barisal?",
+  "What is the annual maintenance budget of Barisal 's boilers ?"
+ ],
+ "বরিশাল এর হিমাগার এর চলার সময়সীমা কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of money or money spent on the run of the barrisal?",
+  "What is the duration of operation of Barisal 's refrigerator ?"
+ ],
+ "বরিশালর জেনারেটর ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year on the gasor's generator?",
+  "How much is allocated every year to keep the generator of Barisal in order ?"
+ ],
+ "বিরিয়ানি রান্নার নিয়ম কী?": [
+  "bn",
+  "What are the rules of biryani cooking?",
+  "What are the rules of biryani cooking ?"
+ ],
+ "মোংলা site এর conveyor belt এর running hours limit কত?": [
+  "en",
+  "১১১১১১১১১১১১১১১১১১১১১১১১১১১১১১১১�� site conveyor belt running hours limit",
+  "মেলা সাইট আর পরিবাহক বেল্ট এবং চলমান ঘন্টা সীমা কত ? site conveyor belt running hours limit"
+ ],
+ "মোংলা site এর solar panel এর annual maintenance budget কত?": [
+  "en",
+  "উং স্যুর সাইট এর সৌর প্যানেল এর বার্ষিক রক্ষণাবেক্ষণ বাজেট? site solar panel annual maintenance budget",
+  "মেলা সাইট সৌর প্যানেল বা বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? site solar panel annual maintenance budget"
+ ],
+ "মোংলা এর কনভেয়র বেল্ট এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of money or insured value of Mongla's conveyor belt?",
+  "What is the insured value of Mongla 's conveyor belt ?"
+ ],
+ "মোংলা এর বয়লার এর চলার সময়সীমা কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of money or amount of the boiler of Mongla?",
+  "What is the running time of Mongla 's boiler ?"
+ ],
+ "মোংলা এর সৌর প্যানেল এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the solar panel of Mongla?",
+  "What is the running time of Mongla 's solar panel ?"
+ ],
+ "মোংলা এর হিমাগার এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of Mongla's iceberg?",
+  "What is the duration of operation of Mongla 's refrigerator ?"
+ ],
+ "মোংলা এর হিমাগার এর বীমাকৃত মূল্য কত?": [
+  "bn",
+  "What is the insured price of Mongla?",
+  "What is the insured value of Mongla 's refrigerator ?"
+ ],
+ "মোংলার সৌর প্যানেল সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of hours of Mongla's solar panel?",
+  "What is the maximum number of hours that a solar panel in Mongla can run ?"
+ ],
+ "মোংলার হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of hours in Mongla?",
+  "What is the maximum number of hours that a Mongla refrigerator can run ?"
+ ],
+ "যশোর site এর forklift এর insured value কত?": [
+  "en",
+  "সাইট এর ফর্কলিফ্টস মূল্যের বীমাকৃত মূল্য? site forklift insured value",
+  "ইশোয়ার সাইট কি এবং এর বীমাকৃত মূল্য ? site forklift insured value"
+ ],
+ "যশোর site এর generator এর insured value কত?": [
+  "en",
+  "সাইট এর জেনারেটরের বীমাকৃত মান? site generator insured value",
+  "ইশোয়ার সাইট এআর জেনারেটর এর বীমাকৃত মূল্য কত ? site generator insured value"
+ ],
+ "যশোর এর ওজন সেতু এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the daily production of the weight of Jessore Bridge?",
+  "What is the daily production of Weight Bridge in Jessore ?"
+ ],
+ "যশোর এর জেনারেটর এর চলার সময়সীমা কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of time spent on the generator of Jessore?",
+  "What is the running time of Jessore 's generator ?"
+ ],
+ "যশোর এর পানির পাম্প এর চলার সময়সীমা কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of water pump in Jessore?",
+  "What is the running time of Jessore 's water pump ?"
+ ],
+ "যশোর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the annual maintenance budget of Jessore?",
+  "What is the annual maintenance budget of Jessore 's forklift ?"
+ ],
+ "যশোর এর সৌর প্যানেল এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the solar panel of Jessore?",
+  "What is the duration of solar panel in Jessore ?"
+ ],
+ "যশোর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount or amount of the insured value of the solar panel of Jessore?",
+  "What is the insured value of Jessore 's solar panels ?"
+ ],
+ "যশোরর জেনারেটর দিনে কতটা উৎপাদন করে?": [
+  "bn",
+  "How much of the generators produce in the day?",
+  "How much does the generator in Jessore produce per day ?"
+ ],
+ "যশোরর সৌর প্যানেল সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of solar panels in Jessore?",
+  "What is the maximum number of hours that Jessore 's solar panels can run ?"
+ ],
+ "রংপুর site এর conveyor belt এর daily output কত?": [
+  "en",
+  "সাইট এর পরিবাহক বেল্ট দৈনিক আউটপুট এর? site conveyor belt daily output",
+  "র্যানপুর সাইট এবং পরিবাহক বেল্ট এবং দৈনিক আউটপুট কত ? site conveyor belt daily output"
+ ],
+ "রংপুর site এর conveyor belt এর running hours limit কত?": [
+  "en",
+  "সাইট এর পরিবাহক বেল্ট চলমান ঘন্টা সীমা? site conveyor belt running hours limit",
+  "র্যানপুর সাইট আর পরিবাহক বেল্ট আর দৌড়ের সময় সীমা কত ? site conveyor belt running hours limit"
+ ],
+ "রংপুর site এর weighbridge এর daily output কত?": [
+  "en",
+  "সাইট এর ওজনব্রিজ এর দৈনিক আউটপুট? site weighbridge daily output",
+  "রংপুর সাইট আর উইব্রিজ এবং দৈনিক আউটপুট কত ? site weighbridge daily output"
+ ],
+ "রংপুর এর জেনারেটর এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of Rangpur generator?",
+  "What is the daily output of Rangpur 's generator ?"
+ ],
+ "রংপুর এর পানির পাম্প এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of Rangpur's water pump?",
+  "What is the annual maintenance budget of Rangpur 's water pump ?"
+ ],
+ "রংপুর এর ফর্কলিফট এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the average amount of money or money for the daily production of Rangpur?",
+  "What is the daily production of Rangpur 's forklift ?"
+ ],
+ "রংপুর এর বয়লার এর দৈনিক উৎপাদন কত?": [
+  "bn",
+  "What is the daily production of Rangpur boiler?",
+  "What is the daily production of boilers in Rangpur ?"
+ ],
+ "রংপুর এর হিমাগার এর চলার সময়সীমা কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of money or money spent on the run of the remnorant?",
+  "What is the duration of operation of Rangpur 's refrigerator ?"
+ ],
+ "রংপুরর জেনারেটর সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of hours in Rangpur generator?",
+  "What is the maximum number of hours that a Rangpur generator can run ?"
+ ],
+ "রংপুরর পানির পাম্প ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year to keep the water pump in Rangpur?",
+  "How much is allocated every year to keep the water pump of Rangpur in order ?"
+ ],
+ "রংপুরর ফর্কলিফট ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?": [
+  "bn",
+  "How much money is spent every year to keep the forklift in Rangpur?",
+  "How much money is allocated each year to keep Rangpur 's forklift in order ?"
+ ],
+ "রংপুরর সৌর প্যানেল কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured by the solar panel of Rangpur?",
+  "How much is the solar panel insured in Rangpur ?"
+ ],
+ "সিলেট site এর boiler এর insured value কত?": [
+  "en",
+  "সাইট এর বয়লার এর বীমা মূল্য? site boiler insured value",
+  "বয়লারের বীমাকৃত মূল্য কত ? site boiler insured value"
+ ],
+ "সিলেট site এর forklift এর annual maintenance budget কত?": [
+  "en",
+  "সাইট এর ফর্কলিফ্ট বার্ষিক রক্ষণাবেক্ষণ বাজেট এর? site forklift annual maintenance budget",
+  "সেলেট সাইট আর ফোর্কলিফ্ট এবং বার্ষিক রক্ষণাবেক্ষণ বাজেট কত ? site forklift annual maintenance budget"
+ ],
+ "সিলেট site এর generator এর insured value কত?": [
+  "en",
+  "সাইট এর জেনারেটরের বীমাকৃত মান কত? site generator insured value",
+  "সিলেট সাইট এবং জেনারেটর এর বীমাকৃত মূল্য কত ? site generator insured value"
+ ],
+ "সিলেট এর ওজন সেতু এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?": [
+  "bn",
+  "What is the annual maintenance budget of Sylhet's Weight Bridge?",
+  "What is the annual maintenance budget of Sylhet 's Weight Bridge ?"
+ ],
+ "সিলেট এর কনভেয়র বেল্ট এর চলার সময়সীমা কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of money or money spent on the conveyor belt of Sylhet?",
+  "What is the duration of Sylhet 's conveyor belt ?"
+ ],
+ "সিলেট এর পানির পাম্প এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the daily production of water pumps in Sylhet?",
+  "What is the daily production of Sylhet 's water pump ?"
+ ],
+ "সিলেট এর ফর্কলিফট এর চলার সময়সীমা কত?": [
+  "bn",
+  "What is the duration of the forklift of Sylhet?",
+  "What is the running time of Sylhet 's forklift ?"
+ ],
+ "সিলেট এর বয়লার এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?": [
+  "bn",
+  "What is the amount of daily production of Sylhet boiler?",
+  "What is the daily production of Sylhet 's boilers ?"
+ ],
+ "সিলেটর ওজন সেতু কত টাকার বিমা করা আছে?": [
+  "bn",
+  "How much money is insured by the bridge?",
+  "How much is the Sylhet weight bridge insured for ?"
+ ],
+ "সিলেটর ফর্কলিফট সর্বোচ্চ কত ঘণ্টা চালানো যাবে?": [
+  "bn",
+  "What is the maximum number of hours for Sylhet?",
+  "What is the maximum number of hours that a Sylator forklift can run ?"
+ ]
+}

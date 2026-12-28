@@ -1,0 +1,66 @@
+{
+ "checked": 2240,
+ "correct": 2240,
+ "by_format": {
+  "csv/native": {
+   "n": 254,
+   "correct": 254
+  },
+  "docx/native": {
+   "n": 293,
+   "correct": 293
+  },
+  "html/native": {
+   "n": 293,
+   "correct": 293
+  },
+  "json/native": {
+   "n": 295,
+   "correct": 295
+  },
+  "md/native": {
+   "n": 286,
+   "correct": 286
+  },
+  "pdf/native": {
+   "n": 289,
+   "correct": 289
+  },
+  "pdf/ocr": {
+   "n": 78,
+   "correct": 78
+  },
+  "png/ocr": {
+   "n": 21,
+   "correct": 21
+  },
+  "pptx/chart_xml": {
+   "n": 2,
+   "correct": 2
+  },
+  "pptx/native": {
+   "n": 145,
+   "correct": 145
+  },
+  "xlsx/chart_xml": {
+   "n": 1,
+   "correct": 1
+  },
+  "xlsx/native": {
+   "n": 283,
+   "correct": 283
+  }
+ },
+ "ocr_similarity_min": 0.949,
+ "problems": [],
+ "old_version": {
+  "old_text_kept": true,
+  "marked_not_current": true,
+  "search_returns_only_new": true,
+  "versions": [
+   1,
+   2
+  ],
+  "old_citation_dies_when_restricted": true
+ }
+}

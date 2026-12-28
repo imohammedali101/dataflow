@@ -1,0 +1,81 @@
+found 0
+resuming 15 part-finished files
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+asked again for 1 documents that never started or never ended
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+active+0 inflight 15 ready 0 extracting 0
+asked again for 14 documents that never started or never ended
+active+0 inflight 15 ready 0 extracting 0
+active+9 inflight 6 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+active+14 inflight 1 ready 0 extracting 0
+found 0
+resuming 1 part-finished files
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+sent again: a document that never ended
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+sent again: a document that never ended
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+sent again: a document that never ended
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+sent again: a document that never ended
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+active+0 inflight 1 ready 0 extracting 0
+after the crash one document stayed RUNNING, then STOPPING; delete answered success with 0 deleted; restarting the ingestor turned it into STOPPED

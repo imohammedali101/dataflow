@@ -1,0 +1,4 @@
+﻿2026-12-24T04:15:55 docker_vm_cpu=319% outside_cpu=442% (800%=all threads) available_mb=1881
+2026-12-24T04:16:01 docker_vm_cpu=184% outside_cpu=551% (800%=all threads) available_mb=1930
+2026-12-24T04:16:07 docker_vm_cpu=89% outside_cpu=450% (800%=all threads) available_mb=1886
+2026-12-24T04:16:13 docker_vm_cpu=331% outside_cpu=402% (800%=all threads) available_mb=1748

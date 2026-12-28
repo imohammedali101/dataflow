@@ -1,0 +1,52 @@
+{
+ "checks": [
+  [
+   "almost full: files wait and none fails",
+   true,
+   [
+    [
+     "found",
+     150
+    ]
+   ]
+  ],
+  [
+   "completely full in the middle: afterwards every file is active",
+   true,
+   "full 4 times, [('active', None, 150)]"
+  ],
+  [
+   "the database is sound",
+   true,
+   null
+  ],
+  [
+   "no half versions",
+   true,
+   null
+  ],
+  [
+   "frozen readers are ended, the other files go on",
+   true,
+   "froze 2, read 60 of 60, []"
+  ],
+  [
+   "a damaged translator: the other one and search by meaning go on",
+   true,
+   [
+    {
+     "ok": true,
+     "translators": [
+      "en"
+     ]
+    },
+    null
+   ]
+  ],
+  [
+   "a damaged question model: the program ends and says so, it does not give wrong vectors",
+   true,
+   "ended"
+  ]
+ ]
+}

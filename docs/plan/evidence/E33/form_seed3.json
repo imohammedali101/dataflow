@@ -1,0 +1,106 @@
+{
+ "seed": 3,
+ "papers": 1000,
+ "questions": 476,
+ "settings": {
+  "program": {
+   "result": {
+    "all": {
+     "n": 476,
+     "first": 0.985,
+     "in5": 1.0
+    },
+    "bn, payslip, amount": {
+     "n": 50,
+     "first": 0.98,
+     "in5": 1.0
+    },
+    "bn, payslip, name": {
+     "n": 100,
+     "first": 0.99,
+     "in5": 1.0
+    },
+    "en, letter, name": {
+     "n": 76,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "en, payslip, amount": {
+     "n": 100,
+     "first": 0.99,
+     "in5": 1.0
+    },
+    "en, payslip, name": {
+     "n": 150,
+     "first": 0.973,
+     "in5": 1.0
+    }
+   },
+   "not_first": [
+    [
+     2,
+     "Rubel Das provident fund",
+     "slip_0208.txt",
+     [
+      "slip_0116.txt",
+      "slip_0208.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Nargis Haque get in March?",
+     "slip_0256.txt",
+     [
+      "letter_0056.md",
+      "slip_0256.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Parvin Sarkar get in March?",
+     "slip_0264.txt",
+     [
+      "letter_0064.md",
+      "slip_0264.txt"
+     ]
+    ],
+    [
+     2,
+     "who got 36440 taka",
+     "slip_0281.txt",
+     [
+      "letter_0188.md",
+      "slip_0281.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Nargis Majumder get in March?",
+     "slip_0360.txt",
+     [
+      "letter_0160.md",
+      "slip_0360.txt"
+     ]
+    ],
+    [
+     2,
+     "লায়লা চৌধুরী এর মূল বেতন কত?",
+     "bn_0012.txt",
+     [
+      "bn_0099.txt",
+      "bn_0012.txt"
+     ]
+    ],
+    [
+     2,
+     "কার মূল বেতন ৩৩,৫৯০ টাকা?",
+     "bn_0175.txt",
+     [
+      "bn_0009.txt",
+      "bn_0175.txt"
+     ]
+    ]
+   ]
+  }
+ }
+}

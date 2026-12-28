@@ -1,0 +1,30 @@
+{
+ "label": "old",
+ "importing": false,
+ "documents": 10090,
+ "tables": 575,
+ "values": [
+  "24151846"
+ ],
+ "ms": {
+  "sum over all files": {
+   "n": 12,
+   "p50": 510.4,
+   "p95": 608.2,
+   "max": 608.2
+  },
+  "largest, by group": {
+   "n": 12,
+   "p50": 525.2,
+   "p95": 802.0,
+   "max": 802.0
+  }
+ },
+ "largest_answer_bytes": {
+  "sum over all files": 109208,
+  "largest, by group": 119010
+ },
+ "errors": 0,
+ "examples": [],
+ "imported_meanwhile": 0
+}

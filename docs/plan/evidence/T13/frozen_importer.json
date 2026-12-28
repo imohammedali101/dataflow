@@ -1,0 +1,22 @@
+{
+ "nothing_frozen": {
+  "answer": 200,
+  "seconds": 0.24,
+  "active": 1
+ },
+ "new_importer_other_document": {
+  "answer": 200,
+  "seconds": 0.04,
+  "active": 1
+ },
+ "new_importer_same_document": {
+  "answer": 200,
+  "seconds": 20.0,
+  "active": 1
+ },
+ "old_importer": {
+  "answer": 503,
+  "seconds": 50.08,
+  "active": 0
+ }
+}

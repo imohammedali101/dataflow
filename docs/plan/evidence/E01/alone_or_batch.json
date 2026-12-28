@@ -1,0 +1,1 @@
+{"passages": 600, "per_s_alone": 3.7, "alone_vs_batch": 0.9978, "alone_vs_full_precision": 0.996, "batch_vs_full_precision": 0.9959, "mean_length": 0.854, "scale": 939.96, "clipped": 0.0, "same_top10_after_8_bits": 0.9776}

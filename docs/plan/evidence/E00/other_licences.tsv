@@ -1,0 +1,11 @@
+part	version	licence	checked in
+multilingual-e5-small	614241f622f5	MIT	model card, 2026-12-24
+IndicTrans2 200M, Bangla to English (CTranslate2)	2c6c48eb962c	MIT (AI4Bharat)	LICENSE file beside the model
+IndicTrans2 200M, English to Bangla (CTranslate2)	abf8512c45fe	MIT (AI4Bharat)	LICENSE file beside the model
+Tesseract, tessdata_best	5.5.0, e12c65a91594	Apache-2.0	Debian package, repository
+SQLite	3.55	Public domain	project
+Go toolchain and golang.org/x	1.26.0	BSD-3-Clause	LICENSE files
+modelcontextprotocol/go-sdk	1.9.1	MIT, moving to Apache-2.0	LICENSE file
+modernc.org/sqlite and its helpers	1.64.0	BSD-3-Clause	LICENSE files
+segmentio/asm, segmentio/encoding, google/jsonschema-go, ncruces/go-strftime, mattn/go-isatty, dustin/go-humanize	go.sum	MIT	LICENSE files
+google/uuid, yosida95/uritemplate, remyoudompheng/bigfft	go.sum	BSD-3-Clause	LICENSE files

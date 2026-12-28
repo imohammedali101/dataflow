@@ -1,0 +1,10 @@
+files: 150; new: 150
+ 
+ok   almost full: files wait and none fails [('found', 150)] 13s
+ok   completely full in the middle: afterwards every file is active full 4 times, [('active', None, 150)] 30s
+ok   the database is sound  30s
+ok   no half versions  30s
+ok   frozen readers are ended, the other files go on froze 2, read 60 of 60, [] 93s
+ok   a damaged translator: the other one and search by meaning go on ({'ok': True, 'translators': ['en']}, None) 97s
+ok   a damaged question model: the program ends and says so, it does not give wrong vectors ended 98s
+failed 0 of 7

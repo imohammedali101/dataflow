@@ -1,0 +1,18 @@
+# T1 idle memory, v1.1.0, no embedding server, taken 2026-12-24 04:09:34
+## split: admin + api + ingestor
+rfprobe-api-1 199.4MiB / 1GiB
+rfprobe-admin-1 59.98MiB / 512MiB
+rfprobe-ingestor-1 307MiB / 1.465GiB
+rfprobe-es-1 1.235GiB / 1.758GiB
+rfprobe-kvrocks-1 23.2MiB / 384MiB
+rfprobe-mysql-1 201.2MiB / 768MiB
+rfprobe-nats-1 7.934MiB / 128MiB
+rfprobe-minio-1 88.97MiB / 384MiB
+allinone healthy=200 after 7948 ms (includes container creation)
+## single process: allinone
+rfprobe-allinone-1 331.5MiB / 2GiB
+rfprobe-es-1 1.237GiB / 1.758GiB
+rfprobe-kvrocks-1 25.28MiB / 384MiB
+rfprobe-mysql-1 201.7MiB / 768MiB
+rfprobe-nats-1 8.148MiB / 128MiB
+rfprobe-minio-1 89.9MiB / 384MiB

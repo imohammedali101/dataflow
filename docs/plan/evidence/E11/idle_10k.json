@@ -1,0 +1,9 @@
+{
+ "what": "one minute after a start, 10,086 documents, nobody asks; MiB",
+ "gateway": 20.25,
+ "importer": 50.28,
+ "vectors": 56.65,
+ "reader": 46.84,
+ "brain": 837.8,
+ "total": 1011.8
+}

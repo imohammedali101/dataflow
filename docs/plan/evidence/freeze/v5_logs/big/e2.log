@@ -1,0 +1,9 @@
+all                        {'n': 240, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+exact_id/bn                {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+exact_id/en                {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+semantic/bn                {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+semantic/en                {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+semantic/mix               {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+table/en                   {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+no answer {'n': 31, 'said_so': 31}
+{'exact_id': {'p50': 16.7, 'p95': 34.5}, 'no_answer': {'p50': 186.0, 'p95': 344.0}, 'semantic': {'p50': 220.7, 'p95': 308.0}, 'table': {'p50': 14.5, 'p95': 18.8}}

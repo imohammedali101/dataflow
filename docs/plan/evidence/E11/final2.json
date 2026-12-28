@@ -1,0 +1,110 @@
+[
+ {
+  "label": "translated here",
+  "at": "2026-12-25 23:27",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 90,
+    "mean": 234.8,
+    "p50": 223.8,
+    "p95": 354.0,
+    "p99": 471.3,
+    "max": 471,
+    "refused": 0,
+    "per_s": 4.3
+   },
+   "three at once": {
+    "n": 90,
+    "mean": 444.0,
+    "p50": 412.5,
+    "p95": 766.8,
+    "p99": 982.1,
+    "max": 982,
+    "refused": 0,
+    "per_s": 6.6
+   },
+   "twenty at once": {
+    "n": 80,
+    "mean": 2712.6,
+    "p50": 2893.4,
+    "p95": 3352.0,
+    "p99": 3453.4,
+    "max": 3453,
+    "refused": 0,
+    "per_s": 6.7
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 8.1,
+    "p50": 8.0,
+    "p95": 10.8,
+    "p99": 11.3,
+    "max": 11,
+    "refused": 0,
+    "per_s": 121.0
+   }
+  },
+  "memory": [
+   "kgt-gateway-1 99.56MiB / 1.172GiB",
+   "kgt-importer-1 50.27MiB / 1.074GiB",
+   "kgt-brain-1 916.3MiB / 1.367GiB",
+   "kgt-reader-1 47.15MiB / 1.758GiB",
+   "kgt-vectors-1 56.04MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "the AI translates",
+  "at": "2026-12-25 23:28",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 90,
+    "mean": 42.1,
+    "p50": 42.0,
+    "p95": 50.6,
+    "p99": 62.2,
+    "max": 62,
+    "refused": 0,
+    "per_s": 23.6
+   },
+   "three at once": {
+    "n": 90,
+    "mean": 85.5,
+    "p50": 81.5,
+    "p95": 134.3,
+    "p99": 147.1,
+    "max": 147,
+    "refused": 0,
+    "per_s": 34.4
+   },
+   "twenty at once": {
+    "n": 80,
+    "mean": 510.5,
+    "p50": 496.9,
+    "p95": 924.5,
+    "p99": 1350.9,
+    "max": 1351,
+    "refused": 0,
+    "per_s": 35.7
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 8.8,
+    "p50": 8.0,
+    "p95": 12.6,
+    "p99": 41.6,
+    "max": 42,
+    "refused": 0,
+    "per_s": 110.4
+   }
+  },
+  "memory": [
+   "kgt-gateway-1 100MiB / 1.172GiB",
+   "kgt-importer-1 50.34MiB / 1.074GiB",
+   "kgt-brain-1 918.4MiB / 1.367GiB",
+   "kgt-reader-1 46.65MiB / 1.758GiB",
+   "kgt-vectors-1 249.8MiB / 900MiB"
+  ]
+ }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "stage": "s1",
+  "files": 2001,
+  "steps": {
+   "active": 2001
+  },
+  "copied_s": 29,
+  "readable_s": 894,
+  "by_meaning_s": 1067,
+  "files_per_hour": 6751,
+  "during": {
+   "ai_translates": {
+    "n": 420,
+    "p50": 109.7,
+    "p95": 204.8,
+    "max": 351
+   },
+   "local": {
+    "n": 421,
+    "p50": 368.9,
+    "p95": 834.7,
+    "max": 1497
+   }
+  },
+  "documents": 3086,
+  "passages": 4233,
+  "after": {
+   "1_ai_translates": {
+    "n": 100,
+    "p50": 42.3,
+    "p95": 54.2,
+    "max": 59,
+    "failed": 0
+   },
+   "1_local": {
+    "n": 100,
+    "p50": 195.3,
+    "p95": 323.8,
+    "max": 502,
+    "failed": 0
+   },
+   "3_ai_translates": {
+    "n": 120,
+    "p50": 92.1,
+    "p95": 171.5,
+    "max": 209,
+    "failed": 0
+   },
+   "3_local": {
+    "n": 120,
+    "p50": 433.0,
+    "p95": 859.8,
+    "max": 1218,
+    "failed": 0
+   }
+  },
+  "memory": {
+   "kgt-gateway-1": "34.67MiB / 1.172GiB 0.44%",
+   "kgt-importer-1": "98.2MiB / 1.074GiB 0.05%",
+   "kgt-brain-1": "835.8MiB / 1.172GiB 0.04%",
+   "kgt-reader-1": "87.2MiB / 1.758GiB 0.04%",
+   "kgt-vectors-1": "58.21MiB / 900MiB 0.05%"
+  },
+  "disk": "45 MB",
+  "links": 4479
+ },
+ {
+  "stage": "s2",
+  "files": 2001,
+  "steps": {
+   "active": 2001
+  },
+  "copied_s": 28,
+  "readable_s": 859,
+  "by_meaning_s": 1326,
+  "files_per_hour": 5433,
+  "during": {
+   "ai_translates": {
+    "n": 544,
+    "p50": 96.0,
+    "p95": 152.3,
+    "max": 280
+   },
+   "local": {
+    "n": 545,
+    "p50": 315.7,
+    "p95": 595.1,
+    "max": 1181
+   }
+  },
+  "documents": 5086,
+  "passages": 7184,
+  "after": {
+   "1_ai_translates": {
+    "n": 100,
+    "p50": 42.8,
+    "p95": 58.3,
+    "max": 78,
+    "failed": 0
+   },
+   "1_local": {
+    "n": 100,
+    "p50": 199.1,
+    "p95": 313.2,
+    "max": 688,
+    "failed": 0
+   },
+   "3_ai_translates": {
+    "n": 120,
+    "p50": 93.4,
+    "p95": 173.3,
+    "max": 209,
+    "failed": 0
+   },
+   "3_local": {
+    "n": 120,
+    "p50": 441.9,
+    "p95": 725.6,
+    "max": 983,
+    "failed": 0
+   }
+  },
+  "memory": {
+   "kgt-gateway-1": "46.23MiB / 1.172GiB 0.38%",
+   "kgt-importer-1": "127.6MiB / 1.074GiB 0.05%",
+   "kgt-brain-1": "835.6MiB / 1.172GiB 0.02%",
+   "kgt-reader-1": "87.24MiB / 1.758GiB 0.02%",
+   "kgt-vectors-1": "63.6MiB / 900MiB 0.02%"
+  },
+  "disk": "69 MB",
+  "links": 9788
+ },
+ {
+  "stage": "s3",
+  "files": 2501,
+  "steps": {
+   "active": 2501
+  },
+  "copied_s": 32,
+  "readable_s": 1062,
+  "by_meaning_s": 2399,
+  "files_per_hour": 3753,
+  "during": {
+   "ai_translates": {
+    "n": 1001,
+    "p50": 89.2,
+    "p95": 155.1,
+    "max": 248
+   },
+   "local": {
+    "n": 1001,
+    "p50": 276.6,
+    "p95": 536.9,
+    "max": 1270
+   }
+  },
+  "documents": 7586,
+  "passages": 10891,
+  "after": {
+   "1_ai_translates": {
+    "n": 100,
+    "p50": 43.6,
+    "p95": 55.9,
+    "max": 62,
+    "failed": 0
+   },
+   "1_local": {
+    "n": 100,
+    "p50": 204.2,
+    "p95": 397.4,
+    "max": 733,
+    "failed": 0
+   },
+   "3_ai_translates": {
+    "n": 120,
+    "p50": 94.3,
+    "p95": 140.4,
+    "max": 195,
+    "failed": 0
+   },
+   "3_local": {
+    "n": 120,
+    "p50": 430.1,
+    "p95": 761.1,
+    "max": 977,
+    "failed": 0
+   }
+  },
+  "memory": {
+   "kgt-gateway-1": "63.96MiB / 1.172GiB 5.25%",
+   "kgt-importer-1": "175.5MiB / 1.074GiB 0.08%",
+   "kgt-brain-1": "837.4MiB / 1.172GiB 0.02%",
+   "kgt-reader-1": "86.51MiB / 1.758GiB 0.02%",
+   "kgt-vectors-1": "66.16MiB / 900MiB 0.03%"
+  },
+  "disk": "100 MB",
+  "links": 18963
+ }
+]

@@ -1,0 +1,6 @@
+*
+!importer/*.py
+!importer/requirements.txt
+!gateway/schema.sql
+!gateway/e5-small.mean.json
+!importer/en-bn.pieces.txt

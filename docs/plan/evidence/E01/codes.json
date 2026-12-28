@@ -1,0 +1,83 @@
+{
+ "Bangla questions, Bangla passages": {
+  "passages": 31124,
+  "questions": 411,
+  "look": {
+   "500": {
+    "of_the_exact_top_ten": 0.9961,
+    "all_ten": 0.9659,
+    "the_first": 1.0
+   },
+   "1000": {
+    "of_the_exact_top_ten": 0.9983,
+    "all_ten": 0.983,
+    "the_first": 1.0
+   },
+   "3000": {
+    "of_the_exact_top_ten": 0.9995,
+    "all_ten": 0.9951,
+    "the_first": 1.0
+   },
+   "6000": {
+    "of_the_exact_top_ten": 0.9998,
+    "all_ten": 0.9976,
+    "the_first": 1.0
+   }
+  },
+  "eight_bits_against_full_precision": 0.9922
+ },
+ "English questions, English passages": {
+  "passages": 75329,
+  "questions": 787,
+  "look": {
+   "500": {
+    "of_the_exact_top_ten": 0.9957,
+    "all_ten": 0.9708,
+    "the_first": 0.9987
+   },
+   "1000": {
+    "of_the_exact_top_ten": 0.9977,
+    "all_ten": 0.9784,
+    "the_first": 1.0
+   },
+   "3000": {
+    "of_the_exact_top_ten": 0.9995,
+    "all_ten": 0.9949,
+    "the_first": 1.0
+   },
+   "6000": {
+    "of_the_exact_top_ten": 0.9999,
+    "all_ten": 0.9987,
+    "the_first": 1.0
+   }
+  },
+  "eight_bits_against_full_precision": 0.9883
+ },
+ "all questions, all passages": {
+  "passages": 106453,
+  "questions": 1198,
+  "look": {
+   "500": {
+    "of_the_exact_top_ten": 0.9957,
+    "all_ten": 0.9699,
+    "the_first": 0.9992
+   },
+   "1000": {
+    "of_the_exact_top_ten": 0.9979,
+    "all_ten": 0.9808,
+    "the_first": 1.0
+   },
+   "3000": {
+    "of_the_exact_top_ten": 0.9995,
+    "all_ten": 0.995,
+    "the_first": 1.0
+   },
+   "6000": {
+    "of_the_exact_top_ten": 0.9998,
+    "all_ten": 0.9983,
+    "the_first": 1.0
+   }
+  },
+  "eight_bits_against_full_precision": 0.9896
+ }
+}

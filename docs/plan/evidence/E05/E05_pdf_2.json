@@ -1,0 +1,87 @@
+{
+ "seed": 2,
+ "seconds_each": 0.07,
+ "results": {
+  "pdf/all": {
+   "charts": 60,
+   "answered": 56,
+   "values_given": 453,
+   "right": 452,
+   "values_drawn": 480
+  },
+  "pdf/bar": {
+   "charts": 16,
+   "answered": 16,
+   "values_given": 83,
+   "right": 83,
+   "values_drawn": 83
+  },
+  "pdf/barh": {
+   "charts": 4,
+   "answered": 4,
+   "values_given": 18,
+   "right": 18,
+   "values_drawn": 18
+  },
+  "pdf/grouped": {
+   "charts": 11,
+   "answered": 10,
+   "values_given": 97,
+   "right": 97,
+   "values_drawn": 124
+  },
+  "pdf/line": {
+   "charts": 8,
+   "answered": 7,
+   "values_given": 30,
+   "right": 30,
+   "values_drawn": 30
+  },
+  "pdf/lines": {
+   "charts": 9,
+   "answered": 9,
+   "values_given": 123,
+   "right": 122,
+   "values_drawn": 123
+  },
+  "pdf/stacked": {
+   "charts": 12,
+   "answered": 10,
+   "values_given": 102,
+   "right": 102,
+   "values_drawn": 102
+  }
+ },
+ "wrong_or_silent": [
+  [
+   "pdf",
+   26,
+   "stacked",
+   "bmh"
+  ],
+  [
+   "pdf",
+   29,
+   "line",
+   "fivethirtyeight"
+  ],
+  [
+   "pdf",
+   44,
+   "stacked",
+   "classic"
+  ],
+  [
+   "pdf",
+   53,
+   "lines",
+   "classic"
+  ],
+  [
+   "pdf",
+   54,
+   "grouped",
+   "fivethirtyeight"
+  ]
+ ]
+}

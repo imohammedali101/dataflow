@@ -1,0 +1,6 @@
+threads 1
+{'model': 'embeddinggemma-2-q8_0.gguf', 'en': {'tokens': 154, 'tok_s': 58, 'chars_s': 282, 's_per_passage': 2.64}, 'bn': {'tokens': 119, 'tok_s': 67, 'chars_s': 316, 's_per_passage': 1.78}, 'query_ms': [249, 323], 'dims': 768}
+memory 249.7MiB / 1.562GiB
+threads 2
+{'model': 'embeddinggemma-2-q8_0.gguf', 'en': {'tokens': 154, 'tok_s': 94, 'chars_s': 455, 's_per_passage': 1.64}, 'bn': {'tokens': 119, 'tok_s': 99, 'chars_s': 470, 's_per_passage': 1.2}, 'query_ms': [222, 274], 'dims': 768}
+memory 164.8MiB / 1.562GiB

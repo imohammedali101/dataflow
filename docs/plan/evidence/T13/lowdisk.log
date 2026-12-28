@@ -1,0 +1,10 @@
+24 files 39 questions 8 planted links
+paused, waiting for disk space
+active+5 inflight 10 ready 0 extracting 0
+active+10 inflight 5 ready 0 extracting 0
+{'active': 121, 'failed': 7, 'found': 9, 'needs_review': 1}
+tmpfs                300   188       112  63% /store
+[{"step": "found", "reason": "waiting: disk space", "files": 2, "with_version": 0, "active": 0}, {"step": "found", "reason": null, "files": 7, "with_version": 0, "active": 0}, {"step": "active", "reason": null, "files": 15, "with_version": 15, "active": 15}]
+active+6 inflight 3 ready 0 extracting 0
+{'active': 130, 'failed': 7, 'needs_review': 1}
+[{"step": "active", "reason": null, "files": 24, "with_version": 24, "active": 24}]

@@ -1,0 +1,321 @@
+{
+ "checks": [
+  [
+   "before: everything can be found",
+   true,
+   null
+  ],
+  [
+   "restrict, isolate, unrestrict: the rest is open, the section is not",
+   true,
+   null
+  ],
+  [
+   "isolate, restrict, unrestrict: the rest is open, the section is not",
+   true,
+   null
+  ],
+  [
+   "delete, isolate, undelete: the rest is open, the section is not",
+   true,
+   null
+  ],
+  [
+   "isolate, unrestrict: the rest is open, the section is not",
+   true,
+   null
+  ],
+  [
+   "every order of commands: no way in",
+   true,
+   null
+  ],
+  [
+   "opening every document opens no section",
+   true,
+   null
+  ],
+  [
+   "the picture and the chart of the sheet were readable",
+   true,
+   null
+  ],
+  [
+   "Excel: the other sheets are open again",
+   true,
+   null
+  ],
+  [
+   "Excel with charts and pictures: no way in",
+   true,
+   null
+  ],
+  [
+   "the text stands in four files",
+   true,
+   null
+  ],
+  [
+   "the old version of the diary can still be cited",
+   true,
+   null
+  ],
+  [
+   "the owner is told about copies",
+   true,
+   null
+  ],
+  [
+   "the diary itself stays open",
+   true,
+   null
+  ],
+  [
+   "a copy and a quotation are restricted",
+   true,
+   null
+  ],
+  [
+   "copies, quotations and old versions: no way in",
+   true,
+   null
+  ],
+  [
+   "all copies are restricted",
+   true,
+   null
+  ],
+  [
+   "closed content under other names: no way in",
+   true,
+   null
+  ],
+  [
+   "a file that failed first and then holds closed content",
+   true,
+   null
+  ],
+  [
+   "an approved copy of closed content is restricted",
+   true,
+   null
+  ],
+  [
+   "approving: no way in",
+   true,
+   null
+  ],
+  [
+   "a refusal names the copy that is still open",
+   true,
+   null
+  ],
+  [
+   "a later copy is restricted",
+   true,
+   null
+  ],
+  [
+   "who was not refused still reads the document",
+   true,
+   null
+  ],
+  [
+   "a refusal for one person: no way in",
+   true,
+   null
+  ],
+  [
+   "the stored original is gone",
+   true,
+   null
+  ],
+  [
+   "the next look at the folder does not bring it back",
+   true,
+   null
+  ],
+  [
+   "under another name it is restricted",
+   true,
+   null
+  ],
+  [
+   "erased: no way in",
+   true,
+   null
+  ],
+  [
+   "second review: everything can be found",
+   true,
+   null
+  ],
+  [
+   "a section inside another stays closed for readers of the outer one",
+   true,
+   null
+  ],
+  [
+   "a name cannot be used twice",
+   true,
+   null
+  ],
+  [
+   "the right on a section works",
+   true,
+   null
+  ],
+  [
+   "rights on an old section do not open a new one of the same name",
+   true,
+   null
+  ],
+  [
+   "before deleting: the section can be read by one person",
+   true,
+   null
+  ],
+  [
+   "a deleted document takes its section with it",
+   true,
+   null
+  ],
+  [
+   "names, nested sections, deleted parents: no way in",
+   true,
+   null
+  ],
+  [
+   "no cell keeps a value from an isolated row",
+   true,
+   null
+  ],
+  [
+   "names of sheets are shown and understood",
+   true,
+   null
+  ],
+  [
+   "approved",
+   true,
+   null
+  ],
+  [
+   "an approved table can be isolated and stays approved",
+   true,
+   null
+  ],
+  [
+   "tables: no way in",
+   true,
+   null
+  ],
+  [
+   "an open file overwritten with nearly the same text is restricted",
+   true,
+   null
+  ],
+  [
+   "the owner sees why",
+   true,
+   null
+  ],
+  [
+   "the owner is told of a right on the very copy",
+   true,
+   null
+  ],
+  [
+   "a section cannot be erased by itself",
+   true,
+   null
+  ],
+  [
+   "nothing works on an erased document",
+   true,
+   null
+  ],
+  [
+   "nearly the same content as an erased document is restricted",
+   true,
+   null
+  ],
+  [
+   "second review: no way in",
+   true,
+   null
+  ],
+  [
+   "links, pipes and backups are left alone",
+   true,
+   null
+  ],
+  [
+   "things that are not documents: no way in",
+   true,
+   null
+  ],
+  [
+   "moved while it was read: one document under the new name",
+   true,
+   null
+  ],
+  [
+   "readable when the copy is made",
+   true,
+   null
+  ],
+  [
+   "before going back: no way in",
+   true,
+   null
+  ],
+  [
+   "after going back, before the folder is looked at",
+   true,
+   null
+  ],
+  [
+   "after going back: open parts are open, closed ones closed",
+   true,
+   null
+  ],
+  [
+   "going back to an old copy: no way in",
+   true,
+   null
+  ],
+  [
+   "the rights record agrees",
+   true,
+   null
+  ],
+  [
+   "a new person reads",
+   true,
+   null
+  ],
+  [
+   "a replaced token stops at once",
+   true,
+   null
+  ],
+  [
+   "a switched-off person stops at once",
+   true,
+   null
+  ],
+  [
+   "no new token for somebody who is switched off",
+   true,
+   null
+  ],
+  [
+   "the reader without the right asked 54538 times and got nothing",
+   true,
+   null
+  ]
+ ],
+ "asked": 54538,
+ "leaks": []
+}

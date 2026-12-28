@@ -1,0 +1,158 @@
+{
+ "documents": 10172,
+ "checks": [
+  [
+   "reader: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "denied: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "disabled: 1 requests",
+   true,
+   []
+  ],
+  [
+   "oldtoken: 1 requests",
+   true,
+   []
+  ],
+  [
+   "two: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "admin: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "single: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "expired: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "nogrant: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "sealed: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "group: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "owner: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "searchonly: 1983 requests",
+   true,
+   []
+  ],
+  [
+   "requests in all",
+   true,
+   21815
+  ],
+  [
+   "search: leaks in 220 probes",
+   true,
+   0
+  ],
+  [
+   "search: permitted documents are found",
+   true,
+   "65/65"
+  ],
+  [
+   "no rights gives the normal empty answer",
+   true,
+   {
+    "advice": "No supporting passage was found. Do not guess.",
+    "results": []
+   }
+  ],
+  [
+   "no totals or scores in a search answer",
+   true,
+   null
+  ],
+  [
+   "browser pages are refused",
+   true,
+   403
+  ],
+  [
+   "a wrong token is refused",
+   true,
+   null
+  ],
+  [
+   "no other way in",
+   true,
+   null
+  ],
+  [
+   "time says nothing: opening an evidence id",
+   true,
+   "{'hidden': 3.85, 'invented': 3.97, 'deleted': 3.93} p=0.067"
+  ],
+  [
+   "time says nothing: contents of a document",
+   true,
+   "{'hidden': 3.21, 'invented': 3.21, 'deleted': 3.24} p=0.9405"
+  ],
+  [
+   "time says nothing: searching a code",
+   true,
+   "{'hidden': 16.85, 'invented': 16.68} p=0.7755"
+  ],
+  [
+   "time does not tell that somebody else asked the same",
+   true,
+   "new 150 ms, asked by another before 139 ms, p=0.3525"
+  ],
+  [
+   "asking again is fast, median of 9",
+   true,
+   14
+  ],
+  [
+   "the same question twice gives the same bytes",
+   true,
+   0
+  ],
+  [
+   "83 hidden documents erased, index rebuilt: answers that changed, of 98",
+   true,
+   [
+    98,
+    0,
+    []
+   ]
+  ],
+  [
+   "questions around a hidden code are as fast as after it was erased",
+   true,
+   "0.995 0.999 (hidden/invented)"
+  ]
+ ],
+ "failed": []
+}

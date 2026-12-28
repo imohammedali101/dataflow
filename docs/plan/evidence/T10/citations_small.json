@@ -1,0 +1,14 @@
+{
+ "counts": {
+  "evidence": 90,
+  "exact_in_original": 90,
+  "located": 90,
+  "literal": 90,
+  "altered_rejected": 90,
+  "digits_normalized": 90,
+  "refetch_same": 90,
+  "ocr_labelled": 30,
+  "ocr": 30
+ },
+ "problems": []
+}

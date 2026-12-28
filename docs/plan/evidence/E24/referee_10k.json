@@ -1,0 +1,45 @@
+{
+ "seed": 77,
+ "documents": 11693,
+ "part1": {
+  "actions": 430,
+  "requests": 187283,
+  "looks": 860,
+  "old tokens tried": 7,
+  "shown a moment late": 2,
+  "actions_by_kind": {
+   "allow": 70,
+   "token": 7,
+   "restrict": 31,
+   "delete": 22,
+   "unrestrict": 31,
+   "user-off": 8,
+   "undelete": 15,
+   "deny": 40,
+   "user-on": 24,
+   "restart": 13,
+   "member": 51,
+   "revoke": 34,
+   "version": 13,
+   "undeny": 31,
+   "isolate": 11,
+   "rejoin": 11,
+   "member-remove": 18
+  }
+ },
+ "part2": {
+  "requests": 79267,
+  "refused or error": 20705,
+  "answers with documents": 15292,
+  "changes of rights": 8113,
+  "files imported": 1560,
+  "kills": 15,
+  "no connection": 639,
+  "maps": 26426,
+  "seconds": 422,
+  "p50": 22.9,
+  "p95": 129.4,
+  "p99": 207.7
+ },
+ "wrong": []
+}

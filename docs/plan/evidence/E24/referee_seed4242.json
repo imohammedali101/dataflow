@@ -1,0 +1,53 @@
+{
+ "seed": 4242,
+ "documents": 3093,
+ "part1": {
+  "actions": 801,
+  "requests": 291900,
+  "looks": 1602,
+  "old tokens tried": 15,
+  "shown a moment late": 6,
+  "actions_by_kind": {
+   "deny": 77,
+   "restrict": 60,
+   "isolate": 21,
+   "unrestrict": 59,
+   "undeny": 63,
+   "member": 90,
+   "revoke": 86,
+   "allow": 116,
+   "delete": 42,
+   "restart": 20,
+   "token": 15,
+   "undelete": 39,
+   "rejoin": 17,
+   "version": 9,
+   "user-on": 40,
+   "member-remove": 36,
+   "user-off": 11
+  }
+ },
+ "part2": {
+  "requests": 108214,
+  "refused or error": 41836,
+  "answers with documents": 27236,
+  "changes of rights": 8966,
+  "files imported": 1960,
+  "kills": 21,
+  "no connection": 2120,
+  "seconds": 601,
+  "p50": 26.7,
+  "p95": 128.6,
+  "p99": 250.7
+ },
+ "wrong": [
+  [
+   "undelete",
+   "related names a hidden document",
+   "r167206_1",
+   "e24_03.txt",
+   "{'related': [{'confidence': 0.87, 'document': '2hkyuf7qjmsulybc4j3ampszx4', 'relation': 'similar', 'title': 'e24_13.txt', 'why': {'similarity': 0.87}}, {'confidence': 0.864, 'document': '4nnjwyetrxht5vtcy7sguv6p3m', 'relation': 'similar', 'title': 'e24_24.txt', 'why': {'similarity': 0.864}}, {'confidence': 0.864, 'document': 'yc3wzlcsnxpr7hqon77l6cvedu', 'relation': 'similar', 'title': 'e24_01.txt', 'why': {'similarity': 0.864}}]}"
+  ]
+ ],
+ "note": "The one difference is a fault of the test: refusal e24_01.txt/search ended at 02:57:38.000Z, the answer that names it is from 02:57:38.128Z (process.md P-028)."
+}

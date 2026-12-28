@@ -1,0 +1,88 @@
+{
+ "seed": 5,
+ "papers": 1000,
+ "questions": 476,
+ "settings": {
+  "program": {
+   "result": {
+    "all": {
+     "n": 476,
+     "first": 0.989,
+     "in5": 1.0
+    },
+    "bn, payslip, amount": {
+     "n": 50,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "bn, payslip, name": {
+     "n": 100,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "en, letter, name": {
+     "n": 76,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "en, payslip, amount": {
+     "n": 100,
+     "first": 0.98,
+     "in5": 1.0
+    },
+    "en, payslip, name": {
+     "n": 150,
+     "first": 0.98,
+     "in5": 1.0
+    }
+   },
+   "not_first": [
+    [
+     2,
+     "Whose net pay is 67,095 BDT?",
+     "slip_0073.txt",
+     [
+      "bn_0040.txt",
+      "slip_0073.txt"
+     ]
+    ],
+    [
+     2,
+     "who got 67095 taka",
+     "slip_0073.txt",
+     [
+      "bn_0040.txt",
+      "slip_0073.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Babul Sarkar get in March?",
+     "slip_0240.txt",
+     [
+      "bn_0207.txt",
+      "slip_0240.txt"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Nasrin Ahmed?",
+     "slip_0304.txt",
+     [
+      "bn_0126.txt",
+      "slip_0304.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Lutfor Hossain get in March?",
+     "slip_0376.txt",
+     [
+      "letter_0176.md",
+      "slip_0376.txt"
+     ]
+    ]
+   ]
+  }
+ }
+}

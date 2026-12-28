@@ -1,0 +1,11 @@
+embeddinggemma2 en>bn {'questions': 64, 'passages': 64, 'hit1': 0.938, 'hit5': 1.0}
+embeddinggemma2 bn>en {'questions': 64, 'passages': 64, 'hit1': 1.0, 'hit5': 1.0}
+embeddinggemma2 en>en {'questions': 64, 'passages': 64, 'hit1': 1.0, 'hit5': 1.0}
+embeddinggemma2 bn>bn {'questions': 64, 'passages': 64, 'hit1': 1.0, 'hit5': 1.0}
+embeddinggemma2 bn {'queries': 30, 'passages': 120, 'hit1': 0.8, 'hit5': 0.9, 'mrr10': 0.842, 'passages_per_s': 0.9, 'chars_per_s': 428, 'query_ms_p50': 155, 'query_ms_p95': 325}
+embeddinggemma2 en {'queries': 30, 'passages': 120, 'hit1': 0.8, 'hit5': 0.9, 'mrr10': 0.836, 'passages_per_s': 0.9, 'chars_per_s': 503, 'query_ms_p50': 166, 'query_ms_p95': 335}
+qwen3 en>bn {'questions': 64, 'passages': 64, 'hit1': 0.891, 'hit5': 1.0}
+qwen3 bn>en {'questions': 64, 'passages': 64, 'hit1': 0.922, 'hit5': 1.0}
+qwen3 en>en {'questions': 64, 'passages': 64, 'hit1': 1.0, 'hit5': 1.0}
+qwen3 bn>bn {'questions': 64, 'passages': 64, 'hit1': 1.0, 'hit5': 1.0}
+qwen3 bn {'queries': 30, 'passages': 120, 'hit1': 0.667, 'hit5': 0.9, 'mrr10': 0.778, 'passages_per_s': 0.06, 'chars_per_s': 26, 'query_ms_p50': 1539, 'query_ms_p95': 2483}

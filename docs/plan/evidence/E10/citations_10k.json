@@ -1,0 +1,65 @@
+{
+ "passages": 3230,
+ "places": 21894,
+ "correct": 21894,
+ "by_format": {
+  "csv/native": {
+   "passages": 400,
+   "places": 2671,
+   "correct": 2671
+  },
+  "docx/native": {
+   "passages": 400,
+   "places": 3000,
+   "correct": 3000
+  },
+  "html/native": {
+   "passages": 400,
+   "places": 3010,
+   "correct": 3010
+  },
+  "json/native": {
+   "passages": 400,
+   "places": 3001,
+   "correct": 3001
+  },
+  "md/native": {
+   "passages": 400,
+   "places": 3007,
+   "correct": 3007
+  },
+  "pdf/native": {
+   "passages": 400,
+   "places": 2886,
+   "correct": 2886
+  },
+  "pdf/ocr": {
+   "passages": 30,
+   "places": 192,
+   "correct": 192
+  },
+  "pptx/native": {
+   "passages": 400,
+   "places": 1485,
+   "correct": 1485
+  },
+  "xlsx/native": {
+   "passages": 400,
+   "places": 2642,
+   "correct": 2642
+  }
+ },
+ "ocr_similarity_min": 0.912,
+ "problems": [],
+ "old_version": {
+  "old_text_kept": true,
+  "marked_not_current": true,
+  "search_returns_only_new": true,
+  "versions": [
+   1,
+   2
+  ],
+  "old_citation_dies_when_restricted": true
+ },
+ "pass": true
+}

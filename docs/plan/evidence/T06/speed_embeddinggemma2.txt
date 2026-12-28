@@ -1,0 +1,2 @@
+{'model': 'embeddinggemma-2-q8_0.gguf', 'en': {'tokens': 154, 'tok_s': 76, 'chars_s': 369, 's_per_passage': 2.02}, 'bn': {'tokens': 119, 'tok_s': 64, 'chars_s': 301, 's_per_passage': 1.87}, 'query_ms': [446, 982], 'dims': 768}
+memory 232.5MiB / 1.562GiB

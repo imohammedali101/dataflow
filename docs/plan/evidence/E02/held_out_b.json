@@ -1,0 +1,286 @@
+[
+ {
+  "weights": {
+   "Words": 0.3,
+   "Cover": 0.25,
+   "Rank": 1,
+   "Pool": 40,
+   "Both": true
+  },
+  "by_type": {
+   "all": {
+    "n": 216,
+    "first": 0.829,
+    "in5": 0.954,
+    "in10": 0.977,
+    "mrr": 0.877
+   },
+   "cross_language/bn>en": {
+    "n": 20,
+    "first": 0.6,
+    "in5": 0.85,
+    "in10": 0.9,
+    "mrr": 0.684
+   },
+   "cross_language/en>bn": {
+    "n": 8,
+    "first": 0.75,
+    "in5": 0.875,
+    "in10": 0.875,
+    "mrr": 0.812
+   },
+   "exact_id/bn": {
+    "n": 20,
+    "first": 1.0,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 1.0
+   },
+   "exact_id/en": {
+    "n": 20,
+    "first": 1.0,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 1.0
+   },
+   "new_wording/bn>en": {
+    "n": 20,
+    "first": 0.75,
+    "in5": 0.9,
+    "in10": 0.95,
+    "mrr": 0.833
+   },
+   "new_wording/en": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 0.95,
+    "in10": 1.0,
+    "mrr": 0.93
+   },
+   "new_wording/en>bn": {
+    "n": 8,
+    "first": 0.125,
+    "in5": 0.875,
+    "in10": 0.875,
+    "mrr": 0.317
+   },
+   "paraphrase/en": {
+    "n": 20,
+    "first": 0.65,
+    "in5": 0.9,
+    "in10": 1.0,
+    "mrr": 0.743
+   },
+   "semantic/bn": {
+    "n": 20,
+    "first": 0.8,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.879
+   },
+   "semantic/en": {
+    "n": 20,
+    "first": 0.95,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.975
+   },
+   "semantic/mix": {
+    "n": 20,
+    "first": 0.95,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.975
+   },
+   "table/en": {
+    "n": 20,
+    "first": 1.0,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failed": [
+   [
+    "দিনাজপুর এর ওজন সেতু এর চলার সময়সীমা কত?",
+    "record_EQ-1155.md",
+    [
+     [
+      "record_EQ-1249.pdf|record_EQ-1249_v2.pdf",
+      "ওজন সেতু নথি EQ-1249\nদিনাজপুর কেন্দ্রের ওজন সেতু EQ-1249 এর বার্ষিক রক"
+     ],
+     [
+      "record_EQ-1381.pdf",
+      "ওজন সেতু নথি EQ-1381\nদিনাজপুর কেন্দ্রের ওজন সেতু EQ-1381 এর দৈনিক উৎপা"
+     ],
+     [
+      "record_EQ-1364.pdf",
+      "Weighbridge record EQ-1364\nThe weighbridge EQ-1364 at the Dinajpur sit"
+     ]
+    ]
+   ],
+   [
+    "মোংলা এর হিমাগার এর বীমাকৃত মূল্য কত?",
+    "record_EQ-1594.json",
+    [
+     [
+      "record_EQ-1495.pdf",
+      "হিমাগার নথি EQ-1495\nবগুড়া কেন্দ্রের হিমাগার EQ-1495 এর বীমাকৃত মূল্য "
+     ],
+     [
+      "record_EQ-1665.pdf",
+      "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1695.docx",
+      "ওজন সেতু নথি EQ-1695\nমোংলা কেন্দ্রের ওজন সেতু EQ-1695 এর বীমাকৃত মূল্য"
+     ]
+    ]
+   ],
+   [
+    "বগুড়া এর হিমাগার এর দৈনিক উৎপাদন কত?",
+    "record_EQ-1844.pdf",
+    [
+     [
+      "record_EQ-1090.pdf",
+      "Forklift record EQ-1090\nThe forklift EQ-1090 at the Bogura site has a "
+     ],
+     [
+      "record_EQ-1339.md|record_EQ-1563.pdf",
+      "Forklift record EQ-1339\nThe forklift EQ-1339 at the Bogura site has a "
+     ],
+     [
+      "copy_of_record_EQ-1657.pdf|record_EQ-1657.pdf",
+      "হিমাগার নথি EQ-1657\nযশোর কেন্দ্রের হিমাগার EQ-1657 এর দৈনিক উৎপাদন ৫,৩"
+     ]
+    ]
+   ],
+   [
+    "How much is the running hours limit for the Jashore cold storage?",
+    "record_EQ-1208.pdf",
+    [
+     [
+      "record_EQ-1505.docx",
+      "Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the Jashore si"
+     ],
+     [
+      "record_EQ-1705.pdf",
+      "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the Jashore si"
+     ],
+     [
+      "record_EQ-1429.html",
+      "Cold Storage record EQ-1429\nThe cold storage EQ-1429 at the Jashore si"
+     ]
+    ]
+   ],
+   [
+    "মোংলার হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "record_EQ-1919.pdf",
+    [
+     [
+      "record_EQ-1132.docx",
+      "Forklift record EQ-1132\nThe forklift EQ-1132 at the Mongla site has a "
+     ],
+     [
+      "record_EQ-1559.pdf",
+      "Generator record EQ-1559\nThe generator EQ-1559 at the Mongla site has "
+     ],
+     [
+      "record_EQ-1534.pdf",
+      "Conveyor Belt record EQ-1534\nThe conveyor belt EQ-1534 at the Mongla s"
+     ]
+    ]
+   ],
+   [
+    "বগুড়ার হিমাগার দিনে কতটা উৎপাদন করে?",
+    "record_EQ-1844.pdf",
+    [
+     [
+      "record_EQ-1339.md|record_EQ-1563.pdf",
+      "Forklift record EQ-1339\nThe forklift EQ-1339 at the Bogura site has a "
+     ],
+     [
+      "record_EQ-1180.md",
+      "Forklift record EQ-1180\nThe forklift EQ-1180 at the Bogura site has a "
+     ],
+     [
+      "record_EQ-1495.pdf",
+      "হিমাগার নথি EQ-1495\nবগুড়া কেন্দ্রের হিমাগার EQ-1495 এর বীমাকৃত মূল্য "
+     ]
+    ]
+   ],
+   [
+    "In one day, how much does the water pump in Jashore deliver?",
+    "record_EQ-1597.json",
+    [
+     [
+      "record_EQ-1759.docx",
+      "Water Pump record EQ-1759\nThe water pump EQ-1759 at the Jashore site h"
+     ],
+     [
+      "record_EQ-1331.docx",
+      "Water Pump record EQ-1331\nThe water pump EQ-1331 at the Jashore site h"
+     ],
+     [
+      "record_EQ-1808.docx",
+      "Water Pump record EQ-1808\nThe water pump EQ-1808 at the Jashore site h"
+     ]
+    ]
+   ],
+   [
+    "In one day, how much does the cold storage in Jashore deliver?",
+    "record_EQ-1657.pdf",
+    [
+     [
+      "record_EQ-1319.json",
+      "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the Jashore si"
+     ],
+     [
+      "record_EQ-1505.docx",
+      "Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the Jashore si"
+     ],
+     [
+      "record_EQ-1705.pdf",
+      "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the Jashore si"
+     ]
+    ]
+   ],
+   [
+    "What is the yearly upkeep money of the steam-making unit in Cumilla?",
+    "record_EQ-1232.docx",
+    [
+     [
+      "record_EQ-1206.docx",
+      "পানির পাম্প নথি EQ-1206\nকুমিল্লা কেন্দ্রের পানির পাম্প EQ-1206 এর বার্"
+     ],
+     [
+      "record_EQ-1161.pdf",
+      "Forklift record EQ-1161\nThe forklift EQ-1161 at the Cumilla site has a"
+     ],
+     [
+      "record_EQ-1632.docx",
+      "Weighbridge record EQ-1632\nThe weighbridge EQ-1632 at the Cumilla site"
+     ]
+    ]
+   ],
+   [
+    "What is the longest time it may operate of the refrigerated warehouse in Sylhet?",
+    "record_EQ-1504.pdf",
+    [
+     [
+      "record_EQ-1424.docx",
+      "Weighbridge record EQ-1424\nThe weighbridge EQ-1424 at the Sylhet site "
+     ],
+     [
+      "record_EQ-1468.pdf",
+      "Conveyor Belt record EQ-1468\nThe conveyor belt EQ-1468 at the Sylhet s"
+     ],
+     [
+      "record_EQ-1868.pdf",
+      "Generator record EQ-1868\nThe generator EQ-1868 at the Sylhet site has "
+     ]
+    ]
+   ]
+  ]
+ }
+]

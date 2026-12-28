@@ -1,0 +1,77 @@
+files: 16; new: 16
+ok   before: everything can be found  15s
+ok   restrict, isolate, unrestrict: the rest is open, the section is not  19s
+ok   isolate, restrict, unrestrict: the rest is open, the section is not  23s
+ok   delete, isolate, undelete: the rest is open, the section is not  27s
+ok   isolate, unrestrict: the rest is open, the section is not  31s
+ok   every order of commands: no way in  35s
+ok   opening every document opens no section  42s
+ok   the picture and the chart of the sheet were readable  43s
+ok   Excel: the other sheets are open again  47s
+ok   Excel with charts and pictures: no way in  50s
+ok   the text stands in four files  50s
+files: 16; changed: 1; same: 15
+ok   the old version of the diary can still be cited  55s
+ok   the owner is told about copies  56s
+ok   the diary itself stays open  59s
+ok   a copy and a quotation are restricted  62s
+ok   copies, quotations and old versions: no way in  64s
+files: 17; new: 2; changed: 1; same: 14; missing: 1
+ok   all copies are restricted  73s
+ok   closed content under other names: no way in  75s
+ok   a file that failed first and then holds closed content  85s
+ok   an approved copy of closed content is restricted  92s
+ok   approving: no way in  94s
+ok   a refusal names the copy that is still open  100s
+ok   a later copy is restricted  106s
+ok   who was not refused still reads the document  106s
+ok   a refusal for one person: no way in  108s
+ok   the stored original is gone  113s
+ok   the next look at the folder does not bring it back  116s
+ok   under another name it is restricted  122s
+ok   erased: no way in  124s
+files: 33; new: 11; same: 22
+ok   second review: everything can be found  133s
+ok   a section inside another stays closed for readers of the outer one  138s
+ok   a name cannot be used twice  139s
+ok   the right on a section works  144s
+ok   rights on an old section do not open a new one of the same name  150s
+ok   before deleting: the section can be read by one person  154s
+ok   a deleted document takes its section with it  155s
+ok   names, nested sections, deleted parents: no way in  162s
+ok   no cell keeps a value from an isolated row  166s
+ok   names of sheets are shown and understood  167s
+ok   approved  170s
+ok   an approved table can be isolated and stays approved  174s
+ok   tables: no way in  181s
+ok   an open file overwritten with nearly the same text is restricted  187s
+ok   the owner sees why  187s
+ok   the owner is told of a right on the very copy  191s
+ok   a section cannot be erased by itself  196s
+ok   nothing works on an erased document  197s
+ok   nearly the same content as an erased document is restricted  206s
+ok   second review: no way in  209s
+left out, a backup of this system: /e/f/backup/20260101-000000
+files: 34; same: 34; ignored: 3
+ok   links, pipes and backups are left alone  214s
+ok   things that are not documents: no way in  218s
+left out, a backup of this system: /e/f/backup/20260101-000000
+files: 35; same: 34; moved: 1; ignored: 3
+ok   moved while it was read: one document under the new name  332s
+ok   readable when the copy is made  337s
+left out, a backup of this system: /e/f/backup/20260101-000000
+files: 40; new: 1; same: 35; moved: 4; ignored: 3
+ok   before going back: no way in  355s
+restored; 4 later change(s) of rights were applied again
+ok   after going back, before the folder is looked at  369s
+left out, a backup of this system: /e/f/backup/20260101-000000
+files: 40; new: 1; same: 35; moved: 4; ignored: 3
+ok   after going back: open parts are open, closed ones closed  374s
+ok   going back to an old copy: no way in  379s
+ok   the rights record agrees  380s
+ok   a new person reads  381s
+ok   a replaced token stops at once  382s
+ok   a switched-off person stops at once  382s
+ok   no new token for somebody who is switched off  382s
+ok   the reader without the right asked 54538 times and got nothing  382s
+failed 0 of 63 asked 54538

@@ -1,0 +1,2401 @@
+{
+ "seed": 1,
+ "papers": 1000,
+ "questions": 476,
+ "settings": {
+  "Exact=0": {
+   "result": {
+    "all": {
+     "n": 476,
+     "first": 0.592,
+     "in5": 0.834
+    },
+    "bn, payslip, amount": {
+     "n": 50,
+     "first": 0.38,
+     "in5": 0.66
+    },
+    "bn, payslip, name": {
+     "n": 100,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "en, letter, name": {
+     "n": 76,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "en, payslip, amount": {
+     "n": 100,
+     "first": 0.01,
+     "in5": 0.38
+    },
+    "en, payslip, name": {
+     "n": 150,
+     "first": 0.573,
+     "in5": 1.0
+    }
+   },
+   "not_first": [
+    [
+     3,
+     "What is the net pay of Tanvir Talukder?",
+     "slip_0000.txt",
+     [
+      "bn_0063.txt",
+      "bn_0145.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tanvir Talukder get in March?",
+     "slip_0000.txt",
+     [
+      "bn_0063.txt",
+      "bn_0145.txt"
+     ]
+    ],
+    [
+     99,
+     "Whose net pay is 59,645 BDT?",
+     "slip_0001.txt",
+     [
+      "slip_0074.txt",
+      "slip_0035.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 59645 taka",
+     "slip_0001.txt",
+     [
+      "letter_0187.md",
+      "bn_0178.txt"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 54,317 BDT?",
+     "slip_0009.txt",
+     [
+      "bn_0064.txt",
+      "bn_0135.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 54317 taka",
+     "slip_0009.txt",
+     [
+      "letter_0088.md",
+      "letter_0111.md"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 51,790 BDT?",
+     "slip_0017.txt",
+     [
+      "bn_0064.txt",
+      "bn_0160.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 51790 taka",
+     "slip_0017.txt",
+     [
+      "letter_0276.md",
+      "letter_0045.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Arif Bhuiyan?",
+     "slip_0024.txt",
+     [
+      "bn_0229.txt",
+      "bn_0067.txt"
+     ]
+    ],
+    [
+     99,
+     "Whose net pay is 73,895 BDT?",
+     "slip_0025.txt",
+     [
+      "bn_0135.txt",
+      "bn_0064.txt"
+     ]
+    ],
+    [
+     10,
+     "who got 73895 taka",
+     "slip_0025.txt",
+     [
+      "letter_0067.md",
+      "letter_0086.md"
+     ]
+    ],
+    [
+     3,
+     "What is the net pay of Rafiqul Miah?",
+     "slip_0032.txt",
+     [
+      "bn_0027.txt",
+      "bn_0089.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Rafiqul Miah get in March?",
+     "slip_0032.txt",
+     [
+      "bn_0027.txt",
+      "slip_0032.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 43075 taka",
+     "slip_0033.txt",
+     [
+      "letter_0067.md",
+      "letter_0102.md"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 77,989 BDT?",
+     "slip_0041.txt",
+     [
+      "bn_0249.txt",
+      "bn_0012.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 77989 taka",
+     "slip_0041.txt",
+     [
+      "letter_0090.md",
+      "letter_0067.md"
+     ]
+    ],
+    [
+     3,
+     "What is the net pay of Rubel Ahmed?",
+     "slip_0048.txt",
+     [
+      "bn_0123.txt",
+      "bn_0069.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Rubel Ahmed get in March?",
+     "slip_0048.txt",
+     [
+      "bn_0123.txt",
+      "slip_0048.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 47,508 BDT?",
+     "slip_0049.txt",
+     [
+      "bn_0171.txt",
+      "bn_0048.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 47508 taka",
+     "slip_0049.txt",
+     [
+      "letter_0192.md",
+      "letter_0045.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tanvir Biswas?",
+     "slip_0056.txt",
+     [
+      "bn_0061.txt",
+      "bn_0145.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 43,332 BDT?",
+     "slip_0057.txt",
+     [
+      "bn_0123.txt",
+      "bn_0064.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 43332 taka",
+     "slip_0057.txt",
+     [
+      "letter_0191.md",
+      "letter_0081.md"
+     ]
+    ],
+    [
+     99,
+     "Whose net pay is 43,957 BDT?",
+     "slip_0065.txt",
+     [
+      "slip_0033.txt",
+      "bn_0212.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 43957 taka",
+     "slip_0065.txt",
+     [
+      "letter_0045.md",
+      "letter_0192.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Farhana Islam?",
+     "slip_0072.txt",
+     [
+      "bn_0177.txt",
+      "bn_0042.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Farhana Islam get in March?",
+     "slip_0072.txt",
+     [
+      "bn_0177.txt",
+      "bn_0042.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 31,832 BDT?",
+     "slip_0073.txt",
+     [
+      "bn_0211.txt",
+      "bn_0061.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 31832 taka",
+     "slip_0073.txt",
+     [
+      "bn_0252.txt",
+      "bn_0064.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Nasrin Miah?",
+     "slip_0080.txt",
+     [
+      "bn_0036.txt",
+      "bn_0226.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Nasrin Miah get in March?",
+     "slip_0080.txt",
+     [
+      "bn_0036.txt",
+      "bn_0266.txt"
+     ]
+    ],
+    [
+     99,
+     "Whose net pay is 64,166 BDT?",
+     "slip_0081.txt",
+     [
+      "bn_0227.txt",
+      "slip_0344.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 64166 taka",
+     "slip_0081.txt",
+     [
+      "letter_0086.md",
+      "letter_0280.md"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 9,015 BDT?",
+     "slip_0089.txt",
+     [
+      "bn_0238.txt",
+      "bn_0118.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 9015 taka",
+     "slip_0089.txt",
+     [
+      "bn_0171.txt",
+      "letter_0216.md"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 46,839 BDT?",
+     "slip_0097.txt",
+     [
+      "bn_0272.txt",
+      "bn_0066.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 46839 taka",
+     "slip_0097.txt",
+     [
+      "letter_0192.md",
+      "letter_0006.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Mizan Sarkar?",
+     "slip_0104.txt",
+     [
+      "bn_0088.txt",
+      "bn_0010.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Mizan Sarkar get in March?",
+     "slip_0104.txt",
+     [
+      "bn_0088.txt",
+      "bn_0099.txt"
+     ]
+    ],
+    [
+     99,
+     "Whose net pay is 26,745 BDT?",
+     "slip_0105.txt",
+     [
+      "bn_0135.txt",
+      "bn_0227.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 26745 taka",
+     "slip_0105.txt",
+     [
+      "letter_0067.md",
+      "letter_0048.md"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 44,444 BDT?",
+     "slip_0113.txt",
+     [
+      "bn_0227.txt",
+      "bn_0011.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 44444 taka",
+     "slip_0113.txt",
+     [
+      "letter_0192.md",
+      "letter_0220.md"
+     ]
+    ],
+    [
+     3,
+     "What is the net pay of Rubel Mondal?",
+     "slip_0120.txt",
+     [
+      "bn_0153.txt",
+      "bn_0112.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Rubel Mondal get in March?",
+     "slip_0120.txt",
+     [
+      "bn_0153.txt",
+      "bn_0112.txt"
+     ]
+    ],
+    [
+     99,
+     "Whose net pay is 45,059 BDT?",
+     "slip_0121.txt",
+     [
+      "slip_0073.txt",
+      "slip_0033.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 45059 taka",
+     "slip_0121.txt",
+     [
+      "letter_0192.md",
+      "letter_0090.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Salma Khan?",
+     "slip_0128.txt",
+     [
+      "bn_0151.txt",
+      "bn_0296.txt"
+     ]
+    ],
+    [
+     3,
+     "How much did Salma Khan get in March?",
+     "slip_0128.txt",
+     [
+      "bn_0151.txt",
+      "bn_0296.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 27,066 BDT?",
+     "slip_0129.txt",
+     [
+      "bn_0249.txt",
+      "bn_0281.txt"
+     ]
+    ],
+    [
+     4,
+     "who got 27066 taka",
+     "slip_0129.txt",
+     [
+      "bn_0002.txt",
+      "bn_0070.txt"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Salma Chowdhury?",
+     "slip_0136.txt",
+     [
+      "bn_0014.txt",
+      "slip_0136.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 33,908 BDT?",
+     "slip_0137.txt",
+     [
+      "bn_0110.txt",
+      "bn_0247.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 33908 taka",
+     "slip_0137.txt",
+     [
+      "letter_0216.md",
+      "letter_0045.md"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Babul Rahman?",
+     "slip_0144.txt",
+     [
+      "bn_0282.txt",
+      "slip_0144.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 67,187 BDT?",
+     "slip_0145.txt",
+     [
+      "bn_0257.txt",
+      "bn_0249.txt"
+     ]
+    ],
+    [
+     9,
+     "who got 67187 taka",
+     "slip_0145.txt",
+     [
+      "letter_0086.md",
+      "letter_0071.md"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Sumon Islam?",
+     "slip_0152.txt",
+     [
+      "bn_0198.txt",
+      "slip_0152.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Sumon Islam get in March?",
+     "slip_0152.txt",
+     [
+      "bn_0198.txt",
+      "bn_0200.txt"
+     ]
+    ],
+    [
+     99,
+     "Whose net pay is 33,942 BDT?",
+     "slip_0153.txt",
+     [
+      "slip_0384.txt",
+      "slip_0344.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 33942 taka",
+     "slip_0153.txt",
+     [
+      "letter_0192.md",
+      "letter_0106.md"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 52,588 BDT?",
+     "slip_0161.txt",
+     [
+      "bn_0131.txt",
+      "bn_0038.txt"
+     ]
+    ],
+    [
+     5,
+     "who got 52588 taka",
+     "slip_0161.txt",
+     [
+      "bn_0027.txt",
+      "bn_0171.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Nasrin Khatun?",
+     "slip_0168.txt",
+     [
+      "bn_0256.txt",
+      "bn_0226.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Nasrin Khatun get in March?",
+     "slip_0168.txt",
+     [
+      "bn_0256.txt",
+      "bn_0082.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 29,285 BDT?",
+     "slip_0169.txt",
+     [
+      "bn_0244.txt",
+      "bn_0131.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 29285 taka",
+     "slip_0169.txt",
+     [
+      "letter_0245.md",
+      "letter_0216.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Ahmed?",
+     "slip_0176.txt",
+     [
+      "bn_0293.txt",
+      "bn_0277.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tahmina Ahmed get in March?",
+     "slip_0176.txt",
+     [
+      "bn_0293.txt",
+      "bn_0277.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 29,502 BDT?",
+     "slip_0177.txt",
+     [
+      "bn_0171.txt",
+      "bn_0131.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 29502 taka",
+     "slip_0177.txt",
+     [
+      "letter_0045.md",
+      "letter_0245.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Nasrin Bhuiyan?",
+     "slip_0184.txt",
+     [
+      "bn_0226.txt",
+      "bn_0256.txt"
+     ]
+    ],
+    [
+     10,
+     "Whose net pay is 64,089 BDT?",
+     "slip_0185.txt",
+     [
+      "slip_0033.txt",
+      "bn_0227.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 64089 taka",
+     "slip_0185.txt",
+     [
+      "letter_0115.md",
+      "letter_0086.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Imran Khatun?",
+     "slip_0192.txt",
+     [
+      "bn_0239.txt",
+      "bn_0056.txt"
+     ]
+    ],
+    [
+     5,
+     "How much did Imran Khatun get in March?",
+     "slip_0192.txt",
+     [
+      "bn_0297.txt",
+      "bn_0087.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 47,645 BDT?",
+     "slip_0193.txt",
+     [
+      "bn_0249.txt",
+      "bn_0130.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 47645 taka",
+     "slip_0193.txt",
+     [
+      "letter_0220.md",
+      "letter_0187.md"
+     ]
+    ],
+    [
+     10,
+     "Whose net pay is 64,492 BDT?",
+     "slip_0201.txt",
+     [
+      "slip_0033.txt",
+      "bn_0227.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 64492 taka",
+     "slip_0201.txt",
+     [
+      "letter_0145.md",
+      "letter_0280.md"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Parvin Miah?",
+     "slip_0208.txt",
+     [
+      "bn_0109.txt",
+      "slip_0208.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Parvin Miah get in March?",
+     "slip_0208.txt",
+     [
+      "bn_0109.txt",
+      "bn_0237.txt"
+     ]
+    ],
+    [
+     99,
+     "Whose net pay is 30,034 BDT?",
+     "slip_0209.txt",
+     [
+      "bn_0064.txt",
+      "bn_0135.txt"
+     ]
+    ],
+    [
+     9,
+     "who got 30034 taka",
+     "slip_0209.txt",
+     [
+      "letter_0299.md",
+      "letter_0090.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Habib Sarkar?",
+     "slip_0216.txt",
+     [
+      "bn_0174.txt",
+      "bn_0284.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Habib Sarkar get in March?",
+     "slip_0216.txt",
+     [
+      "bn_0174.txt",
+      "bn_0041.txt"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 54,157 BDT?",
+     "slip_0217.txt",
+     [
+      "bn_0150.txt",
+      "bn_0240.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 54157 taka",
+     "slip_0217.txt",
+     [
+      "letter_0036.md",
+      "letter_0088.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Hasan?",
+     "slip_0224.txt",
+     [
+      "bn_0031.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Tahmina Hasan get in March?",
+     "slip_0224.txt",
+     [
+      "bn_0031.txt",
+      "slip_0224.txt"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 48,874 BDT?",
+     "slip_0225.txt",
+     [
+      "bn_0217.txt",
+      "bn_0167.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 48874 taka",
+     "slip_0225.txt",
+     [
+      "letter_0111.md",
+      "letter_0280.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Kamrul Sarkar?",
+     "slip_0232.txt",
+     [
+      "bn_0054.txt",
+      "bn_0258.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Kamrul Sarkar get in March?",
+     "slip_0232.txt",
+     [
+      "bn_0054.txt",
+      "bn_0057.txt"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 18,652 BDT?",
+     "slip_0233.txt",
+     [
+      "bn_0167.txt",
+      "bn_0227.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 18652 taka",
+     "slip_0233.txt",
+     [
+      "letter_0280.md",
+      "letter_0086.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Imran Talukder?",
+     "slip_0240.txt",
+     [
+      "bn_0252.txt",
+      "bn_0210.txt"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 14,965 BDT?",
+     "slip_0241.txt",
+     [
+      "bn_0291.txt",
+      "bn_0120.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 14965 taka",
+     "slip_0241.txt",
+     [
+      "letter_0220.md",
+      "letter_0192.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Kamrul Hossain?",
+     "slip_0248.txt",
+     [
+      "bn_0258.txt",
+      "bn_0183.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Kamrul Hossain get in March?",
+     "slip_0248.txt",
+     [
+      "bn_0108.txt",
+      "slip_0248.txt"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 65,308 BDT?",
+     "slip_0249.txt",
+     [
+      "bn_0227.txt",
+      "bn_0281.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 65308 taka",
+     "slip_0249.txt",
+     [
+      "letter_0088.md",
+      "letter_0045.md"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 40,944 BDT?",
+     "slip_0257.txt",
+     [
+      "bn_0240.txt",
+      "bn_0281.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 40944 taka",
+     "slip_0257.txt",
+     [
+      "letter_0090.md",
+      "letter_0280.md"
+     ]
+    ],
+    [
+     2,
+     "How much did Lutfor Sarkar get in March?",
+     "slip_0264.txt",
+     [
+      "letter_0064.md",
+      "slip_0264.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 67,655 BDT?",
+     "slip_0265.txt",
+     [
+      "bn_0118.txt",
+      "bn_0249.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 67655 taka",
+     "slip_0265.txt",
+     [
+      "bn_0282.txt",
+      "letter_0236.md"
+     ]
+    ],
+    [
+     3,
+     "How much did Arif Hossain get in March?",
+     "slip_0272.txt",
+     [
+      "bn_0102.txt",
+      "bn_0002.txt"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 15,279 BDT?",
+     "slip_0273.txt",
+     [
+      "bn_0281.txt",
+      "bn_0198.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 15279 taka",
+     "slip_0273.txt",
+     [
+      "letter_0045.md",
+      "letter_0197.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Das?",
+     "slip_0280.txt",
+     [
+      "bn_0184.txt",
+      "bn_0016.txt"
+     ]
+    ],
+    [
+     4,
+     "Tahmina Das provident fund",
+     "slip_0280.txt",
+     [
+      "bn_0298.txt",
+      "bn_0016.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tahmina Das get in March?",
+     "slip_0280.txt",
+     [
+      "bn_0184.txt",
+      "bn_0138.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 7,887 BDT?",
+     "slip_0281.txt",
+     [
+      "bn_0249.txt",
+      "bn_0012.txt"
+     ]
+    ],
+    [
+     9,
+     "who got 7887 taka",
+     "slip_0281.txt",
+     [
+      "bn_0029.txt",
+      "letter_0236.md"
+     ]
+    ],
+    [
+     5,
+     "How much did Nargis Talukder get in March?",
+     "slip_0288.txt",
+     [
+      "bn_0180.txt",
+      "bn_0234.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 45,197 BDT?",
+     "slip_0289.txt",
+     [
+      "bn_0135.txt",
+      "bn_0212.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 45197 taka",
+     "slip_0289.txt",
+     [
+      "letter_0148.md",
+      "letter_0019.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Rahman?",
+     "slip_0296.txt",
+     [
+      "bn_0206.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tahmina Rahman get in March?",
+     "slip_0296.txt",
+     [
+      "bn_0206.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     10,
+     "Whose net pay is 68,147 BDT?",
+     "slip_0297.txt",
+     [
+      "slip_0225.txt",
+      "slip_0231.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 68147 taka",
+     "slip_0297.txt",
+     [
+      "letter_0086.md",
+      "letter_0280.md"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 57,353 BDT?",
+     "slip_0305.txt",
+     [
+      "bn_0248.txt",
+      "bn_0249.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 57353 taka",
+     "slip_0305.txt",
+     [
+      "letter_0276.md",
+      "letter_0241.md"
+     ]
+    ],
+    [
+     2,
+     "How much did Jahid Molla get in March?",
+     "slip_0312.txt",
+     [
+      "bn_0115.txt",
+      "slip_0312.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 9,783 BDT?",
+     "slip_0313.txt",
+     [
+      "bn_0157.txt",
+      "bn_0037.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 9783 taka",
+     "slip_0313.txt",
+     [
+      "letter_0094.md",
+      "letter_0071.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tanvir Hasan?",
+     "slip_0320.txt",
+     [
+      "bn_0005.txt",
+      "bn_0283.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tanvir Hasan get in March?",
+     "slip_0320.txt",
+     [
+      "bn_0005.txt",
+      "bn_0283.txt"
+     ]
+    ],
+    [
+     4,
+     "Whose net pay is 61,287 BDT?",
+     "slip_0321.txt",
+     [
+      "bn_0227.txt",
+      "bn_0167.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 61287 taka",
+     "slip_0321.txt",
+     [
+      "letter_0045.md",
+      "letter_0180.md"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 45,213 BDT?",
+     "slip_0329.txt",
+     [
+      "bn_0240.txt",
+      "bn_0248.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 45213 taka",
+     "slip_0329.txt",
+     [
+      "letter_0111.md",
+      "letter_0100.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Laila Miah?",
+     "slip_0336.txt",
+     [
+      "bn_0020.txt",
+      "bn_0255.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 10,674 BDT?",
+     "slip_0337.txt",
+     [
+      "bn_0200.txt",
+      "bn_0281.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 10674 taka",
+     "slip_0337.txt",
+     [
+      "letter_0045.md",
+      "letter_0180.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Habib Biswas?",
+     "slip_0344.txt",
+     [
+      "bn_0083.txt",
+      "bn_0284.txt"
+     ]
+    ],
+    [
+     3,
+     "How much did Habib Biswas get in March?",
+     "slip_0344.txt",
+     [
+      "bn_0083.txt",
+      "bn_0041.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 40,880 BDT?",
+     "slip_0345.txt",
+     [
+      "bn_0182.txt",
+      "bn_0062.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 40880 taka",
+     "slip_0345.txt",
+     [
+      "letter_0280.md",
+      "letter_0102.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Rafiqul Rahman?",
+     "slip_0352.txt",
+     [
+      "bn_0074.txt",
+      "bn_0027.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Rafiqul Rahman get in March?",
+     "slip_0352.txt",
+     [
+      "bn_0074.txt",
+      "bn_0027.txt"
+     ]
+    ],
+    [
+     10,
+     "Whose net pay is 45,752 BDT?",
+     "slip_0353.txt",
+     [
+      "slip_0308.txt",
+      "slip_0384.txt"
+     ]
+    ],
+    [
+     10,
+     "who got 45752 taka",
+     "slip_0353.txt",
+     [
+      "letter_0192.md",
+      "letter_0106.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Karim Haque?",
+     "slip_0360.txt",
+     [
+      "bn_0004.txt",
+      "bn_0131.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Karim Haque get in March?",
+     "slip_0360.txt",
+     [
+      "bn_0004.txt",
+      "bn_0148.txt"
+     ]
+    ],
+    [
+     10,
+     "Whose net pay is 46,036 BDT?",
+     "slip_0361.txt",
+     [
+      "bn_0227.txt",
+      "bn_0011.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 46036 taka",
+     "slip_0361.txt",
+     [
+      "slip_0069.txt",
+      "slip_0309.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Shirin Chowdhury?",
+     "slip_0368.txt",
+     [
+      "bn_0015.txt",
+      "bn_0130.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Shirin Chowdhury get in March?",
+     "slip_0368.txt",
+     [
+      "bn_0015.txt",
+      "slip_0368.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 45,448 BDT?",
+     "slip_0369.txt",
+     [
+      "bn_0240.txt",
+      "bn_0281.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 45448 taka",
+     "slip_0369.txt",
+     [
+      "letter_0192.md",
+      "letter_0045.md"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Khan?",
+     "slip_0376.txt",
+     [
+      "bn_0158.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tahmina Khan get in March?",
+     "slip_0376.txt",
+     [
+      "bn_0158.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 60,388 BDT?",
+     "slip_0377.txt",
+     [
+      "bn_0217.txt",
+      "bn_0004.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 60388 taka",
+     "slip_0377.txt",
+     [
+      "letter_0067.md",
+      "letter_0055.md"
+     ]
+    ],
+    [
+     5,
+     "Whose net pay is 31,232 BDT?",
+     "slip_0385.txt",
+     [
+      "bn_0283.txt",
+      "bn_0211.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 31232 taka",
+     "slip_0385.txt",
+     [
+      "bn_0064.txt",
+      "bn_0252.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Rafiqul Biswas?",
+     "slip_0392.txt",
+     [
+      "bn_0171.txt",
+      "bn_0089.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Rafiqul Biswas get in March?",
+     "slip_0392.txt",
+     [
+      "bn_0171.txt",
+      "bn_0027.txt"
+     ]
+    ],
+    [
+     9,
+     "Whose net pay is 60,157 BDT?",
+     "slip_0393.txt",
+     [
+      "slip_0236.txt",
+      "slip_0027.txt"
+     ]
+    ],
+    [
+     99,
+     "who got 60157 taka",
+     "slip_0393.txt",
+     [
+      "letter_0088.md",
+      "letter_0067.md"
+     ]
+    ],
+    [
+     8,
+     "কার মূল বেতন ৬২,৭০১ টাকা?",
+     "bn_0001.txt",
+     [
+      "bn_0166.txt",
+      "bn_0191.txt"
+     ]
+    ],
+    [
+     8,
+     "কার মূল বেতন ৭৪,৭৪৭ টাকা?",
+     "bn_0007.txt",
+     [
+      "bn_0029.txt",
+      "bn_0237.txt"
+     ]
+    ],
+    [
+     6,
+     "কার মূল বেতন ৩৮,৯৩৯ টাকা?",
+     "bn_0025.txt",
+     [
+      "bn_0110.txt",
+      "bn_0259.txt"
+     ]
+    ],
+    [
+     3,
+     "কার মূল বেতন ৭২,৭৮৭ টাকা?",
+     "bn_0043.txt",
+     [
+      "bn_0105.txt",
+      "bn_0037.txt"
+     ]
+    ],
+    [
+     3,
+     "কার মূল বেতন ৯,৫১১ টাকা?",
+     "bn_0055.txt",
+     [
+      "bn_0058.txt",
+      "bn_0225.txt"
+     ]
+    ],
+    [
+     7,
+     "কার মূল বেতন ৭৬,৩৪২ টাকা?",
+     "bn_0061.txt",
+     [
+      "bn_0092.txt",
+      "bn_0262.txt"
+     ]
+    ],
+    [
+     8,
+     "কার মূল বেতন ১৬,৫২৫ টাকা?",
+     "bn_0079.txt",
+     [
+      "bn_0124.txt",
+      "bn_0051.txt"
+     ]
+    ],
+    [
+     3,
+     "কার মূল বেতন ৪২,০৫৮ টাকা?",
+     "bn_0085.txt",
+     [
+      "bn_0246.txt",
+      "bn_0237.txt"
+     ]
+    ],
+    [
+     10,
+     "কার মূল বেতন ৬৭,২৪৩ টাকা?",
+     "bn_0091.txt",
+     [
+      "bn_0144.txt",
+      "bn_0132.txt"
+     ]
+    ],
+    [
+     4,
+     "কার মূল বেতন ৬৭,২৩৮ টাকা?",
+     "bn_0103.txt",
+     [
+      "bn_0250.txt",
+      "bn_0288.txt"
+     ]
+    ],
+    [
+     7,
+     "কার মূল বেতন ৬৩,০৭৪ টাকা?",
+     "bn_0109.txt",
+     [
+      "bn_0259.txt",
+      "bn_0009.txt"
+     ]
+    ],
+    [
+     2,
+     "কার মূল বেতন ৮,৩৭৭ টাকা?",
+     "bn_0121.txt",
+     [
+      "bn_0225.txt",
+      "bn_0121.txt"
+     ]
+    ],
+    [
+     2,
+     "কার মূল বেতন ৩৫,৬৯৯ টাকা?",
+     "bn_0127.txt",
+     [
+      "bn_0259.txt",
+      "bn_0127.txt"
+     ]
+    ],
+    [
+     8,
+     "কার মূল বেতন ৯,৮৫৯ টাকা?",
+     "bn_0133.txt",
+     [
+      "bn_0288.txt",
+      "bn_0157.txt"
+     ]
+    ],
+    [
+     9,
+     "কার মূল বেতন ২৬,৯০৩ টাকা?",
+     "bn_0139.txt",
+     [
+      "bn_0166.txt",
+      "bn_0214.txt"
+     ]
+    ],
+    [
+     3,
+     "কার মূল বেতন ৫৫,২৯৬ টাকা?",
+     "bn_0145.txt",
+     [
+      "bn_0241.txt",
+      "bn_0216.txt"
+     ]
+    ],
+    [
+     8,
+     "কার মূল বেতন ৩৯,০৪৭ টাকা?",
+     "bn_0151.txt",
+     [
+      "bn_0110.txt",
+      "bn_0237.txt"
+     ]
+    ],
+    [
+     9,
+     "কার মূল বেতন ৬৭,৫৬৮ টাকা?",
+     "bn_0181.txt",
+     [
+      "bn_0243.txt",
+      "bn_0250.txt"
+     ]
+    ],
+    [
+     6,
+     "কার মূল বেতন ৩৪,৬৭৩ টাকা?",
+     "bn_0187.txt",
+     [
+      "bn_0272.txt",
+      "bn_0004.txt"
+     ]
+    ],
+    [
+     3,
+     "কার মূল বেতন ৫৬,৭৭৫ টাকা?",
+     "bn_0199.txt",
+     [
+      "bn_0038.txt",
+      "bn_0124.txt"
+     ]
+    ],
+    [
+     6,
+     "কার মূল বেতন ৭৫,৫৬৮ টাকা?",
+     "bn_0205.txt",
+     [
+      "bn_0029.txt",
+      "bn_0074.txt"
+     ]
+    ],
+    [
+     2,
+     "কার মূল বেতন ৩৮,৭১৯ টাকা?",
+     "bn_0211.txt",
+     [
+      "bn_0110.txt",
+      "bn_0211.txt"
+     ]
+    ],
+    [
+     7,
+     "কার মূল বেতন ৪৯,১৭১ টাকা?",
+     "bn_0223.txt",
+     [
+      "bn_0237.txt",
+      "bn_0272.txt"
+     ]
+    ],
+    [
+     3,
+     "কার মূল বেতন ২৬,২৩৩ টাকা?",
+     "bn_0229.txt",
+     [
+      "bn_0161.txt",
+      "bn_0115.txt"
+     ]
+    ],
+    [
+     2,
+     "কার মূল বেতন ৭১,০৩১ টাকা?",
+     "bn_0235.txt",
+     [
+      "bn_0105.txt",
+      "bn_0235.txt"
+     ]
+    ],
+    [
+     3,
+     "কার মূল বেতন ৩৬,৪৭৫ টাকা?",
+     "bn_0247.txt",
+     [
+      "bn_0115.txt",
+      "bn_0023.txt"
+     ]
+    ],
+    [
+     7,
+     "কার মূল বেতন ৩৯,৬৯৮ টাকা?",
+     "bn_0253.txt",
+     [
+      "bn_0110.txt",
+      "bn_0288.txt"
+     ]
+    ],
+    [
+     3,
+     "কার মূল বেতন ১৯,৪৮৫ টাকা?",
+     "bn_0265.txt",
+     [
+      "bn_0237.txt",
+      "bn_0272.txt"
+     ]
+    ],
+    [
+     99,
+     "কার মূল বেতন ২৭,৬২০ টাকা?",
+     "bn_0271.txt",
+     [
+      "bn_0105.txt",
+      "bn_0124.txt"
+     ]
+    ],
+    [
+     2,
+     "কার মূল বেতন ৫৫,০৯৭ টাকা?",
+     "bn_0289.txt",
+     [
+      "bn_0154.txt",
+      "bn_0289.txt"
+     ]
+    ],
+    [
+     7,
+     "কার মূল বেতন ৭৮,৫৩৪ টাকা?",
+     "bn_0295.txt",
+     [
+      "bn_0012.txt",
+      "bn_0249.txt"
+     ]
+    ]
+   ]
+  },
+  "Exact=1": {
+   "result": {
+    "all": {
+     "n": 476,
+     "first": 0.866,
+     "in5": 1.0
+    },
+    "bn, payslip, amount": {
+     "n": 50,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "bn, payslip, name": {
+     "n": 100,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "en, letter, name": {
+     "n": 76,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "en, payslip, amount": {
+     "n": 100,
+     "first": 1.0,
+     "in5": 1.0
+    },
+    "en, payslip, name": {
+     "n": 150,
+     "first": 0.573,
+     "in5": 1.0
+    }
+   },
+   "not_first": [
+    [
+     3,
+     "What is the net pay of Tanvir Talukder?",
+     "slip_0000.txt",
+     [
+      "bn_0063.txt",
+      "bn_0145.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tanvir Talukder get in March?",
+     "slip_0000.txt",
+     [
+      "bn_0063.txt",
+      "bn_0145.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Arif Bhuiyan?",
+     "slip_0024.txt",
+     [
+      "bn_0229.txt",
+      "bn_0067.txt"
+     ]
+    ],
+    [
+     3,
+     "What is the net pay of Rafiqul Miah?",
+     "slip_0032.txt",
+     [
+      "bn_0027.txt",
+      "bn_0089.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Rafiqul Miah get in March?",
+     "slip_0032.txt",
+     [
+      "bn_0027.txt",
+      "slip_0032.txt"
+     ]
+    ],
+    [
+     3,
+     "What is the net pay of Rubel Ahmed?",
+     "slip_0048.txt",
+     [
+      "bn_0123.txt",
+      "bn_0069.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Rubel Ahmed get in March?",
+     "slip_0048.txt",
+     [
+      "bn_0123.txt",
+      "slip_0048.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tanvir Biswas?",
+     "slip_0056.txt",
+     [
+      "bn_0061.txt",
+      "bn_0145.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Farhana Islam?",
+     "slip_0072.txt",
+     [
+      "bn_0177.txt",
+      "bn_0042.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Farhana Islam get in March?",
+     "slip_0072.txt",
+     [
+      "bn_0177.txt",
+      "bn_0042.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Nasrin Miah?",
+     "slip_0080.txt",
+     [
+      "bn_0036.txt",
+      "bn_0226.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Nasrin Miah get in March?",
+     "slip_0080.txt",
+     [
+      "bn_0036.txt",
+      "bn_0266.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Mizan Sarkar?",
+     "slip_0104.txt",
+     [
+      "bn_0088.txt",
+      "bn_0010.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Mizan Sarkar get in March?",
+     "slip_0104.txt",
+     [
+      "bn_0088.txt",
+      "bn_0099.txt"
+     ]
+    ],
+    [
+     3,
+     "What is the net pay of Rubel Mondal?",
+     "slip_0120.txt",
+     [
+      "bn_0153.txt",
+      "bn_0112.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Rubel Mondal get in March?",
+     "slip_0120.txt",
+     [
+      "bn_0153.txt",
+      "bn_0112.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Salma Khan?",
+     "slip_0128.txt",
+     [
+      "bn_0151.txt",
+      "bn_0296.txt"
+     ]
+    ],
+    [
+     3,
+     "How much did Salma Khan get in March?",
+     "slip_0128.txt",
+     [
+      "bn_0151.txt",
+      "bn_0296.txt"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Salma Chowdhury?",
+     "slip_0136.txt",
+     [
+      "bn_0014.txt",
+      "slip_0136.txt"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Babul Rahman?",
+     "slip_0144.txt",
+     [
+      "bn_0282.txt",
+      "slip_0144.txt"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Sumon Islam?",
+     "slip_0152.txt",
+     [
+      "bn_0198.txt",
+      "slip_0152.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Sumon Islam get in March?",
+     "slip_0152.txt",
+     [
+      "bn_0198.txt",
+      "bn_0200.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Nasrin Khatun?",
+     "slip_0168.txt",
+     [
+      "bn_0256.txt",
+      "bn_0226.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Nasrin Khatun get in March?",
+     "slip_0168.txt",
+     [
+      "bn_0256.txt",
+      "bn_0082.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Ahmed?",
+     "slip_0176.txt",
+     [
+      "bn_0293.txt",
+      "bn_0277.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tahmina Ahmed get in March?",
+     "slip_0176.txt",
+     [
+      "bn_0293.txt",
+      "bn_0277.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Nasrin Bhuiyan?",
+     "slip_0184.txt",
+     [
+      "bn_0226.txt",
+      "bn_0256.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Imran Khatun?",
+     "slip_0192.txt",
+     [
+      "bn_0239.txt",
+      "bn_0056.txt"
+     ]
+    ],
+    [
+     5,
+     "How much did Imran Khatun get in March?",
+     "slip_0192.txt",
+     [
+      "bn_0297.txt",
+      "bn_0087.txt"
+     ]
+    ],
+    [
+     2,
+     "What is the net pay of Parvin Miah?",
+     "slip_0208.txt",
+     [
+      "bn_0109.txt",
+      "slip_0208.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Parvin Miah get in March?",
+     "slip_0208.txt",
+     [
+      "bn_0109.txt",
+      "bn_0237.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Habib Sarkar?",
+     "slip_0216.txt",
+     [
+      "bn_0174.txt",
+      "bn_0284.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Habib Sarkar get in March?",
+     "slip_0216.txt",
+     [
+      "bn_0174.txt",
+      "bn_0041.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Hasan?",
+     "slip_0224.txt",
+     [
+      "bn_0031.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Tahmina Hasan get in March?",
+     "slip_0224.txt",
+     [
+      "bn_0031.txt",
+      "slip_0224.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Kamrul Sarkar?",
+     "slip_0232.txt",
+     [
+      "bn_0054.txt",
+      "bn_0258.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Kamrul Sarkar get in March?",
+     "slip_0232.txt",
+     [
+      "bn_0054.txt",
+      "bn_0057.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Imran Talukder?",
+     "slip_0240.txt",
+     [
+      "bn_0252.txt",
+      "bn_0210.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Kamrul Hossain?",
+     "slip_0248.txt",
+     [
+      "bn_0258.txt",
+      "bn_0183.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Kamrul Hossain get in March?",
+     "slip_0248.txt",
+     [
+      "bn_0108.txt",
+      "slip_0248.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Lutfor Sarkar get in March?",
+     "slip_0264.txt",
+     [
+      "letter_0064.md",
+      "slip_0264.txt"
+     ]
+    ],
+    [
+     3,
+     "How much did Arif Hossain get in March?",
+     "slip_0272.txt",
+     [
+      "bn_0102.txt",
+      "bn_0002.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Das?",
+     "slip_0280.txt",
+     [
+      "bn_0184.txt",
+      "bn_0016.txt"
+     ]
+    ],
+    [
+     4,
+     "Tahmina Das provident fund",
+     "slip_0280.txt",
+     [
+      "bn_0298.txt",
+      "bn_0016.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tahmina Das get in March?",
+     "slip_0280.txt",
+     [
+      "bn_0184.txt",
+      "bn_0138.txt"
+     ]
+    ],
+    [
+     5,
+     "How much did Nargis Talukder get in March?",
+     "slip_0288.txt",
+     [
+      "bn_0180.txt",
+      "bn_0234.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Rahman?",
+     "slip_0296.txt",
+     [
+      "bn_0206.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tahmina Rahman get in March?",
+     "slip_0296.txt",
+     [
+      "bn_0206.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Jahid Molla get in March?",
+     "slip_0312.txt",
+     [
+      "bn_0115.txt",
+      "slip_0312.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tanvir Hasan?",
+     "slip_0320.txt",
+     [
+      "bn_0005.txt",
+      "bn_0283.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tanvir Hasan get in March?",
+     "slip_0320.txt",
+     [
+      "bn_0005.txt",
+      "bn_0283.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Laila Miah?",
+     "slip_0336.txt",
+     [
+      "bn_0020.txt",
+      "bn_0255.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Habib Biswas?",
+     "slip_0344.txt",
+     [
+      "bn_0083.txt",
+      "bn_0284.txt"
+     ]
+    ],
+    [
+     3,
+     "How much did Habib Biswas get in March?",
+     "slip_0344.txt",
+     [
+      "bn_0083.txt",
+      "bn_0041.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Rafiqul Rahman?",
+     "slip_0352.txt",
+     [
+      "bn_0074.txt",
+      "bn_0027.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Rafiqul Rahman get in March?",
+     "slip_0352.txt",
+     [
+      "bn_0074.txt",
+      "bn_0027.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Karim Haque?",
+     "slip_0360.txt",
+     [
+      "bn_0004.txt",
+      "bn_0131.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Karim Haque get in March?",
+     "slip_0360.txt",
+     [
+      "bn_0004.txt",
+      "bn_0148.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Shirin Chowdhury?",
+     "slip_0368.txt",
+     [
+      "bn_0015.txt",
+      "bn_0130.txt"
+     ]
+    ],
+    [
+     2,
+     "How much did Shirin Chowdhury get in March?",
+     "slip_0368.txt",
+     [
+      "bn_0015.txt",
+      "slip_0368.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Tahmina Khan?",
+     "slip_0376.txt",
+     [
+      "bn_0158.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Tahmina Khan get in March?",
+     "slip_0376.txt",
+     [
+      "bn_0158.txt",
+      "bn_0184.txt"
+     ]
+    ],
+    [
+     4,
+     "What is the net pay of Rafiqul Biswas?",
+     "slip_0392.txt",
+     [
+      "bn_0171.txt",
+      "bn_0089.txt"
+     ]
+    ],
+    [
+     4,
+     "How much did Rafiqul Biswas get in March?",
+     "slip_0392.txt",
+     [
+      "bn_0171.txt",
+      "bn_0027.txt"
+     ]
+    ]
+   ]
+  }
+ }
+}

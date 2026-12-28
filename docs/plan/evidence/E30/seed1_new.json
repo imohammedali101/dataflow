@@ -1,0 +1,110 @@
+{
+ "label": "new",
+ "seed": 1,
+ "documents": 62,
+ "planted_found": {
+  "version": "4/4",
+  "references": "21/21",
+  "duplicate": "1/1",
+  "joins_table": "1/1",
+  "conflict": "3/3",
+  "translation (named as such)": "3/3"
+ },
+ "named_and_true": {
+  "changed_value": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  },
+  "conflicts_with": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  },
+  "duplicate": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "joins_table": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "references": {
+   "named": 30,
+   "true": 30,
+   "share": 1.0
+  },
+  "shares_codes": {
+   "named": 46,
+   "true": 46,
+   "share": 1.0
+  },
+  "similar": {
+   "named": 64,
+   "true": 61,
+   "share": 0.95
+  },
+  "translation_of": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  },
+  "version_of": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  }
+ },
+ "newer_right": "4/4",
+ "newer_wrong": 0,
+ "related_ms": {
+  "p50": 3.8,
+  "p95": 6.5
+ },
+ "wrong": [
+  [
+   "similar",
+   "survey Kushtia guard post.docx",
+   "safety walk Kushtia.docx",
+   {
+    "similarity": 0.752,
+    "words_in_common": [
+     "guard",
+     "post",
+     "has",
+     "was"
+    ]
+   }
+  ],
+  [
+   "similar",
+   "survey Pabna water tank.docx",
+   "safety walk Pabna.docx",
+   {
+    "similarity": 0.715,
+    "words_in_common": [
+     "sensor",
+     "tank",
+     "water",
+     "has"
+    ]
+   }
+  ],
+  [
+   "similar",
+   "survey Feni loading dock.docx",
+   "safety walk Feni.docx",
+   {
+    "similarity": 0.721,
+    "words_in_common": [
+     "অংশ",
+     "আছে",
+     "ওঠানো",
+     "কারখানা"
+    ]
+   }
+  ]
+ ]
+}

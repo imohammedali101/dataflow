@@ -1,0 +1,48 @@
+{
+ "fonts": [
+  "MuktiItalic.ttf",
+  "Mukti.ttf",
+  "LikhanNormal.ttf",
+  "NotoSerifBengali-Regular.ttf",
+  "NotoSansBengali-Regular.ttf"
+ ],
+ "workers": 2,
+ "results": {
+  "fast_ordered|bn|clean": {
+   "pages": 5,
+   "cer": 0.1224,
+   "codes_found": null,
+   "s_per_page": 4.74
+  },
+  "fast_ordered|bn|degraded": {
+   "pages": 5,
+   "cer": 0.0583,
+   "codes_found": null,
+   "s_per_page": 4.24
+  },
+  "fast_ordered|en|clean": {
+   "pages": 5,
+   "cer": 0.0029,
+   "codes_found": null,
+   "s_per_page": 4.14
+  },
+  "fast_ordered|en|degraded": {
+   "pages": 5,
+   "cer": 0.0072,
+   "codes_found": null,
+   "s_per_page": 3.49
+  },
+  "fast_ordered|mixed|clean": {
+   "pages": 5,
+   "cer": 0.0336,
+   "codes_found": "39/40",
+   "s_per_page": 3.46
+  },
+  "fast_ordered|mixed|degraded": {
+   "pages": 5,
+   "cer": 0.1118,
+   "codes_found": "32/40",
+   "s_per_page": 3.11
+  }
+ }
+}

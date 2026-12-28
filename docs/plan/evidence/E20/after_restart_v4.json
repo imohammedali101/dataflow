@@ -1,0 +1,153 @@
+{
+ "hours": 0.75,
+ "requests": 7045,
+ "errors": {},
+ "leaks": [],
+ "rights_changes": 125,
+ "batches": 1,
+ "restarts_or_kills": [],
+ "per_hour": [
+  {
+   "hour": 0,
+   "check_answer": {
+    "n": 569,
+    "mean": 5.2,
+    "p50": 4.8,
+    "p95": 8.3,
+    "p99": 13.2,
+    "max": 38
+   },
+   "connecting": {
+    "n": 400,
+    "mean": 141.0,
+    "p50": 160.7,
+    "p95": 301.7,
+    "p99": 493.5,
+    "max": 924
+   },
+   "contents of a collection": {
+    "n": 400,
+    "mean": 5.7,
+    "p50": 4.1,
+    "p95": 8.6,
+    "p99": 19.2,
+    "max": 225
+   },
+   "contents of a document": {
+    "n": 400,
+    "mean": 20.7,
+    "p50": 18.4,
+    "p95": 33.4,
+    "p99": 52.6,
+    "max": 114
+   },
+   "contents of the library": {
+    "n": 400,
+    "mean": 21.5,
+    "p50": 17.3,
+    "p95": 33.9,
+    "p99": 73.0,
+    "max": 347
+   },
+   "fetch": {
+    "n": 1153,
+    "mean": 3.5,
+    "p50": 3.1,
+    "p95": 5.3,
+    "p99": 9.7,
+    "max": 15
+   },
+   "related": {
+    "n": 527,
+    "mean": 20.7,
+    "p50": 18.1,
+    "p95": 33.1,
+    "p99": 57.0,
+    "max": 86
+   },
+   "search, AI translates": {
+    "n": 1392,
+    "mean": 41.5,
+    "p50": 36.2,
+    "p95": 74.1,
+    "p99": 121.8,
+    "max": 245
+   },
+   "search, translated here": {
+    "n": 1439,
+    "mean": 211.5,
+    "p50": 203.5,
+    "p95": 363.5,
+    "p99": 520.7,
+    "max": 1134
+   },
+   "table_query": {
+    "n": 40,
+    "mean": 59.2,
+    "p50": 55.6,
+    "p95": 89.3,
+    "p99": 111.8,
+    "max": 112
+   },
+   "total over all files": {
+    "n": 325,
+    "mean": 57.5,
+    "p50": 51.7,
+    "p95": 90.2,
+    "p99": 120.2,
+    "max": 381
+   },
+   "memory_mb": {
+    "gateway": [
+     55,
+     71,
+     90
+    ],
+    "brain": [
+     889,
+     891,
+     891
+    ],
+    "reader": [
+     46,
+     49,
+     117
+    ],
+    "importer": [
+     93,
+     94,
+     94
+    ],
+    "vectors": [
+     59,
+     64,
+     255
+    ]
+   }
+  }
+ ],
+ "gateway_memory_last_hour_against_three_hours_before": null,
+ "settled_s": 0.2,
+ "steps": [
+  [
+   "active",
+   3553
+  ]
+ ],
+ "check": "database ok, rights journal ok",
+ "reports": [
+  [
+   "repair_texts",
+   "{\"originals\": 595, \"texts\": 593, \"repaired\": 0, \"at\": 1798275375793}"
+  ],
+  [
+   "repair_vectors",
+   "{\"checked\": 826, \"repaired\": 0, \"at\": 1798277460939}"
+  ],
+  [
+   "self_test",
+   "{\"asked\":20,\"at\":1798275517850,\"found\":20}"
+  ]
+ ],
+ "documents": 13639
+}

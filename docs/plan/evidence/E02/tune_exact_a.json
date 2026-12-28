@@ -1,0 +1,9542 @@
+[
+ {
+  "weights": {
+   "Words": 0.3,
+   "Cover": 0.25,
+   "Rank": 1,
+   "Pool": 40,
+   "Both": true,
+   "Exact": 0.0,
+   "Names": 0.0
+  },
+  "by_type": {
+   "all": {
+    "n": 216,
+    "first": 0.81,
+    "in5": 0.926,
+    "in10": 0.949,
+    "mrr": 0.855
+   },
+   "cross_language/bn>en": {
+    "n": 20,
+    "first": 0.75,
+    "in5": 0.95,
+    "in10": 0.95,
+    "mrr": 0.812
+   },
+   "cross_language/en>bn": {
+    "n": 8,
+    "first": 0.875,
+    "in5": 0.875,
+    "in10": 0.875,
+    "mrr": 0.875
+   },
+   "exact_id/bn": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 0.9,
+    "in10": 0.9,
+    "mrr": 0.9
+   },
+   "exact_id/en": {
+    "n": 20,
+    "first": 0.95,
+    "in5": 0.95,
+    "in10": 0.95,
+    "mrr": 0.95
+   },
+   "new_wording/bn>en": {
+    "n": 20,
+    "first": 0.7,
+    "in5": 0.85,
+    "in10": 0.9,
+    "mrr": 0.757
+   },
+   "new_wording/en": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.942
+   },
+   "new_wording/en>bn": {
+    "n": 8,
+    "first": 0.125,
+    "in5": 0.75,
+    "in10": 0.875,
+    "mrr": 0.318
+   },
+   "paraphrase/en": {
+    "n": 20,
+    "first": 0.45,
+    "in5": 0.75,
+    "in10": 0.85,
+    "mrr": 0.585
+   },
+   "semantic/bn": {
+    "n": 20,
+    "first": 0.85,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.904
+   },
+   "semantic/en": {
+    "n": 20,
+    "first": 0.95,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.975
+   },
+   "semantic/mix": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 0.95,
+    "in10": 1.0,
+    "mrr": 0.932
+   },
+   "table/en": {
+    "n": 20,
+    "first": 1.0,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failed": [
+   [
+    "EQ-1255 এর দৈনিক উৎপাদন কত?",
+    "record_EQ-1255.pdf",
+    [
+     [
+      "record_EQ-1255_v2.pdf|record_EQ-1255.pdf",
+      "ফর্কলিফট নথি EQ-1255 v2\nরংপুর কেন্দ্রের ফর্কলিফট EQ-1255 এর দৈনিক উৎপা"
+     ],
+     [
+      "record_EQ-1904.pptx",
+      "বয়লার নথি EQ-1904\nসিলেট কেন্দ্রের বয়লার EQ-1904 এর দৈনিক উৎপাদন ৬,৭১"
+     ],
+     [
+      "record_EQ-1309.pptx",
+      "ফর্কলিফট নথি EQ-1309\nবগুড়া কেন্দ্রের ফর্কলিফট EQ-1309 এর দৈনিক উৎপাদন"
+     ]
+    ]
+   ],
+   [
+    "EQ-1846 এর চলার সময়সীমা কত?",
+    "record_EQ-1846.pdf",
+    [
+     [
+      "record_EQ-1846_v2.pdf|record_EQ-1846.pdf",
+      "ফর্কলিফট নথি EQ-1846 v2\nদিনাজপুর কেন্দ্রের ফর্কলিফট EQ-1846 এর চলার সম"
+     ],
+     [
+      "record_EQ-1316.pptx",
+      "পানির পাম্প নথি EQ-1316\nযশোর কেন্দ্রের পানির পাম্প EQ-1316 এর চলার সময"
+     ],
+     [
+      "record_EQ-1223.pptx",
+      "Boiler record EQ-1223 (2)\nThe supervisor signs the log each evening be"
+     ]
+    ]
+   ],
+   [
+    "running hours limit of EQ-1038",
+    "record_EQ-1038.docx",
+    [
+     [
+      "record_EQ-1038_v2.docx|record_EQ-1038.docx",
+      "Weighbridge record EQ-1038 v2\nThe weighbridge EQ-1038 at the Sylhet si"
+     ],
+     [
+      "record_EQ-1116.pptx",
+      "Boiler record EQ-1116 (3)\nSee also document EQ-1038 for the related un"
+     ],
+     [
+      "register_EQ-1831.csv",
+      "EQ-1831-01 | Jashore | cold storage | 1038 | 35\nEQ-1831-02 | Bogura | "
+     ]
+    ]
+   ],
+   [
+    "বরিশাল site এর forklift এর annual maintenance budget কত?",
+    "record_EQ-1103.pdf",
+    [
+     [
+      "record_EQ-1103_v2.pdf|record_EQ-1103.pdf",
+      "Forklift record EQ-1103 v2\nThe forklift EQ-1103 at the Barishal site h"
+     ],
+     [
+      "record_EQ-1186.pdf",
+      "Forklift record EQ-1186\nThe forklift EQ-1186 at the Sylhet site has an"
+     ],
+     [
+      "record_EQ-1578.pdf",
+      "ফর্কলিফট নথি EQ-1578\nবগুড়া কেন্দ্রের ফর্কলিফট EQ-1578 এর বার্ষিক রক্ষ"
+     ]
+    ]
+   ],
+   [
+    "মোংলা এর হিমাগার এর চলার সময়সীমা কত?",
+    "record_EQ-1919.pdf",
+    [
+     [
+      "record_EQ-1208.pdf",
+      "হিমাগার নথি EQ-1208\nযশোর কেন্দ্রের হিমাগার EQ-1208 এর চলার সময়সীমা ১,"
+     ],
+     [
+      "record_EQ-1732.json",
+      "হিমাগার নথি EQ-1732\nরংপুর কেন্দ্রের হিমাগার EQ-1732 এর চলার সময়সীমা ৬"
+     ],
+     [
+      "record_EQ-1939.pdf|record_EQ-1909.pdf",
+      "বয়লার নথি EQ-1939\nমোংলা কেন্দ্রের বয়লার EQ-1939 এর চলার সময়সীমা ৮১১"
+     ]
+    ]
+   ],
+   [
+    "How much is the daily output for the Jashore cold storage?",
+    "record_EQ-1657.pdf",
+    [
+     [
+      "record_EQ-1319.json",
+      "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the Jashore si"
+     ],
+     [
+      "record_EQ-1705.pdf",
+      "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the Jashore si"
+     ],
+     [
+      "record_EQ-1035.pptx",
+      "Cold Storage record EQ-1035\nThe cold storage EQ-1035 at the Jashore si"
+     ]
+    ]
+   ],
+   [
+    "মোংলার হিমাগার কত টাকার বিমা করা আছে?",
+    "record_EQ-1594.json",
+    [
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1665.pdf",
+      "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1412.pdf",
+      "Weighbridge record EQ-1412\nThe weighbridge EQ-1412 at the Mongla site "
+     ]
+    ]
+   ],
+   [
+    "যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "record_EQ-1597.json",
+    [
+     [
+      "record_EQ-1399.pdf",
+      "পানির পাম্প নথি চ0-1399\nযশোর কেন্দ্রের পানির পাম্প EQ-1399 এর চলার সময"
+     ],
+     [
+      "record_EQ-1082.docx",
+      "পানির পাম্প নথি EQ-1082\nযশোর কেন্দ্রের পানির পাম্প EQ-1082 এর চলার সময"
+     ],
+     [
+      "record_EQ-1316.pptx",
+      "পানির পাম্প নথি EQ-1316\nযশোর কেন্দ্রের পানির পাম্প EQ-1316 এর চলার সময"
+     ]
+    ]
+   ],
+   [
+    "সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "record_EQ-1504.pdf",
+    [
+     [
+      "record_EQ-1223.pptx",
+      "Boiler record EQ-1223\nThe boiler EQ-1223 at the Sylhet site has a runn"
+     ],
+     [
+      "record_EQ-1868.pdf",
+      "Generator record EQ-1868\nThe generator EQ-1868 at the Sylhet site has "
+     ],
+     [
+      "record_EQ-1424.docx",
+      "Weighbridge record EQ-1424\nThe weighbridge EQ-1424 at the Sylhet site "
+     ]
+    ]
+   ],
+   [
+    "In one day, how much does the boiler in Mongla deliver?",
+    "record_EQ-1855.md",
+    [
+     [
+      "record_EQ-1714.pptx",
+      "Boiler record EQ-1714\nThe boiler EQ-1714 at the Mongla site has an ann"
+     ],
+     [
+      "record_EQ-1447.pdf",
+      "Boiler record EQ-1447\nThe boiler EQ-1447 at the Mongla site has an ann"
+     ],
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ]
+    ]
+   ],
+   [
+    "After how many hours of operation must the cold storage at Jashore stop?",
+    "record_EQ-1208.pdf",
+    [
+     [
+      "record_EQ-1705.pdf",
+      "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the Jashore si"
+     ],
+     [
+      "record_EQ-1319.json",
+      "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the Jashore si"
+     ],
+     [
+      "record_EQ-1505.docx",
+      "Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the Jashore si"
+     ]
+    ]
+   ],
+   [
+    "What is the production per day of the refrigerated warehouse in Bogura?",
+    "record_EQ-1844.pdf",
+    [
+     [
+      "record_EQ-1137.pdf",
+      "Generator record EQ-1137\nThe generator EQ-1137 at the Bogura site has "
+     ],
+     [
+      "record_EQ-1141.pptx",
+      "Cold Storage record EQ-1141\nThe cold storage EQ-1141 at the Bogura sit"
+     ],
+     [
+      "record_EQ-1408.pdf",
+      "Generator record EQ-1408\nThe generator EQ-1408 at the Bogura site has "
+     ]
+    ]
+   ],
+   [
+    "What is the yearly upkeep money of the backup power unit in Cumilla?",
+    "record_EQ-1836.docx",
+    [
+     [
+      "record_EQ-1161.pdf",
+      "Forklift record EQ-1161\nThe forklift EQ-1161 at the Cumilla site has a"
+     ],
+     [
+      "record_EQ-1954.pptx",
+      "Forklift record EQ-1954\nThe forklift EQ-1954 at the Cumilla site has a"
+     ],
+     [
+      "record_EQ-1174.pdf",
+      "Forklift record EQ-1174\nThe forklift EQ-1174 at the Cumilla site has a"
+     ]
+    ]
+   ],
+   [
+    "What is the production per day of the machine that moves water in Jashore?",
+    "record_EQ-1597.json",
+    [
+     [
+      "record_EQ-1761.docx",
+      "Generator record EQ-1761\nThe generator EQ-1761 at the Jashore site has"
+     ],
+     [
+      "record_EQ-1934.pdf",
+      "Water Pump record EQ-1934\nThe water pump EQ-1934 at the Jashore site h"
+     ],
+     [
+      "record_EQ-1398.docx",
+      "Water Pump record EQ-1398\nThe water pump EQ-1398 at the Jashore site h"
+     ]
+    ]
+   ],
+   [
+    "What is the amount covered by insurance of the refrigerated warehouse in Mongla?",
+    "record_EQ-1594.json",
+    [
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1665.pdf",
+      "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1259.pdf",
+      "Boiler record EQ-1259\nThe boiler EQ-1259 at the Mongla site has an ins"
+     ]
+    ]
+   ],
+   [
+    "What is the yearly upkeep money of the pallet lifting truck in Rangpur?",
+    "record_EQ-1009.json",
+    [
+     [
+      "record_EQ-1872.pdf",
+      "জেনারেটর নথি চ0-1872\nরংপুর কেন্দ্রের জেনারেটর EQ-1872 এর বার্ষিক রক্ষণ"
+     ],
+     [
+      "record_EQ-1730.docx",
+      "বয়লার নথি EQ-1730\nরংপুর কেন্দ্রের বয়লার EQ-1730 এর বার্ষিক রক্ষণাবেক"
+     ],
+     [
+      "record_EQ-1102.html",
+      "Forklift record EQ-1102\nThe forklift EQ-1102 at the Rangpur site has a"
+     ]
+    ]
+   ]
+  ],
+  "none": [
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1317 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1951 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1672 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1600 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1086 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1767 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1811 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1611 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1302 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1101 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1692 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1255 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1438 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1262 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1949 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1710 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1440 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1198 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1846 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1931 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1604",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1720",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1869",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1742",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1188",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1016",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1152",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1041",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1876",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "annual maintenance budget of EQ-1420",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1212",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1390",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1038",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1476",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1343",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1171",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1897",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1104",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1240",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "annual maintenance budget of EQ-1284",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6193215285680324,
+    null,
+    "যশোর এর পানির পাম্প এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6193215285680324,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6430397021058348,
+    null,
+    "দিনাজপুর এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6430397021058348,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7396075160328506,
+    null,
+    "সিলেট এর কনভেয়র বেল্ট এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7396075160328506,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6105704788739517,
+    null,
+    "যশোর এর হিমাগার এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6105704788739517,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6168604474931962,
+    null,
+    "সিলেট এর বয়লার এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6168604474931962,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6685127414114844,
+    null,
+    "রংপুর এর ফর্কলিফট এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6685127414114844,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7660069481050104,
+    null,
+    "দিনাজপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7660069481050104,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.554281454156651,
+    null,
+    "বরিশাল এর পানির পাম্প এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.554281454156651,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.54413676542363,
+    null,
+    "যশোর এর জেনারেটর এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.54413676542363,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6155049271757805,
+    null,
+    "বরিশাল এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6155049271757805,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.5939832862389288,
+    null,
+    "যশোর এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.5939832862389288,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7020407144668928,
+    null,
+    "কুমিল্লা এর ওজন সেতু এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7020407144668928,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7564392042080856,
+    null,
+    "দিনাজপুর এর কনভেয়র বেল্ট এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7564392042080856,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7363015616900166,
+    null,
+    "দিনাজপুর এর জেনারেটর এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7363015616900166,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7169804151470169,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7169804151470169,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.613045423889857,
+    null,
+    "বরিশাল এর ওজন সেতু এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.613045423889857,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6040156458492756,
+    null,
+    "বরিশাল এর বয়লার এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6040156458492756,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6424544030224216,
+    null,
+    "বগুড়া এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6424544030224216,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7036994376946059,
+    null,
+    "দিনাজপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7036994376946059,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6434804933612038,
+    null,
+    "যশোর এর ওজন সেতু এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6434804933612038,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7204619910997522,
+    null,
+    "How much is the annual maintenance budget for the Rangpur water pump?",
+    "semantic",
+    false,
+    0.7204619910997522,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7748979599032676,
+    null,
+    "How much is the annual maintenance budget for the Dinajpur cold storage?",
+    "semantic",
+    false,
+    0.7748979599032676,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7517806623822277,
+    null,
+    "How much is the annual maintenance budget for the Jashore boiler?",
+    "semantic",
+    false,
+    0.7517806623822277,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7538526924078637,
+    null,
+    "How much is the daily output for the Cumilla generator?",
+    "semantic",
+    false,
+    0.7538526924078637,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7042051364563524,
+    null,
+    "How much is the running hours limit for the Sylhet forklift?",
+    "semantic",
+    false,
+    0.7042051364563524,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.767701657654,
+    null,
+    "How much is the annual maintenance budget for the Bogura forklift?",
+    "semantic",
+    false,
+    0.767701657654,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7374001846386782,
+    null,
+    "How much is the running hours limit for the Dinajpur boiler?",
+    "semantic",
+    false,
+    0.7374001846386782,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7383749662086434,
+    null,
+    "How much is the insured value for the Dinajpur forklift?",
+    "semantic",
+    false,
+    0.7383749662086434,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.777839169876277,
+    null,
+    "How much is the daily output for the Dinajpur conveyor belt?",
+    "semantic",
+    false,
+    0.777839169876277,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6764514298999352,
+    null,
+    "How much is the running hours limit for the Rangpur generator?",
+    "semantic",
+    false,
+    0.6764514298999352,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6951237482312472,
+    null,
+    "How much is the annual maintenance budget for the Cumilla generator?",
+    "semantic",
+    false,
+    0.6951237482312472,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7015191231698417,
+    null,
+    "How much is the daily output for the Barishal boiler?",
+    "semantic",
+    false,
+    0.7015191231698417,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6924487822552465,
+    null,
+    "How much is the insured value for the Rangpur solar panel?",
+    "semantic",
+    false,
+    0.6924487822552465,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6765447674106139,
+    null,
+    "How much is the daily output for the Sylhet generator?",
+    "semantic",
+    false,
+    0.6765447674106139,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7825227080950824,
+    null,
+    "How much is the annual maintenance budget for the Jashore solar panel?",
+    "semantic",
+    false,
+    0.7825227080950824,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7298755161953582,
+    null,
+    "How much is the annual maintenance budget for the Barishal generator?",
+    "semantic",
+    false,
+    0.7298755161953582,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7451575149066144,
+    null,
+    "How much is the annual maintenance budget for the Sylhet generator?",
+    "semantic",
+    false,
+    0.7451575149066144,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7655489821917241,
+    null,
+    "How much is the running hours limit for the Mongla cold storage?",
+    "semantic",
+    false,
+    0.7655489821917241,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7793889116784453,
+    null,
+    "How much is the insured value for the Bogura conveyor belt?",
+    "semantic",
+    false,
+    0.7793889116784453,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7251672575452439,
+    null,
+    "How much is the daily output for the Bogura conveyor belt?",
+    "semantic",
+    false,
+    0.7251672575452439,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6907998869430483,
+    null,
+    "বগুড়া site এর boiler এর insured value কত?",
+    "semantic",
+    false,
+    0.6907998869430483,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6932865450046255,
+    null,
+    "মোংলা site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.6932865450046255,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7137769394189986,
+    null,
+    "মোংলা site এর conveyor belt এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7137769394189986,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7050367251330382,
+    null,
+    "সিলেট site এর boiler এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7050367251330382,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6992856746638549,
+    null,
+    "দিনাজপুর site এর cold storage এর daily output কত?",
+    "semantic",
+    false,
+    0.6992856746638549,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7022167905992053,
+    null,
+    "সিলেট site এর cold storage এর insured value কত?",
+    "semantic",
+    false,
+    0.7022167905992053,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7390669242562834,
+    null,
+    "সিলেট site এর forklift এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7390669242562834,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7252996112621267,
+    null,
+    "বগুড়া site এর solar panel এর daily output কত?",
+    "semantic",
+    false,
+    0.7252996112621267,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6908764790434695,
+    null,
+    "মোংলা site এর conveyor belt এর running hours limit কত?",
+    "semantic",
+    false,
+    0.6908764790434695,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6585285538350464,
+    null,
+    "বরিশাল site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.6585285538350464,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.684588011611693,
+    null,
+    "দিনাজপুর site এর conveyor belt এর insured value কত?",
+    "semantic",
+    false,
+    0.684588011611693,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7534551169760472,
+    null,
+    "রংপুর site এর weighbridge এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7534551169760472,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7484948113119848,
+    null,
+    "যশোর site এর generator এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7484948113119848,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7036734034273541,
+    null,
+    "দিনাজপুর site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.7036734034273541,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6814848384186142,
+    null,
+    "বরিশাল site এর forklift এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.6814848384186142,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.724203206886103,
+    null,
+    "সিলেট site এর water pump এর running hours limit কত?",
+    "semantic",
+    false,
+    0.724203206886103,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6974731862342327,
+    null,
+    "রংপুর site এর conveyor belt এর insured value কত?",
+    "semantic",
+    false,
+    0.6974731862342327,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6510449154373518,
+    null,
+    "কুমিল্লা site এর conveyor belt এর daily output কত?",
+    "semantic",
+    false,
+    0.6510449154373518,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6971719261706536,
+    null,
+    "সিলেট site এর forklift এর insured value কত?",
+    "semantic",
+    false,
+    0.6971719261706536,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7223790495617929,
+    null,
+    "রংপুর site এর weighbridge এর daily output কত?",
+    "semantic",
+    false,
+    0.7223790495617929,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1605-06?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1207-03?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1624-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1297-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1193-07?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1539-08?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1025-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1347-02?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1050-08?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1128-12?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the annual maintenance budget for asset EQ-1150-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1634-12?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1158-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1062-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1119-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1592-02?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1048-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1146-06?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1427-03?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the annual maintenance budget for asset EQ-1029-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6945162485935429,
+    null,
+    "রংপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.6945162485935429,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6932904765114214,
+    null,
+    "কুমিল্লা এর বয়লার এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.6932904765114214,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6904713259525306,
+    null,
+    "বগুড়া এর বয়লার এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6904713259525306,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5381805264177244,
+    null,
+    "মোংলা এর হিমাগার এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.5381805264177244,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7445661814243454,
+    null,
+    "দিনাজপুর এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7445661814243454,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6926354263159209,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6926354263159209,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7609482683595596,
+    null,
+    "দিনাজপুর এর কনভেয়র বেল্ট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.7609482683595596,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7544615807299105,
+    null,
+    "রংপুর এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7544615807299105,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6146911769429879,
+    null,
+    "মোংলা এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6146911769429879,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6841068882753001,
+    null,
+    "বরিশাল এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.6841068882753001,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7021376259397086,
+    null,
+    "রংপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7021376259397086,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7035681860003167,
+    null,
+    "কুমিল্লা এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7035681860003167,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6368230837192533,
+    null,
+    "সিলেট এর ওজন সেতু এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.6368230837192533,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5889892775766086,
+    null,
+    "যশোর এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.5889892775766086,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7836685211556026,
+    null,
+    "মোংলা এর ফর্কলিফট এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7836685211556026,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6926592808064079,
+    null,
+    "রংপুর এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6926592808064079,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7115479423445662,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7115479423445662,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6072160764127468,
+    null,
+    "যশোর এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6072160764127468,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6087513355169175,
+    null,
+    "রংপুর এর জেনারেটর এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6087513355169175,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7894512936848214,
+    null,
+    "দিনাজপুর এর বয়লার এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7894512936848214,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6552589677780473,
+    null,
+    "How much is the daily output for the Dinajpur water pump?",
+    "cross_language",
+    false,
+    0.6552589677780473,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6701006893111794,
+    null,
+    "How much is the daily output for the Jashore cold storage?",
+    "cross_language",
+    false,
+    0.6701006893111794,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7217913838883959,
+    null,
+    "How much is the insured value for the Bogura water pump?",
+    "cross_language",
+    false,
+    0.7217913838883959,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7353849347495942,
+    null,
+    "How much is the insured value for the Dinajpur solar panel?",
+    "cross_language",
+    false,
+    0.7353849347495942,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7310134754971381,
+    null,
+    "How much is the annual maintenance budget for the Bogura generator?",
+    "cross_language",
+    false,
+    0.7310134754971381,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.741963280760615,
+    null,
+    "How much is the annual maintenance budget for the Barishal water pump?",
+    "cross_language",
+    false,
+    0.741963280760615,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7797892851719156,
+    null,
+    "How much is the insured value for the Mongla solar panel?",
+    "cross_language",
+    false,
+    0.7797892851719156,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6579365578669031,
+    null,
+    "How much is the running hours limit for the Mongla boiler?",
+    "cross_language",
+    false,
+    0.6579365578669031,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6373538307353419,
+    null,
+    "সিলেটর ফর্কলিফট সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6373538307353419,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6029528689157749,
+    null,
+    "রংপুরর ফর্কলিফট ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6029528689157749,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6156700701885404,
+    null,
+    "কুমিল্লার ওজন সেতু ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6156700701885404,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7479073647243585,
+    null,
+    "দিনাজপুরর বয়লার কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.7479073647243585,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6607327184641364,
+    null,
+    "বগুড়ার পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6607327184641364,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.596282829965451,
+    null,
+    "কুমিল্লার বয়লার ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.596282829965451,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7263710357592418,
+    null,
+    "মোংলার ফর্কলিফট কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.7263710357592418,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6029329966131184,
+    null,
+    "মোংলার হিমাগার কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.6029329966131184,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.738723718887592,
+    null,
+    "দিনাজপুরর ফর্কলিফট কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.738723718887592,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6766721500877432,
+    null,
+    "যশোরর সৌর প্যানেল সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6766721500877432,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6986579230409176,
+    null,
+    "রংপুরর বয়লার দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6986579230409176,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5877463172017325,
+    null,
+    "যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.5877463172017325,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.48771697711386536,
+    null,
+    "বরিশালর হিমাগার দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.48771697711386536,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6266789971390287,
+    null,
+    "দিনাজপুরর ওজন সেতু সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6266789971390287,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5568701049403011,
+    null,
+    "যশোরর জেনারেটর দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.5568701049403011,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6823407513275466,
+    null,
+    "দিনাজপুরর হিমাগার ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6823407513275466,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6091997470425918,
+    null,
+    "বরিশালর জেনারেটর ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6091997470425918,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6030027566366667,
+    null,
+    "সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6030027566366667,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6331383427668014,
+    null,
+    "বগুড়ার জেনারেটর দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6331383427668014,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6944839873138572,
+    null,
+    "কুমিল্লার পানির পাম্প কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.6944839873138572,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.724204817370148,
+    null,
+    "After how many hours of operation must the solar panel at Bogura stop?",
+    "new_wording",
+    false,
+    0.724204817370148,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.673873530024771,
+    null,
+    "If the cold storage at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.673873530024771,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7060977806400203,
+    null,
+    "In one day, how much does the cold storage in Barishal deliver?",
+    "new_wording",
+    false,
+    0.7060977806400203,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6280337804173743,
+    null,
+    "How much money is set aside every year to keep the water pump at Rangpur in working order?",
+    "new_wording",
+    false,
+    0.6280337804173743,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6668416256278221,
+    null,
+    "How much money is set aside every year to keep the conveyor belt at Dinajpur in working order?",
+    "new_wording",
+    false,
+    0.6668416256278221,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.706830330127033,
+    null,
+    "In one day, how much does the generator in Bogura deliver?",
+    "new_wording",
+    false,
+    0.706830330127033,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6647021060585084,
+    null,
+    "How much money is set aside every year to keep the weighbridge at Sylhet in working order?",
+    "new_wording",
+    false,
+    0.6647021060585084,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6728238085582232,
+    null,
+    "In one day, how much does the generator in Rangpur deliver?",
+    "new_wording",
+    false,
+    0.6728238085582232,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6585612327057536,
+    null,
+    "After how many hours of operation must the generator at Rangpur stop?",
+    "new_wording",
+    false,
+    0.6585612327057536,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7013476420398319,
+    null,
+    "After how many hours of operation must the solar panel at Jashore stop?",
+    "new_wording",
+    false,
+    0.7013476420398319,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5960023986458094,
+    null,
+    "If the weighbridge at Sylhet were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.5960023986458094,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6972020088205398,
+    null,
+    "After how many hours of operation must the weighbridge at Cumilla stop?",
+    "new_wording",
+    false,
+    0.6972020088205398,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6489652625325791,
+    null,
+    "After how many hours of operation must the cold storage at Sylhet stop?",
+    "new_wording",
+    false,
+    0.6489652625325791,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6739392520752175,
+    null,
+    "If the forklift at Dinajpur were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6739392520752175,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.708868565739562,
+    null,
+    "If the forklift at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.708868565739562,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5841395176097807,
+    null,
+    "If the water pump at Dinajpur were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.5841395176097807,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6932990500082632,
+    null,
+    "After how many hours of operation must the weighbridge at Dinajpur stop?",
+    "new_wording",
+    false,
+    0.6932990500082632,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.611792099522329,
+    null,
+    "In one day, how much does the water pump in Rangpur deliver?",
+    "new_wording",
+    false,
+    0.611792099522329,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7141473658419693,
+    null,
+    "How much money is set aside every year to keep the weighbridge at Cumilla in working order?",
+    "new_wording",
+    false,
+    0.7141473658419693,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6440412935215012,
+    null,
+    "In one day, how much does the generator in Jashore deliver?",
+    "new_wording",
+    false,
+    0.6440412935215012,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6252467541511627,
+    null,
+    "How much money is set aside every year to keep the generator at Bogura in working order?",
+    "new_wording",
+    false,
+    0.6252467541511627,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6631664583139629,
+    null,
+    "If the water pump at Bogura were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6631664583139629,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6440118869528053,
+    null,
+    "If the solar panel at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6440118869528053,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.58389511472599,
+    null,
+    "If the conveyor belt at Barishal were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.58389511472599,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6616981756398578,
+    null,
+    "In one day, how much does the boiler in Mongla deliver?",
+    "new_wording",
+    false,
+    0.6616981756398578,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6819894625621855,
+    null,
+    "After how many hours of operation must the cold storage at Jashore stop?",
+    "new_wording",
+    false,
+    0.6819894625621855,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6730487666003595,
+    null,
+    "How much money is set aside every year to keep the water pump at Barishal in working order?",
+    "new_wording",
+    false,
+    0.6730487666003595,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6583447838097904,
+    null,
+    "In one day, how much does the water pump in Sylhet deliver?",
+    "new_wording",
+    false,
+    0.6583447838097904,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.5208749944726603,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Bogura?",
+    "paraphrase",
+    false,
+    0.5208749944726603,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.49953473438705553,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Cumilla?",
+    "paraphrase",
+    false,
+    0.49953473438705553,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5642799040467835,
+    null,
+    "What is the longest time it may operate of the sunlight electricity panel in Mongla?",
+    "paraphrase",
+    false,
+    0.5642799040467835,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5500473036039575,
+    null,
+    "What is the production per day of the refrigerated warehouse in Bogura?",
+    "paraphrase",
+    false,
+    0.5500473036039575,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5213529324383868,
+    null,
+    "What is the yearly upkeep money of the backup power unit in Cumilla?",
+    "paraphrase",
+    false,
+    0.5213529324383868,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5727263346856958,
+    null,
+    "What is the production per day of the steam-making unit in Bogura?",
+    "paraphrase",
+    false,
+    0.5727263346856958,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.47977056181993,
+    null,
+    "What is the yearly upkeep money of the truck weighing scale in Sylhet?",
+    "paraphrase",
+    false,
+    0.47977056181993,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5954146286534764,
+    null,
+    "What is the production per day of the backup power unit in Bogura?",
+    "paraphrase",
+    false,
+    0.5954146286534764,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5860424729513296,
+    null,
+    "What is the amount covered by insurance of the steam-making unit in Dinajpur?",
+    "paraphrase",
+    false,
+    0.5860424729513296,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6188042683760979,
+    null,
+    "What is the amount covered by insurance of the sunlight electricity panel in Rangpur?",
+    "paraphrase",
+    false,
+    0.6188042683760979,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.4431061275983904,
+    null,
+    "What is the longest time it may operate of the backup power unit in Rangpur?",
+    "paraphrase",
+    false,
+    0.4431061275983904,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5710489537838273,
+    null,
+    "What is the amount covered by insurance of the pallet lifting truck in Dinajpur?",
+    "paraphrase",
+    false,
+    0.5710489537838273,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5195483687785343,
+    null,
+    "What is the production per day of the machine that moves water in Jashore?",
+    "paraphrase",
+    false,
+    0.5195483687785343,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.4854598869273247,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Dinajpur?",
+    "paraphrase",
+    false,
+    0.4854598869273247,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6294292856600168,
+    null,
+    "What is the longest time it may operate of the sunlight electricity panel in Bogura?",
+    "paraphrase",
+    false,
+    0.6294292856600168,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.45671451253084894,
+    null,
+    "What is the longest time it may operate of the pallet lifting truck in Sylhet?",
+    "paraphrase",
+    false,
+    0.45671451253084894,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5966972767608564,
+    null,
+    "What is the amount covered by insurance of the refrigerated warehouse in Mongla?",
+    "paraphrase",
+    false,
+    0.5966972767608564,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5025572363453683,
+    null,
+    "What is the yearly upkeep money of the pallet lifting truck in Rangpur?",
+    "paraphrase",
+    false,
+    0.5025572363453683,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6087828618951437,
+    null,
+    "What is the amount covered by insurance of the machine that moves water in Cumilla?",
+    "paraphrase",
+    false,
+    0.6087828618951437,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.538027621544036,
+    null,
+    "What is the production per day of the machine that moves water in Rangpur?",
+    "paraphrase",
+    false,
+    0.538027621544036,
+    null,
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6623872253156896,
+    null,
+    "What is the annual maintenance budget of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.6623872253156896,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6432486099815334,
+    null,
+    "What is the annual maintenance budget of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.6432486099815334,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5966625546360761,
+    null,
+    "What is the daily output of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.5966625546360761,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5293873428740322,
+    null,
+    "What is the daily output of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.5293873428740322,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.650795827727665,
+    null,
+    "What is the insured value of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.650795827727665,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6337451880584074,
+    null,
+    "What is the insured value of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.6337451880584074,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6120537514433428,
+    null,
+    "What is the running hours limit of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.6120537514433428,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5856882765961207,
+    null,
+    "What is the running hours limit of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.5856882765961207,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.17637010724018534,
+    null,
+    "Who won the football world cup in 1998?",
+    "no_answer",
+    false,
+    0.17637010724018534,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.6046868918497195,
+    null,
+    "asset EQ-9999999",
+    "no_answer",
+    false,
+    0.6046868918497195,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.1588700942463049,
+    null,
+    "What is the capital of Peru?",
+    "no_answer",
+    false,
+    0.1588700942463049,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.3842568234142601,
+    null,
+    "বিরিয়ানি রান্নার নিয়ম কী?",
+    "no_answer",
+    false,
+    0.3842568234142601,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.29378226367454446,
+    null,
+    "Which vitamins are in an orange?",
+    "no_answer",
+    false,
+    0.29378226367454446,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.23070805283819637,
+    null,
+    "Explain the theory of relativity",
+    "no_answer",
+    false,
+    0.23070805283819637,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.37682345026964587,
+    null,
+    "symptoms of dengue fever",
+    "no_answer",
+    false,
+    0.37682345026964587,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.36696194881442357,
+    null,
+    "আমার ব্যাংক হিসাব কীভাবে খুলব?",
+    "no_answer",
+    false,
+    0.36696194881442357,
+    "other subject",
+    "xx"
+   ]
+  ]
+ },
+ {
+  "weights": {
+   "Words": 0.3,
+   "Cover": 0.25,
+   "Rank": 1,
+   "Pool": 40,
+   "Both": true,
+   "Exact": 1.0,
+   "Names": 0.0
+  },
+  "by_type": {
+   "all": {
+    "n": 216,
+    "first": 0.81,
+    "in5": 0.926,
+    "in10": 0.949,
+    "mrr": 0.855
+   },
+   "cross_language/bn>en": {
+    "n": 20,
+    "first": 0.75,
+    "in5": 0.95,
+    "in10": 0.95,
+    "mrr": 0.812
+   },
+   "cross_language/en>bn": {
+    "n": 8,
+    "first": 0.875,
+    "in5": 0.875,
+    "in10": 0.875,
+    "mrr": 0.875
+   },
+   "exact_id/bn": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 0.9,
+    "in10": 0.9,
+    "mrr": 0.9
+   },
+   "exact_id/en": {
+    "n": 20,
+    "first": 0.95,
+    "in5": 0.95,
+    "in10": 0.95,
+    "mrr": 0.95
+   },
+   "new_wording/bn>en": {
+    "n": 20,
+    "first": 0.7,
+    "in5": 0.85,
+    "in10": 0.9,
+    "mrr": 0.757
+   },
+   "new_wording/en": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.942
+   },
+   "new_wording/en>bn": {
+    "n": 8,
+    "first": 0.125,
+    "in5": 0.75,
+    "in10": 0.875,
+    "mrr": 0.318
+   },
+   "paraphrase/en": {
+    "n": 20,
+    "first": 0.45,
+    "in5": 0.75,
+    "in10": 0.85,
+    "mrr": 0.585
+   },
+   "semantic/bn": {
+    "n": 20,
+    "first": 0.85,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.904
+   },
+   "semantic/en": {
+    "n": 20,
+    "first": 0.95,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.975
+   },
+   "semantic/mix": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 0.95,
+    "in10": 1.0,
+    "mrr": 0.932
+   },
+   "table/en": {
+    "n": 20,
+    "first": 1.0,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failed": [
+   [
+    "EQ-1255 এর দৈনিক উৎপাদন কত?",
+    "record_EQ-1255.pdf",
+    [
+     [
+      "record_EQ-1255_v2.pdf|record_EQ-1255.pdf",
+      "ফর্কলিফট নথি EQ-1255 v2\nরংপুর কেন্দ্রের ফর্কলিফট EQ-1255 এর দৈনিক উৎপা"
+     ],
+     [
+      "record_EQ-1904.pptx",
+      "বয়লার নথি EQ-1904\nসিলেট কেন্দ্রের বয়লার EQ-1904 এর দৈনিক উৎপাদন ৬,৭১"
+     ],
+     [
+      "record_EQ-1309.pptx",
+      "ফর্কলিফট নথি EQ-1309\nবগুড়া কেন্দ্রের ফর্কলিফট EQ-1309 এর দৈনিক উৎপাদন"
+     ]
+    ]
+   ],
+   [
+    "EQ-1846 এর চলার সময়সীমা কত?",
+    "record_EQ-1846.pdf",
+    [
+     [
+      "record_EQ-1846_v2.pdf|record_EQ-1846.pdf",
+      "ফর্কলিফট নথি EQ-1846 v2\nদিনাজপুর কেন্দ্রের ফর্কলিফট EQ-1846 এর চলার সম"
+     ],
+     [
+      "record_EQ-1316.pptx",
+      "পানির পাম্প নথি EQ-1316\nযশোর কেন্দ্রের পানির পাম্প EQ-1316 এর চলার সময"
+     ],
+     [
+      "record_EQ-1223.pptx",
+      "Boiler record EQ-1223 (2)\nThe supervisor signs the log each evening be"
+     ]
+    ]
+   ],
+   [
+    "running hours limit of EQ-1038",
+    "record_EQ-1038.docx",
+    [
+     [
+      "record_EQ-1038_v2.docx|record_EQ-1038.docx",
+      "Weighbridge record EQ-1038 v2\nThe weighbridge EQ-1038 at the Sylhet si"
+     ],
+     [
+      "record_EQ-1116.pptx",
+      "Boiler record EQ-1116 (3)\nSee also document EQ-1038 for the related un"
+     ],
+     [
+      "register_EQ-1831.csv",
+      "EQ-1831-01 | Jashore | cold storage | 1038 | 35\nEQ-1831-02 | Bogura | "
+     ]
+    ]
+   ],
+   [
+    "বরিশাল site এর forklift এর annual maintenance budget কত?",
+    "record_EQ-1103.pdf",
+    [
+     [
+      "record_EQ-1103_v2.pdf|record_EQ-1103.pdf",
+      "Forklift record EQ-1103 v2\nThe forklift EQ-1103 at the Barishal site h"
+     ],
+     [
+      "record_EQ-1186.pdf",
+      "Forklift record EQ-1186\nThe forklift EQ-1186 at the Sylhet site has an"
+     ],
+     [
+      "record_EQ-1578.pdf",
+      "ফর্কলিফট নথি EQ-1578\nবগুড়া কেন্দ্রের ফর্কলিফট EQ-1578 এর বার্ষিক রক্ষ"
+     ]
+    ]
+   ],
+   [
+    "মোংলা এর হিমাগার এর চলার সময়সীমা কত?",
+    "record_EQ-1919.pdf",
+    [
+     [
+      "record_EQ-1208.pdf",
+      "হিমাগার নথি EQ-1208\nযশোর কেন্দ্রের হিমাগার EQ-1208 এর চলার সময়সীমা ১,"
+     ],
+     [
+      "record_EQ-1732.json",
+      "হিমাগার নথি EQ-1732\nরংপুর কেন্দ্রের হিমাগার EQ-1732 এর চলার সময়সীমা ৬"
+     ],
+     [
+      "record_EQ-1939.pdf|record_EQ-1909.pdf",
+      "বয়লার নথি EQ-1939\nমোংলা কেন্দ্রের বয়লার EQ-1939 এর চলার সময়সীমা ৮১১"
+     ]
+    ]
+   ],
+   [
+    "How much is the daily output for the Jashore cold storage?",
+    "record_EQ-1657.pdf",
+    [
+     [
+      "record_EQ-1319.json",
+      "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the Jashore si"
+     ],
+     [
+      "record_EQ-1705.pdf",
+      "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the Jashore si"
+     ],
+     [
+      "record_EQ-1035.pptx",
+      "Cold Storage record EQ-1035\nThe cold storage EQ-1035 at the Jashore si"
+     ]
+    ]
+   ],
+   [
+    "মোংলার হিমাগার কত টাকার বিমা করা আছে?",
+    "record_EQ-1594.json",
+    [
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1665.pdf",
+      "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1412.pdf",
+      "Weighbridge record EQ-1412\nThe weighbridge EQ-1412 at the Mongla site "
+     ]
+    ]
+   ],
+   [
+    "যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "record_EQ-1597.json",
+    [
+     [
+      "record_EQ-1399.pdf",
+      "পানির পাম্প নথি চ0-1399\nযশোর কেন্দ্রের পানির পাম্প EQ-1399 এর চলার সময"
+     ],
+     [
+      "record_EQ-1082.docx",
+      "পানির পাম্প নথি EQ-1082\nযশোর কেন্দ্রের পানির পাম্প EQ-1082 এর চলার সময"
+     ],
+     [
+      "record_EQ-1316.pptx",
+      "পানির পাম্প নথি EQ-1316\nযশোর কেন্দ্রের পানির পাম্প EQ-1316 এর চলার সময"
+     ]
+    ]
+   ],
+   [
+    "সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "record_EQ-1504.pdf",
+    [
+     [
+      "record_EQ-1223.pptx",
+      "Boiler record EQ-1223\nThe boiler EQ-1223 at the Sylhet site has a runn"
+     ],
+     [
+      "record_EQ-1868.pdf",
+      "Generator record EQ-1868\nThe generator EQ-1868 at the Sylhet site has "
+     ],
+     [
+      "record_EQ-1424.docx",
+      "Weighbridge record EQ-1424\nThe weighbridge EQ-1424 at the Sylhet site "
+     ]
+    ]
+   ],
+   [
+    "In one day, how much does the boiler in Mongla deliver?",
+    "record_EQ-1855.md",
+    [
+     [
+      "record_EQ-1714.pptx",
+      "Boiler record EQ-1714\nThe boiler EQ-1714 at the Mongla site has an ann"
+     ],
+     [
+      "record_EQ-1447.pdf",
+      "Boiler record EQ-1447\nThe boiler EQ-1447 at the Mongla site has an ann"
+     ],
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ]
+    ]
+   ],
+   [
+    "After how many hours of operation must the cold storage at Jashore stop?",
+    "record_EQ-1208.pdf",
+    [
+     [
+      "record_EQ-1705.pdf",
+      "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the Jashore si"
+     ],
+     [
+      "record_EQ-1319.json",
+      "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the Jashore si"
+     ],
+     [
+      "record_EQ-1505.docx",
+      "Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the Jashore si"
+     ]
+    ]
+   ],
+   [
+    "What is the production per day of the refrigerated warehouse in Bogura?",
+    "record_EQ-1844.pdf",
+    [
+     [
+      "record_EQ-1137.pdf",
+      "Generator record EQ-1137\nThe generator EQ-1137 at the Bogura site has "
+     ],
+     [
+      "record_EQ-1141.pptx",
+      "Cold Storage record EQ-1141\nThe cold storage EQ-1141 at the Bogura sit"
+     ],
+     [
+      "record_EQ-1408.pdf",
+      "Generator record EQ-1408\nThe generator EQ-1408 at the Bogura site has "
+     ]
+    ]
+   ],
+   [
+    "What is the yearly upkeep money of the backup power unit in Cumilla?",
+    "record_EQ-1836.docx",
+    [
+     [
+      "record_EQ-1161.pdf",
+      "Forklift record EQ-1161\nThe forklift EQ-1161 at the Cumilla site has a"
+     ],
+     [
+      "record_EQ-1954.pptx",
+      "Forklift record EQ-1954\nThe forklift EQ-1954 at the Cumilla site has a"
+     ],
+     [
+      "record_EQ-1174.pdf",
+      "Forklift record EQ-1174\nThe forklift EQ-1174 at the Cumilla site has a"
+     ]
+    ]
+   ],
+   [
+    "What is the production per day of the machine that moves water in Jashore?",
+    "record_EQ-1597.json",
+    [
+     [
+      "record_EQ-1761.docx",
+      "Generator record EQ-1761\nThe generator EQ-1761 at the Jashore site has"
+     ],
+     [
+      "record_EQ-1934.pdf",
+      "Water Pump record EQ-1934\nThe water pump EQ-1934 at the Jashore site h"
+     ],
+     [
+      "record_EQ-1398.docx",
+      "Water Pump record EQ-1398\nThe water pump EQ-1398 at the Jashore site h"
+     ]
+    ]
+   ],
+   [
+    "What is the amount covered by insurance of the refrigerated warehouse in Mongla?",
+    "record_EQ-1594.json",
+    [
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1665.pdf",
+      "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1259.pdf",
+      "Boiler record EQ-1259\nThe boiler EQ-1259 at the Mongla site has an ins"
+     ]
+    ]
+   ],
+   [
+    "What is the yearly upkeep money of the pallet lifting truck in Rangpur?",
+    "record_EQ-1009.json",
+    [
+     [
+      "record_EQ-1872.pdf",
+      "জেনারেটর নথি চ0-1872\nরংপুর কেন্দ্রের জেনারেটর EQ-1872 এর বার্ষিক রক্ষণ"
+     ],
+     [
+      "record_EQ-1730.docx",
+      "বয়লার নথি EQ-1730\nরংপুর কেন্দ্রের বয়লার EQ-1730 এর বার্ষিক রক্ষণাবেক"
+     ],
+     [
+      "record_EQ-1102.html",
+      "Forklift record EQ-1102\nThe forklift EQ-1102 at the Rangpur site has a"
+     ]
+    ]
+   ]
+  ],
+  "none": [
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1317 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1951 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1672 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1600 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1086 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1767 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1811 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1611 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1302 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1101 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1692 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1255 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1438 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1262 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1949 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1710 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1440 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1198 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1846 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1931 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1604",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1720",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1869",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1742",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1188",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1016",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1152",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1041",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1876",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "annual maintenance budget of EQ-1420",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1212",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1390",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1038",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1476",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1343",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1171",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1897",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1104",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1240",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "annual maintenance budget of EQ-1284",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6193215285680324,
+    null,
+    "যশোর এর পানির পাম্প এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6193215285680324,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6430397021058348,
+    null,
+    "দিনাজপুর এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6430397021058348,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7396075160328506,
+    null,
+    "সিলেট এর কনভেয়র বেল্ট এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7396075160328506,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6105704788739517,
+    null,
+    "যশোর এর হিমাগার এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6105704788739517,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6168604474931962,
+    null,
+    "সিলেট এর বয়লার এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6168604474931962,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6685127414114844,
+    null,
+    "রংপুর এর ফর্কলিফট এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6685127414114844,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7660069481050104,
+    null,
+    "দিনাজপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7660069481050104,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.554281454156651,
+    null,
+    "বরিশাল এর পানির পাম্প এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.554281454156651,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.54413676542363,
+    null,
+    "যশোর এর জেনারেটর এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.54413676542363,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6155049271757805,
+    null,
+    "বরিশাল এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6155049271757805,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.5939832862389288,
+    null,
+    "যশোর এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.5939832862389288,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7020407144668928,
+    null,
+    "কুমিল্লা এর ওজন সেতু এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7020407144668928,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7564392042080856,
+    null,
+    "দিনাজপুর এর কনভেয়র বেল্ট এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7564392042080856,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7363015616900166,
+    null,
+    "দিনাজপুর এর জেনারেটর এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7363015616900166,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7169804151470169,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7169804151470169,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.613045423889857,
+    null,
+    "বরিশাল এর ওজন সেতু এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.613045423889857,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6040156458492756,
+    null,
+    "বরিশাল এর বয়লার এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6040156458492756,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6424544030224216,
+    null,
+    "বগুড়া এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6424544030224216,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7036994376946059,
+    null,
+    "দিনাজপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7036994376946059,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6434804933612038,
+    null,
+    "যশোর এর ওজন সেতু এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6434804933612038,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7204619910997522,
+    null,
+    "How much is the annual maintenance budget for the Rangpur water pump?",
+    "semantic",
+    false,
+    0.7204619910997522,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7748979599032676,
+    null,
+    "How much is the annual maintenance budget for the Dinajpur cold storage?",
+    "semantic",
+    false,
+    0.7748979599032676,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7517806623822277,
+    null,
+    "How much is the annual maintenance budget for the Jashore boiler?",
+    "semantic",
+    false,
+    0.7517806623822277,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7538526924078637,
+    null,
+    "How much is the daily output for the Cumilla generator?",
+    "semantic",
+    false,
+    0.7538526924078637,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7042051364563524,
+    null,
+    "How much is the running hours limit for the Sylhet forklift?",
+    "semantic",
+    false,
+    0.7042051364563524,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.767701657654,
+    null,
+    "How much is the annual maintenance budget for the Bogura forklift?",
+    "semantic",
+    false,
+    0.767701657654,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7374001846386782,
+    null,
+    "How much is the running hours limit for the Dinajpur boiler?",
+    "semantic",
+    false,
+    0.7374001846386782,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7383749662086434,
+    null,
+    "How much is the insured value for the Dinajpur forklift?",
+    "semantic",
+    false,
+    0.7383749662086434,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.777839169876277,
+    null,
+    "How much is the daily output for the Dinajpur conveyor belt?",
+    "semantic",
+    false,
+    0.777839169876277,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6764514298999352,
+    null,
+    "How much is the running hours limit for the Rangpur generator?",
+    "semantic",
+    false,
+    0.6764514298999352,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6951237482312472,
+    null,
+    "How much is the annual maintenance budget for the Cumilla generator?",
+    "semantic",
+    false,
+    0.6951237482312472,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7015191231698417,
+    null,
+    "How much is the daily output for the Barishal boiler?",
+    "semantic",
+    false,
+    0.7015191231698417,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6924487822552465,
+    null,
+    "How much is the insured value for the Rangpur solar panel?",
+    "semantic",
+    false,
+    0.6924487822552465,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6765447674106139,
+    null,
+    "How much is the daily output for the Sylhet generator?",
+    "semantic",
+    false,
+    0.6765447674106139,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7825227080950824,
+    null,
+    "How much is the annual maintenance budget for the Jashore solar panel?",
+    "semantic",
+    false,
+    0.7825227080950824,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7298755161953582,
+    null,
+    "How much is the annual maintenance budget for the Barishal generator?",
+    "semantic",
+    false,
+    0.7298755161953582,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7451575149066144,
+    null,
+    "How much is the annual maintenance budget for the Sylhet generator?",
+    "semantic",
+    false,
+    0.7451575149066144,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7655489821917241,
+    null,
+    "How much is the running hours limit for the Mongla cold storage?",
+    "semantic",
+    false,
+    0.7655489821917241,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7793889116784453,
+    null,
+    "How much is the insured value for the Bogura conveyor belt?",
+    "semantic",
+    false,
+    0.7793889116784453,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7251672575452439,
+    null,
+    "How much is the daily output for the Bogura conveyor belt?",
+    "semantic",
+    false,
+    0.7251672575452439,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6907998869430483,
+    null,
+    "বগুড়া site এর boiler এর insured value কত?",
+    "semantic",
+    false,
+    0.6907998869430483,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6932865450046255,
+    null,
+    "মোংলা site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.6932865450046255,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7137769394189986,
+    null,
+    "মোংলা site এর conveyor belt এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7137769394189986,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7050367251330382,
+    null,
+    "সিলেট site এর boiler এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7050367251330382,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6992856746638549,
+    null,
+    "দিনাজপুর site এর cold storage এর daily output কত?",
+    "semantic",
+    false,
+    0.6992856746638549,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7022167905992053,
+    null,
+    "সিলেট site এর cold storage এর insured value কত?",
+    "semantic",
+    false,
+    0.7022167905992053,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7390669242562834,
+    null,
+    "সিলেট site এর forklift এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7390669242562834,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7252996112621267,
+    null,
+    "বগুড়া site এর solar panel এর daily output কত?",
+    "semantic",
+    false,
+    0.7252996112621267,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6908764790434695,
+    null,
+    "মোংলা site এর conveyor belt এর running hours limit কত?",
+    "semantic",
+    false,
+    0.6908764790434695,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6585285538350464,
+    null,
+    "বরিশাল site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.6585285538350464,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.684588011611693,
+    null,
+    "দিনাজপুর site এর conveyor belt এর insured value কত?",
+    "semantic",
+    false,
+    0.684588011611693,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7534551169760472,
+    null,
+    "রংপুর site এর weighbridge এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7534551169760472,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7484948113119848,
+    null,
+    "যশোর site এর generator এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7484948113119848,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7036734034273541,
+    null,
+    "দিনাজপুর site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.7036734034273541,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6814848384186142,
+    null,
+    "বরিশাল site এর forklift এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.6814848384186142,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.724203206886103,
+    null,
+    "সিলেট site এর water pump এর running hours limit কত?",
+    "semantic",
+    false,
+    0.724203206886103,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6974731862342327,
+    null,
+    "রংপুর site এর conveyor belt এর insured value কত?",
+    "semantic",
+    false,
+    0.6974731862342327,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6510449154373518,
+    null,
+    "কুমিল্লা site এর conveyor belt এর daily output কত?",
+    "semantic",
+    false,
+    0.6510449154373518,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6971719261706536,
+    null,
+    "সিলেট site এর forklift এর insured value কত?",
+    "semantic",
+    false,
+    0.6971719261706536,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7223790495617929,
+    null,
+    "রংপুর site এর weighbridge এর daily output কত?",
+    "semantic",
+    false,
+    0.7223790495617929,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1605-06?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1207-03?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1624-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1297-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1193-07?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1539-08?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1025-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1347-02?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1050-08?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1128-12?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the annual maintenance budget for asset EQ-1150-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1634-12?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1158-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1062-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1119-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1592-02?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1048-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1146-06?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1427-03?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the annual maintenance budget for asset EQ-1029-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6945162485935429,
+    null,
+    "রংপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.6945162485935429,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6932904765114214,
+    null,
+    "কুমিল্লা এর বয়লার এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.6932904765114214,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6904713259525306,
+    null,
+    "বগুড়া এর বয়লার এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6904713259525306,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5381805264177244,
+    null,
+    "মোংলা এর হিমাগার এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.5381805264177244,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7445661814243454,
+    null,
+    "দিনাজপুর এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7445661814243454,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6926354263159209,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6926354263159209,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7609482683595596,
+    null,
+    "দিনাজপুর এর কনভেয়র বেল্ট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.7609482683595596,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7544615807299105,
+    null,
+    "রংপুর এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7544615807299105,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6146911769429879,
+    null,
+    "মোংলা এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6146911769429879,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6841068882753001,
+    null,
+    "বরিশাল এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.6841068882753001,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7021376259397086,
+    null,
+    "রংপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7021376259397086,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7035681860003167,
+    null,
+    "কুমিল্লা এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7035681860003167,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6368230837192533,
+    null,
+    "সিলেট এর ওজন সেতু এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.6368230837192533,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5889892775766086,
+    null,
+    "যশোর এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.5889892775766086,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7836685211556026,
+    null,
+    "মোংলা এর ফর্কলিফট এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7836685211556026,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6926592808064079,
+    null,
+    "রংপুর এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6926592808064079,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7115479423445662,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7115479423445662,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6072160764127468,
+    null,
+    "যশোর এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6072160764127468,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6087513355169175,
+    null,
+    "রংপুর এর জেনারেটর এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6087513355169175,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7894512936848214,
+    null,
+    "দিনাজপুর এর বয়লার এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7894512936848214,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6552589677780473,
+    null,
+    "How much is the daily output for the Dinajpur water pump?",
+    "cross_language",
+    false,
+    0.6552589677780473,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6701006893111794,
+    null,
+    "How much is the daily output for the Jashore cold storage?",
+    "cross_language",
+    false,
+    0.6701006893111794,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7217913838883959,
+    null,
+    "How much is the insured value for the Bogura water pump?",
+    "cross_language",
+    false,
+    0.7217913838883959,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7353849347495942,
+    null,
+    "How much is the insured value for the Dinajpur solar panel?",
+    "cross_language",
+    false,
+    0.7353849347495942,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7310134754971381,
+    null,
+    "How much is the annual maintenance budget for the Bogura generator?",
+    "cross_language",
+    false,
+    0.7310134754971381,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.741963280760615,
+    null,
+    "How much is the annual maintenance budget for the Barishal water pump?",
+    "cross_language",
+    false,
+    0.741963280760615,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7797892851719156,
+    null,
+    "How much is the insured value for the Mongla solar panel?",
+    "cross_language",
+    false,
+    0.7797892851719156,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6579365578669031,
+    null,
+    "How much is the running hours limit for the Mongla boiler?",
+    "cross_language",
+    false,
+    0.6579365578669031,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6373538307353419,
+    null,
+    "সিলেটর ফর্কলিফট সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6373538307353419,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6029528689157749,
+    null,
+    "রংপুরর ফর্কলিফট ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6029528689157749,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6156700701885404,
+    null,
+    "কুমিল্লার ওজন সেতু ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6156700701885404,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7479073647243585,
+    null,
+    "দিনাজপুরর বয়লার কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.7479073647243585,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6607327184641364,
+    null,
+    "বগুড়ার পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6607327184641364,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.596282829965451,
+    null,
+    "কুমিল্লার বয়লার ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.596282829965451,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7263710357592418,
+    null,
+    "মোংলার ফর্কলিফট কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.7263710357592418,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6029329966131184,
+    null,
+    "মোংলার হিমাগার কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.6029329966131184,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.738723718887592,
+    null,
+    "দিনাজপুরর ফর্কলিফট কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.738723718887592,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6766721500877432,
+    null,
+    "যশোরর সৌর প্যানেল সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6766721500877432,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6986579230409176,
+    null,
+    "রংপুরর বয়লার দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6986579230409176,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5877463172017325,
+    null,
+    "যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.5877463172017325,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.48771697711386536,
+    null,
+    "বরিশালর হিমাগার দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.48771697711386536,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6266789971390287,
+    null,
+    "দিনাজপুরর ওজন সেতু সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6266789971390287,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5568701049403011,
+    null,
+    "যশোরর জেনারেটর দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.5568701049403011,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6823407513275466,
+    null,
+    "দিনাজপুরর হিমাগার ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6823407513275466,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6091997470425918,
+    null,
+    "বরিশালর জেনারেটর ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6091997470425918,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6030027566366667,
+    null,
+    "সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6030027566366667,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6331383427668014,
+    null,
+    "বগুড়ার জেনারেটর দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6331383427668014,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6944839873138572,
+    null,
+    "কুমিল্লার পানির পাম্প কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.6944839873138572,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.724204817370148,
+    null,
+    "After how many hours of operation must the solar panel at Bogura stop?",
+    "new_wording",
+    false,
+    0.724204817370148,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.673873530024771,
+    null,
+    "If the cold storage at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.673873530024771,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7060977806400203,
+    null,
+    "In one day, how much does the cold storage in Barishal deliver?",
+    "new_wording",
+    false,
+    0.7060977806400203,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6280337804173743,
+    null,
+    "How much money is set aside every year to keep the water pump at Rangpur in working order?",
+    "new_wording",
+    false,
+    0.6280337804173743,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6668416256278221,
+    null,
+    "How much money is set aside every year to keep the conveyor belt at Dinajpur in working order?",
+    "new_wording",
+    false,
+    0.6668416256278221,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.706830330127033,
+    null,
+    "In one day, how much does the generator in Bogura deliver?",
+    "new_wording",
+    false,
+    0.706830330127033,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6647021060585084,
+    null,
+    "How much money is set aside every year to keep the weighbridge at Sylhet in working order?",
+    "new_wording",
+    false,
+    0.6647021060585084,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6728238085582232,
+    null,
+    "In one day, how much does the generator in Rangpur deliver?",
+    "new_wording",
+    false,
+    0.6728238085582232,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6585612327057536,
+    null,
+    "After how many hours of operation must the generator at Rangpur stop?",
+    "new_wording",
+    false,
+    0.6585612327057536,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7013476420398319,
+    null,
+    "After how many hours of operation must the solar panel at Jashore stop?",
+    "new_wording",
+    false,
+    0.7013476420398319,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5960023986458094,
+    null,
+    "If the weighbridge at Sylhet were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.5960023986458094,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6972020088205398,
+    null,
+    "After how many hours of operation must the weighbridge at Cumilla stop?",
+    "new_wording",
+    false,
+    0.6972020088205398,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6489652625325791,
+    null,
+    "After how many hours of operation must the cold storage at Sylhet stop?",
+    "new_wording",
+    false,
+    0.6489652625325791,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6739392520752175,
+    null,
+    "If the forklift at Dinajpur were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6739392520752175,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.708868565739562,
+    null,
+    "If the forklift at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.708868565739562,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5841395176097807,
+    null,
+    "If the water pump at Dinajpur were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.5841395176097807,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6932990500082632,
+    null,
+    "After how many hours of operation must the weighbridge at Dinajpur stop?",
+    "new_wording",
+    false,
+    0.6932990500082632,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.611792099522329,
+    null,
+    "In one day, how much does the water pump in Rangpur deliver?",
+    "new_wording",
+    false,
+    0.611792099522329,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7141473658419693,
+    null,
+    "How much money is set aside every year to keep the weighbridge at Cumilla in working order?",
+    "new_wording",
+    false,
+    0.7141473658419693,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6440412935215012,
+    null,
+    "In one day, how much does the generator in Jashore deliver?",
+    "new_wording",
+    false,
+    0.6440412935215012,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6252467541511627,
+    null,
+    "How much money is set aside every year to keep the generator at Bogura in working order?",
+    "new_wording",
+    false,
+    0.6252467541511627,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6631664583139629,
+    null,
+    "If the water pump at Bogura were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6631664583139629,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6440118869528053,
+    null,
+    "If the solar panel at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6440118869528053,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.58389511472599,
+    null,
+    "If the conveyor belt at Barishal were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.58389511472599,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6616981756398578,
+    null,
+    "In one day, how much does the boiler in Mongla deliver?",
+    "new_wording",
+    false,
+    0.6616981756398578,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6819894625621855,
+    null,
+    "After how many hours of operation must the cold storage at Jashore stop?",
+    "new_wording",
+    false,
+    0.6819894625621855,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6730487666003595,
+    null,
+    "How much money is set aside every year to keep the water pump at Barishal in working order?",
+    "new_wording",
+    false,
+    0.6730487666003595,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6583447838097904,
+    null,
+    "In one day, how much does the water pump in Sylhet deliver?",
+    "new_wording",
+    false,
+    0.6583447838097904,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.5208749944726603,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Bogura?",
+    "paraphrase",
+    false,
+    0.5208749944726603,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.49953473438705553,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Cumilla?",
+    "paraphrase",
+    false,
+    0.49953473438705553,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5642799040467835,
+    null,
+    "What is the longest time it may operate of the sunlight electricity panel in Mongla?",
+    "paraphrase",
+    false,
+    0.5642799040467835,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5500473036039575,
+    null,
+    "What is the production per day of the refrigerated warehouse in Bogura?",
+    "paraphrase",
+    false,
+    0.5500473036039575,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5213529324383868,
+    null,
+    "What is the yearly upkeep money of the backup power unit in Cumilla?",
+    "paraphrase",
+    false,
+    0.5213529324383868,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5727263346856958,
+    null,
+    "What is the production per day of the steam-making unit in Bogura?",
+    "paraphrase",
+    false,
+    0.5727263346856958,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.47977056181993,
+    null,
+    "What is the yearly upkeep money of the truck weighing scale in Sylhet?",
+    "paraphrase",
+    false,
+    0.47977056181993,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5954146286534764,
+    null,
+    "What is the production per day of the backup power unit in Bogura?",
+    "paraphrase",
+    false,
+    0.5954146286534764,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5860424729513296,
+    null,
+    "What is the amount covered by insurance of the steam-making unit in Dinajpur?",
+    "paraphrase",
+    false,
+    0.5860424729513296,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6188042683760979,
+    null,
+    "What is the amount covered by insurance of the sunlight electricity panel in Rangpur?",
+    "paraphrase",
+    false,
+    0.6188042683760979,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.4431061275983904,
+    null,
+    "What is the longest time it may operate of the backup power unit in Rangpur?",
+    "paraphrase",
+    false,
+    0.4431061275983904,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5710489537838273,
+    null,
+    "What is the amount covered by insurance of the pallet lifting truck in Dinajpur?",
+    "paraphrase",
+    false,
+    0.5710489537838273,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5195483687785343,
+    null,
+    "What is the production per day of the machine that moves water in Jashore?",
+    "paraphrase",
+    false,
+    0.5195483687785343,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.4854598869273247,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Dinajpur?",
+    "paraphrase",
+    false,
+    0.4854598869273247,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6294292856600168,
+    null,
+    "What is the longest time it may operate of the sunlight electricity panel in Bogura?",
+    "paraphrase",
+    false,
+    0.6294292856600168,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.45671451253084894,
+    null,
+    "What is the longest time it may operate of the pallet lifting truck in Sylhet?",
+    "paraphrase",
+    false,
+    0.45671451253084894,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5966972767608564,
+    null,
+    "What is the amount covered by insurance of the refrigerated warehouse in Mongla?",
+    "paraphrase",
+    false,
+    0.5966972767608564,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5025572363453683,
+    null,
+    "What is the yearly upkeep money of the pallet lifting truck in Rangpur?",
+    "paraphrase",
+    false,
+    0.5025572363453683,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6087828618951437,
+    null,
+    "What is the amount covered by insurance of the machine that moves water in Cumilla?",
+    "paraphrase",
+    false,
+    0.6087828618951437,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.538027621544036,
+    null,
+    "What is the production per day of the machine that moves water in Rangpur?",
+    "paraphrase",
+    false,
+    0.538027621544036,
+    null,
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6623872253156896,
+    null,
+    "What is the annual maintenance budget of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.6623872253156896,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6432486099815334,
+    null,
+    "What is the annual maintenance budget of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.6432486099815334,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5966625546360761,
+    null,
+    "What is the daily output of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.5966625546360761,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5293873428740322,
+    null,
+    "What is the daily output of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.5293873428740322,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.650795827727665,
+    null,
+    "What is the insured value of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.650795827727665,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6337451880584074,
+    null,
+    "What is the insured value of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.6337451880584074,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6120537514433428,
+    null,
+    "What is the running hours limit of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.6120537514433428,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5856882765961207,
+    null,
+    "What is the running hours limit of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.5856882765961207,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.17637010724018534,
+    null,
+    "Who won the football world cup in 1998?",
+    "no_answer",
+    false,
+    0.17637010724018534,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.6046868918497195,
+    null,
+    "asset EQ-9999999",
+    "no_answer",
+    false,
+    0.6046868918497195,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.1588700942463049,
+    null,
+    "What is the capital of Peru?",
+    "no_answer",
+    false,
+    0.1588700942463049,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.3842568234142601,
+    null,
+    "বিরিয়ানি রান্নার নিয়ম কী?",
+    "no_answer",
+    false,
+    0.3842568234142601,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.29378226367454446,
+    null,
+    "Which vitamins are in an orange?",
+    "no_answer",
+    false,
+    0.29378226367454446,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.23070805283819637,
+    null,
+    "Explain the theory of relativity",
+    "no_answer",
+    false,
+    0.23070805283819637,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.37682345026964587,
+    null,
+    "symptoms of dengue fever",
+    "no_answer",
+    false,
+    0.37682345026964587,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.36696194881442357,
+    null,
+    "আমার ব্যাংক হিসাব কীভাবে খুলব?",
+    "no_answer",
+    false,
+    0.36696194881442357,
+    "other subject",
+    "xx"
+   ]
+  ]
+ },
+ {
+  "weights": {
+   "Words": 0.3,
+   "Cover": 0.25,
+   "Rank": 1,
+   "Pool": 40,
+   "Both": true,
+   "Exact": 1.0,
+   "Names": 0.5
+  },
+  "by_type": {
+   "all": {
+    "n": 216,
+    "first": 0.81,
+    "in5": 0.926,
+    "in10": 0.949,
+    "mrr": 0.855
+   },
+   "cross_language/bn>en": {
+    "n": 20,
+    "first": 0.75,
+    "in5": 0.95,
+    "in10": 0.95,
+    "mrr": 0.812
+   },
+   "cross_language/en>bn": {
+    "n": 8,
+    "first": 0.875,
+    "in5": 0.875,
+    "in10": 0.875,
+    "mrr": 0.875
+   },
+   "exact_id/bn": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 0.9,
+    "in10": 0.9,
+    "mrr": 0.9
+   },
+   "exact_id/en": {
+    "n": 20,
+    "first": 0.95,
+    "in5": 0.95,
+    "in10": 0.95,
+    "mrr": 0.95
+   },
+   "new_wording/bn>en": {
+    "n": 20,
+    "first": 0.7,
+    "in5": 0.85,
+    "in10": 0.9,
+    "mrr": 0.757
+   },
+   "new_wording/en": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.942
+   },
+   "new_wording/en>bn": {
+    "n": 8,
+    "first": 0.125,
+    "in5": 0.75,
+    "in10": 0.875,
+    "mrr": 0.318
+   },
+   "paraphrase/en": {
+    "n": 20,
+    "first": 0.45,
+    "in5": 0.75,
+    "in10": 0.85,
+    "mrr": 0.585
+   },
+   "semantic/bn": {
+    "n": 20,
+    "first": 0.85,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.904
+   },
+   "semantic/en": {
+    "n": 20,
+    "first": 0.95,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 0.975
+   },
+   "semantic/mix": {
+    "n": 20,
+    "first": 0.9,
+    "in5": 0.95,
+    "in10": 1.0,
+    "mrr": 0.932
+   },
+   "table/en": {
+    "n": 20,
+    "first": 1.0,
+    "in5": 1.0,
+    "in10": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failed": [
+   [
+    "EQ-1255 এর দৈনিক উৎপাদন কত?",
+    "record_EQ-1255.pdf",
+    [
+     [
+      "record_EQ-1255_v2.pdf|record_EQ-1255.pdf",
+      "ফর্কলিফট নথি EQ-1255 v2\nরংপুর কেন্দ্রের ফর্কলিফট EQ-1255 এর দৈনিক উৎপা"
+     ],
+     [
+      "record_EQ-1904.pptx",
+      "বয়লার নথি EQ-1904\nসিলেট কেন্দ্রের বয়লার EQ-1904 এর দৈনিক উৎপাদন ৬,৭১"
+     ],
+     [
+      "record_EQ-1309.pptx",
+      "ফর্কলিফট নথি EQ-1309\nবগুড়া কেন্দ্রের ফর্কলিফট EQ-1309 এর দৈনিক উৎপাদন"
+     ]
+    ]
+   ],
+   [
+    "EQ-1846 এর চলার সময়সীমা কত?",
+    "record_EQ-1846.pdf",
+    [
+     [
+      "record_EQ-1846_v2.pdf|record_EQ-1846.pdf",
+      "ফর্কলিফট নথি EQ-1846 v2\nদিনাজপুর কেন্দ্রের ফর্কলিফট EQ-1846 এর চলার সম"
+     ],
+     [
+      "record_EQ-1316.pptx",
+      "পানির পাম্প নথি EQ-1316\nযশোর কেন্দ্রের পানির পাম্প EQ-1316 এর চলার সময"
+     ],
+     [
+      "record_EQ-1223.pptx",
+      "Boiler record EQ-1223 (2)\nThe supervisor signs the log each evening be"
+     ]
+    ]
+   ],
+   [
+    "running hours limit of EQ-1038",
+    "record_EQ-1038.docx",
+    [
+     [
+      "record_EQ-1038_v2.docx|record_EQ-1038.docx",
+      "Weighbridge record EQ-1038 v2\nThe weighbridge EQ-1038 at the Sylhet si"
+     ],
+     [
+      "record_EQ-1116.pptx",
+      "Boiler record EQ-1116 (3)\nSee also document EQ-1038 for the related un"
+     ],
+     [
+      "register_EQ-1831.csv",
+      "EQ-1831-01 | Jashore | cold storage | 1038 | 35\nEQ-1831-02 | Bogura | "
+     ]
+    ]
+   ],
+   [
+    "বরিশাল site এর forklift এর annual maintenance budget কত?",
+    "record_EQ-1103.pdf",
+    [
+     [
+      "record_EQ-1103_v2.pdf|record_EQ-1103.pdf",
+      "Forklift record EQ-1103 v2\nThe forklift EQ-1103 at the Barishal site h"
+     ],
+     [
+      "record_EQ-1186.pdf",
+      "Forklift record EQ-1186\nThe forklift EQ-1186 at the Sylhet site has an"
+     ],
+     [
+      "record_EQ-1578.pdf",
+      "ফর্কলিফট নথি EQ-1578\nবগুড়া কেন্দ্রের ফর্কলিফট EQ-1578 এর বার্ষিক রক্ষ"
+     ]
+    ]
+   ],
+   [
+    "মোংলা এর হিমাগার এর চলার সময়সীমা কত?",
+    "record_EQ-1919.pdf",
+    [
+     [
+      "record_EQ-1208.pdf",
+      "হিমাগার নথি EQ-1208\nযশোর কেন্দ্রের হিমাগার EQ-1208 এর চলার সময়সীমা ১,"
+     ],
+     [
+      "record_EQ-1732.json",
+      "হিমাগার নথি EQ-1732\nরংপুর কেন্দ্রের হিমাগার EQ-1732 এর চলার সময়সীমা ৬"
+     ],
+     [
+      "record_EQ-1939.pdf|record_EQ-1909.pdf",
+      "বয়লার নথি EQ-1939\nমোংলা কেন্দ্রের বয়লার EQ-1939 এর চলার সময়সীমা ৮১১"
+     ]
+    ]
+   ],
+   [
+    "How much is the daily output for the Jashore cold storage?",
+    "record_EQ-1657.pdf",
+    [
+     [
+      "record_EQ-1319.json",
+      "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the Jashore si"
+     ],
+     [
+      "record_EQ-1705.pdf",
+      "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the Jashore si"
+     ],
+     [
+      "record_EQ-1035.pptx",
+      "Cold Storage record EQ-1035\nThe cold storage EQ-1035 at the Jashore si"
+     ]
+    ]
+   ],
+   [
+    "মোংলার হিমাগার কত টাকার বিমা করা আছে?",
+    "record_EQ-1594.json",
+    [
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1665.pdf",
+      "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1412.pdf",
+      "Weighbridge record EQ-1412\nThe weighbridge EQ-1412 at the Mongla site "
+     ]
+    ]
+   ],
+   [
+    "যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "record_EQ-1597.json",
+    [
+     [
+      "record_EQ-1399.pdf",
+      "পানির পাম্প নথি চ0-1399\nযশোর কেন্দ্রের পানির পাম্প EQ-1399 এর চলার সময"
+     ],
+     [
+      "record_EQ-1082.docx",
+      "পানির পাম্প নথি EQ-1082\nযশোর কেন্দ্রের পানির পাম্প EQ-1082 এর চলার সময"
+     ],
+     [
+      "record_EQ-1316.pptx",
+      "পানির পাম্প নথি EQ-1316\nযশোর কেন্দ্রের পানির পাম্প EQ-1316 এর চলার সময"
+     ]
+    ]
+   ],
+   [
+    "সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "record_EQ-1504.pdf",
+    [
+     [
+      "record_EQ-1223.pptx",
+      "Boiler record EQ-1223\nThe boiler EQ-1223 at the Sylhet site has a runn"
+     ],
+     [
+      "record_EQ-1868.pdf",
+      "Generator record EQ-1868\nThe generator EQ-1868 at the Sylhet site has "
+     ],
+     [
+      "record_EQ-1424.docx",
+      "Weighbridge record EQ-1424\nThe weighbridge EQ-1424 at the Sylhet site "
+     ]
+    ]
+   ],
+   [
+    "In one day, how much does the boiler in Mongla deliver?",
+    "record_EQ-1855.md",
+    [
+     [
+      "record_EQ-1714.pptx",
+      "Boiler record EQ-1714\nThe boiler EQ-1714 at the Mongla site has an ann"
+     ],
+     [
+      "record_EQ-1447.pdf",
+      "Boiler record EQ-1447\nThe boiler EQ-1447 at the Mongla site has an ann"
+     ],
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ]
+    ]
+   ],
+   [
+    "After how many hours of operation must the cold storage at Jashore stop?",
+    "record_EQ-1208.pdf",
+    [
+     [
+      "record_EQ-1705.pdf",
+      "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the Jashore si"
+     ],
+     [
+      "record_EQ-1319.json",
+      "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the Jashore si"
+     ],
+     [
+      "record_EQ-1505.docx",
+      "Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the Jashore si"
+     ]
+    ]
+   ],
+   [
+    "What is the production per day of the refrigerated warehouse in Bogura?",
+    "record_EQ-1844.pdf",
+    [
+     [
+      "record_EQ-1137.pdf",
+      "Generator record EQ-1137\nThe generator EQ-1137 at the Bogura site has "
+     ],
+     [
+      "record_EQ-1141.pptx",
+      "Cold Storage record EQ-1141\nThe cold storage EQ-1141 at the Bogura sit"
+     ],
+     [
+      "record_EQ-1408.pdf",
+      "Generator record EQ-1408\nThe generator EQ-1408 at the Bogura site has "
+     ]
+    ]
+   ],
+   [
+    "What is the yearly upkeep money of the backup power unit in Cumilla?",
+    "record_EQ-1836.docx",
+    [
+     [
+      "record_EQ-1161.pdf",
+      "Forklift record EQ-1161\nThe forklift EQ-1161 at the Cumilla site has a"
+     ],
+     [
+      "record_EQ-1954.pptx",
+      "Forklift record EQ-1954\nThe forklift EQ-1954 at the Cumilla site has a"
+     ],
+     [
+      "record_EQ-1174.pdf",
+      "Forklift record EQ-1174\nThe forklift EQ-1174 at the Cumilla site has a"
+     ]
+    ]
+   ],
+   [
+    "What is the production per day of the machine that moves water in Jashore?",
+    "record_EQ-1597.json",
+    [
+     [
+      "record_EQ-1761.docx",
+      "Generator record EQ-1761\nThe generator EQ-1761 at the Jashore site has"
+     ],
+     [
+      "record_EQ-1934.pdf",
+      "Water Pump record EQ-1934\nThe water pump EQ-1934 at the Jashore site h"
+     ],
+     [
+      "record_EQ-1398.docx",
+      "Water Pump record EQ-1398\nThe water pump EQ-1398 at the Jashore site h"
+     ]
+    ]
+   ],
+   [
+    "What is the amount covered by insurance of the refrigerated warehouse in Mongla?",
+    "record_EQ-1594.json",
+    [
+     [
+      "record_EQ-1587.md",
+      "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1665.pdf",
+      "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site has an ins"
+     ],
+     [
+      "record_EQ-1259.pdf",
+      "Boiler record EQ-1259\nThe boiler EQ-1259 at the Mongla site has an ins"
+     ]
+    ]
+   ],
+   [
+    "What is the yearly upkeep money of the pallet lifting truck in Rangpur?",
+    "record_EQ-1009.json",
+    [
+     [
+      "record_EQ-1872.pdf",
+      "জেনারেটর নথি চ0-1872\nরংপুর কেন্দ্রের জেনারেটর EQ-1872 এর বার্ষিক রক্ষণ"
+     ],
+     [
+      "record_EQ-1730.docx",
+      "বয়লার নথি EQ-1730\nরংপুর কেন্দ্রের বয়লার EQ-1730 এর বার্ষিক রক্ষণাবেক"
+     ],
+     [
+      "record_EQ-1102.html",
+      "Forklift record EQ-1102\nThe forklift EQ-1102 at the Rangpur site has a"
+     ]
+    ]
+   ]
+  ],
+  "none": [
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1317 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1951 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1672 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1600 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1086 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1767 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1811 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1611 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1302 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1101 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1692 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1255 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1438 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1262 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1949 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1710 এর দৈনিক উৎপাদন কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1440 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1198 এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1846 এর চলার সময়সীমা কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "EQ-1931 এর বীমাকৃত মূল্য কত?",
+    "exact_id",
+    false,
+    0,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1604",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1720",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1869",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1742",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1188",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1016",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1152",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1041",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1876",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "annual maintenance budget of EQ-1420",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1212",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1390",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1038",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1476",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1343",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1171",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "daily output of EQ-1897",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "running hours limit of EQ-1104",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "insured value of EQ-1240",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "annual maintenance budget of EQ-1284",
+    "exact_id",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6193215285680324,
+    null,
+    "যশোর এর পানির পাম্প এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6193215285680324,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6430397021058348,
+    null,
+    "দিনাজপুর এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6430397021058348,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7396075160328506,
+    null,
+    "সিলেট এর কনভেয়র বেল্ট এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7396075160328506,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6105704788739517,
+    null,
+    "যশোর এর হিমাগার এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6105704788739517,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6168604474931962,
+    null,
+    "সিলেট এর বয়লার এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6168604474931962,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6685127414114844,
+    null,
+    "রংপুর এর ফর্কলিফট এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6685127414114844,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7660069481050104,
+    null,
+    "দিনাজপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7660069481050104,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.554281454156651,
+    null,
+    "বরিশাল এর পানির পাম্প এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.554281454156651,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.54413676542363,
+    null,
+    "যশোর এর জেনারেটর এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.54413676542363,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6155049271757805,
+    null,
+    "বরিশাল এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6155049271757805,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.5939832862389288,
+    null,
+    "যশোর এর বয়লার এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.5939832862389288,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7020407144668928,
+    null,
+    "কুমিল্লা এর ওজন সেতু এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7020407144668928,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7564392042080856,
+    null,
+    "দিনাজপুর এর কনভেয়র বেল্ট এর চলার সময়সীমা কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7564392042080856,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7363015616900166,
+    null,
+    "দিনাজপুর এর জেনারেটর এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7363015616900166,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7169804151470169,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7169804151470169,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.613045423889857,
+    null,
+    "বরিশাল এর ওজন সেতু এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.613045423889857,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6040156458492756,
+    null,
+    "বরিশাল এর বয়লার এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6040156458492756,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6424544030224216,
+    null,
+    "বগুড়া এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6424544030224216,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7036994376946059,
+    null,
+    "দিনাজপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.7036994376946059,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.6434804933612038,
+    null,
+    "যশোর এর ওজন সেতু এর দৈনিক উৎপাদন কত টাকা বা পরিমাণ?",
+    "semantic",
+    false,
+    0.6434804933612038,
+    null,
+    "bn"
+   ],
+   [
+    false,
+    0,
+    0.7204619910997522,
+    null,
+    "How much is the annual maintenance budget for the Rangpur water pump?",
+    "semantic",
+    false,
+    0.7204619910997522,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7748979599032676,
+    null,
+    "How much is the annual maintenance budget for the Dinajpur cold storage?",
+    "semantic",
+    false,
+    0.7748979599032676,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7517806623822277,
+    null,
+    "How much is the annual maintenance budget for the Jashore boiler?",
+    "semantic",
+    false,
+    0.7517806623822277,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7538526924078637,
+    null,
+    "How much is the daily output for the Cumilla generator?",
+    "semantic",
+    false,
+    0.7538526924078637,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7042051364563524,
+    null,
+    "How much is the running hours limit for the Sylhet forklift?",
+    "semantic",
+    false,
+    0.7042051364563524,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.767701657654,
+    null,
+    "How much is the annual maintenance budget for the Bogura forklift?",
+    "semantic",
+    false,
+    0.767701657654,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7374001846386782,
+    null,
+    "How much is the running hours limit for the Dinajpur boiler?",
+    "semantic",
+    false,
+    0.7374001846386782,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7383749662086434,
+    null,
+    "How much is the insured value for the Dinajpur forklift?",
+    "semantic",
+    false,
+    0.7383749662086434,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.777839169876277,
+    null,
+    "How much is the daily output for the Dinajpur conveyor belt?",
+    "semantic",
+    false,
+    0.777839169876277,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6764514298999352,
+    null,
+    "How much is the running hours limit for the Rangpur generator?",
+    "semantic",
+    false,
+    0.6764514298999352,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6951237482312472,
+    null,
+    "How much is the annual maintenance budget for the Cumilla generator?",
+    "semantic",
+    false,
+    0.6951237482312472,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7015191231698417,
+    null,
+    "How much is the daily output for the Barishal boiler?",
+    "semantic",
+    false,
+    0.7015191231698417,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6924487822552465,
+    null,
+    "How much is the insured value for the Rangpur solar panel?",
+    "semantic",
+    false,
+    0.6924487822552465,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6765447674106139,
+    null,
+    "How much is the daily output for the Sylhet generator?",
+    "semantic",
+    false,
+    0.6765447674106139,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7825227080950824,
+    null,
+    "How much is the annual maintenance budget for the Jashore solar panel?",
+    "semantic",
+    false,
+    0.7825227080950824,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7298755161953582,
+    null,
+    "How much is the annual maintenance budget for the Barishal generator?",
+    "semantic",
+    false,
+    0.7298755161953582,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7451575149066144,
+    null,
+    "How much is the annual maintenance budget for the Sylhet generator?",
+    "semantic",
+    false,
+    0.7451575149066144,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7655489821917241,
+    null,
+    "How much is the running hours limit for the Mongla cold storage?",
+    "semantic",
+    false,
+    0.7655489821917241,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7793889116784453,
+    null,
+    "How much is the insured value for the Bogura conveyor belt?",
+    "semantic",
+    false,
+    0.7793889116784453,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7251672575452439,
+    null,
+    "How much is the daily output for the Bogura conveyor belt?",
+    "semantic",
+    false,
+    0.7251672575452439,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6907998869430483,
+    null,
+    "বগুড়া site এর boiler এর insured value কত?",
+    "semantic",
+    false,
+    0.6907998869430483,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6932865450046255,
+    null,
+    "মোংলা site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.6932865450046255,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7137769394189986,
+    null,
+    "মোংলা site এর conveyor belt এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7137769394189986,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7050367251330382,
+    null,
+    "সিলেট site এর boiler এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7050367251330382,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6992856746638549,
+    null,
+    "দিনাজপুর site এর cold storage এর daily output কত?",
+    "semantic",
+    false,
+    0.6992856746638549,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7022167905992053,
+    null,
+    "সিলেট site এর cold storage এর insured value কত?",
+    "semantic",
+    false,
+    0.7022167905992053,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7390669242562834,
+    null,
+    "সিলেট site এর forklift এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7390669242562834,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7252996112621267,
+    null,
+    "বগুড়া site এর solar panel এর daily output কত?",
+    "semantic",
+    false,
+    0.7252996112621267,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6908764790434695,
+    null,
+    "মোংলা site এর conveyor belt এর running hours limit কত?",
+    "semantic",
+    false,
+    0.6908764790434695,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6585285538350464,
+    null,
+    "বরিশাল site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.6585285538350464,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.684588011611693,
+    null,
+    "দিনাজপুর site এর conveyor belt এর insured value কত?",
+    "semantic",
+    false,
+    0.684588011611693,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7534551169760472,
+    null,
+    "রংপুর site এর weighbridge এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7534551169760472,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7484948113119848,
+    null,
+    "যশোর site এর generator এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.7484948113119848,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7036734034273541,
+    null,
+    "দিনাজপুর site এর generator এর daily output কত?",
+    "semantic",
+    false,
+    0.7036734034273541,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6814848384186142,
+    null,
+    "বরিশাল site এর forklift এর annual maintenance budget কত?",
+    "semantic",
+    false,
+    0.6814848384186142,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.724203206886103,
+    null,
+    "সিলেট site এর water pump এর running hours limit কত?",
+    "semantic",
+    false,
+    0.724203206886103,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6974731862342327,
+    null,
+    "রংপুর site এর conveyor belt এর insured value কত?",
+    "semantic",
+    false,
+    0.6974731862342327,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6510449154373518,
+    null,
+    "কুমিল্লা site এর conveyor belt এর daily output কত?",
+    "semantic",
+    false,
+    0.6510449154373518,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.6971719261706536,
+    null,
+    "সিলেট site এর forklift এর insured value কত?",
+    "semantic",
+    false,
+    0.6971719261706536,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0.7223790495617929,
+    null,
+    "রংপুর site এর weighbridge এর daily output কত?",
+    "semantic",
+    false,
+    0.7223790495617929,
+    null,
+    "mix"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1605-06?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1207-03?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1624-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1297-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1193-07?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1539-08?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1025-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1347-02?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1050-08?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1128-12?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the annual maintenance budget for asset EQ-1150-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1634-12?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1158-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1062-11?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the running hours limit for asset EQ-1119-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1592-02?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the insured value for asset EQ-1048-04?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1146-06?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the daily output for asset EQ-1427-03?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0,
+    null,
+    "What is the annual maintenance budget for asset EQ-1029-01?",
+    "table",
+    false,
+    0,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6945162485935429,
+    null,
+    "রংপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.6945162485935429,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6932904765114214,
+    null,
+    "কুমিল্লা এর বয়লার এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.6932904765114214,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6904713259525306,
+    null,
+    "বগুড়া এর বয়লার এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6904713259525306,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5381805264177244,
+    null,
+    "মোংলা এর হিমাগার এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.5381805264177244,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7445661814243454,
+    null,
+    "দিনাজপুর এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7445661814243454,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6926354263159209,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6926354263159209,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7609482683595596,
+    null,
+    "দিনাজপুর এর কনভেয়র বেল্ট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.7609482683595596,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7544615807299105,
+    null,
+    "রংপুর এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7544615807299105,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6146911769429879,
+    null,
+    "মোংলা এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6146911769429879,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6841068882753001,
+    null,
+    "বরিশাল এর জেনারেটর এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+    "cross_language",
+    false,
+    0.6841068882753001,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7021376259397086,
+    null,
+    "রংপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7021376259397086,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7035681860003167,
+    null,
+    "কুমিল্লা এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7035681860003167,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6368230837192533,
+    null,
+    "সিলেট এর ওজন সেতু এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.6368230837192533,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5889892775766086,
+    null,
+    "যশোর এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.5889892775766086,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7836685211556026,
+    null,
+    "মোংলা এর ফর্কলিফট এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7836685211556026,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6926592808064079,
+    null,
+    "রংপুর এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6926592808064079,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7115479423445662,
+    null,
+    "বগুড়া এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7115479423445662,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6072160764127468,
+    null,
+    "যশোর এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+    "cross_language",
+    false,
+    0.6072160764127468,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6087513355169175,
+    null,
+    "রংপুর এর জেনারেটর এর চলার সময়সীমা কত?",
+    "cross_language",
+    false,
+    0.6087513355169175,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7894512936848214,
+    null,
+    "দিনাজপুর এর বয়লার এর বীমাকৃত মূল্য কত?",
+    "cross_language",
+    false,
+    0.7894512936848214,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6552589677780473,
+    null,
+    "How much is the daily output for the Dinajpur water pump?",
+    "cross_language",
+    false,
+    0.6552589677780473,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6701006893111794,
+    null,
+    "How much is the daily output for the Jashore cold storage?",
+    "cross_language",
+    false,
+    0.6701006893111794,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7217913838883959,
+    null,
+    "How much is the insured value for the Bogura water pump?",
+    "cross_language",
+    false,
+    0.7217913838883959,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7353849347495942,
+    null,
+    "How much is the insured value for the Dinajpur solar panel?",
+    "cross_language",
+    false,
+    0.7353849347495942,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7310134754971381,
+    null,
+    "How much is the annual maintenance budget for the Bogura generator?",
+    "cross_language",
+    false,
+    0.7310134754971381,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.741963280760615,
+    null,
+    "How much is the annual maintenance budget for the Barishal water pump?",
+    "cross_language",
+    false,
+    0.741963280760615,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.7797892851719156,
+    null,
+    "How much is the insured value for the Mongla solar panel?",
+    "cross_language",
+    false,
+    0.7797892851719156,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6579365578669031,
+    null,
+    "How much is the running hours limit for the Mongla boiler?",
+    "cross_language",
+    false,
+    0.6579365578669031,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6373538307353419,
+    null,
+    "সিলেটর ফর্কলিফট সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6373538307353419,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6029528689157749,
+    null,
+    "রংপুরর ফর্কলিফট ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6029528689157749,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6156700701885404,
+    null,
+    "কুমিল্লার ওজন সেতু ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6156700701885404,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7479073647243585,
+    null,
+    "দিনাজপুরর বয়লার কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.7479073647243585,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6607327184641364,
+    null,
+    "বগুড়ার পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6607327184641364,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.596282829965451,
+    null,
+    "কুমিল্লার বয়লার ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.596282829965451,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.7263710357592418,
+    null,
+    "মোংলার ফর্কলিফট কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.7263710357592418,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6029329966131184,
+    null,
+    "মোংলার হিমাগার কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.6029329966131184,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.738723718887592,
+    null,
+    "দিনাজপুরর ফর্কলিফট কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.738723718887592,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6766721500877432,
+    null,
+    "যশোরর সৌর প্যানেল সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6766721500877432,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6986579230409176,
+    null,
+    "রংপুরর বয়লার দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6986579230409176,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5877463172017325,
+    null,
+    "যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.5877463172017325,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.48771697711386536,
+    null,
+    "বরিশালর হিমাগার দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.48771697711386536,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6266789971390287,
+    null,
+    "দিনাজপুরর ওজন সেতু সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6266789971390287,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.5568701049403011,
+    null,
+    "যশোরর জেনারেটর দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.5568701049403011,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6823407513275466,
+    null,
+    "দিনাজপুরর হিমাগার ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6823407513275466,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6091997470425918,
+    null,
+    "বরিশালর জেনারেটর ঠিকঠাক রাখতে প্রতি বছর কত টাকা বরাদ্দ?",
+    "new_wording",
+    false,
+    0.6091997470425918,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6030027566366667,
+    null,
+    "সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+    "new_wording",
+    false,
+    0.6030027566366667,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6331383427668014,
+    null,
+    "বগুড়ার জেনারেটর দিনে কতটা উৎপাদন করে?",
+    "new_wording",
+    false,
+    0.6331383427668014,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.6944839873138572,
+    null,
+    "কুমিল্লার পানির পাম্প কত টাকার বিমা করা আছে?",
+    "new_wording",
+    false,
+    0.6944839873138572,
+    null,
+    "bn>en"
+   ],
+   [
+    false,
+    0,
+    0.724204817370148,
+    null,
+    "After how many hours of operation must the solar panel at Bogura stop?",
+    "new_wording",
+    false,
+    0.724204817370148,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.673873530024771,
+    null,
+    "If the cold storage at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.673873530024771,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7060977806400203,
+    null,
+    "In one day, how much does the cold storage in Barishal deliver?",
+    "new_wording",
+    false,
+    0.7060977806400203,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6280337804173743,
+    null,
+    "How much money is set aside every year to keep the water pump at Rangpur in working order?",
+    "new_wording",
+    false,
+    0.6280337804173743,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6668416256278221,
+    null,
+    "How much money is set aside every year to keep the conveyor belt at Dinajpur in working order?",
+    "new_wording",
+    false,
+    0.6668416256278221,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.706830330127033,
+    null,
+    "In one day, how much does the generator in Bogura deliver?",
+    "new_wording",
+    false,
+    0.706830330127033,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6647021060585084,
+    null,
+    "How much money is set aside every year to keep the weighbridge at Sylhet in working order?",
+    "new_wording",
+    false,
+    0.6647021060585084,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6728238085582232,
+    null,
+    "In one day, how much does the generator in Rangpur deliver?",
+    "new_wording",
+    false,
+    0.6728238085582232,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6585612327057536,
+    null,
+    "After how many hours of operation must the generator at Rangpur stop?",
+    "new_wording",
+    false,
+    0.6585612327057536,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7013476420398319,
+    null,
+    "After how many hours of operation must the solar panel at Jashore stop?",
+    "new_wording",
+    false,
+    0.7013476420398319,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5960023986458094,
+    null,
+    "If the weighbridge at Sylhet were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.5960023986458094,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6972020088205398,
+    null,
+    "After how many hours of operation must the weighbridge at Cumilla stop?",
+    "new_wording",
+    false,
+    0.6972020088205398,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6489652625325791,
+    null,
+    "After how many hours of operation must the cold storage at Sylhet stop?",
+    "new_wording",
+    false,
+    0.6489652625325791,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6739392520752175,
+    null,
+    "If the forklift at Dinajpur were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6739392520752175,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.708868565739562,
+    null,
+    "If the forklift at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.708868565739562,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5841395176097807,
+    null,
+    "If the water pump at Dinajpur were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.5841395176097807,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6932990500082632,
+    null,
+    "After how many hours of operation must the weighbridge at Dinajpur stop?",
+    "new_wording",
+    false,
+    0.6932990500082632,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.611792099522329,
+    null,
+    "In one day, how much does the water pump in Rangpur deliver?",
+    "new_wording",
+    false,
+    0.611792099522329,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.7141473658419693,
+    null,
+    "How much money is set aside every year to keep the weighbridge at Cumilla in working order?",
+    "new_wording",
+    false,
+    0.7141473658419693,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6440412935215012,
+    null,
+    "In one day, how much does the generator in Jashore deliver?",
+    "new_wording",
+    false,
+    0.6440412935215012,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6252467541511627,
+    null,
+    "How much money is set aside every year to keep the generator at Bogura in working order?",
+    "new_wording",
+    false,
+    0.6252467541511627,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6631664583139629,
+    null,
+    "If the water pump at Bogura were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6631664583139629,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6440118869528053,
+    null,
+    "If the solar panel at Mongla were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.6440118869528053,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.58389511472599,
+    null,
+    "If the conveyor belt at Barishal were destroyed, for what sum is it covered?",
+    "new_wording",
+    false,
+    0.58389511472599,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6616981756398578,
+    null,
+    "In one day, how much does the boiler in Mongla deliver?",
+    "new_wording",
+    false,
+    0.6616981756398578,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6819894625621855,
+    null,
+    "After how many hours of operation must the cold storage at Jashore stop?",
+    "new_wording",
+    false,
+    0.6819894625621855,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6730487666003595,
+    null,
+    "How much money is set aside every year to keep the water pump at Barishal in working order?",
+    "new_wording",
+    false,
+    0.6730487666003595,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.6583447838097904,
+    null,
+    "In one day, how much does the water pump in Sylhet deliver?",
+    "new_wording",
+    false,
+    0.6583447838097904,
+    null,
+    "en>bn"
+   ],
+   [
+    false,
+    0,
+    0.5208749944726603,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Bogura?",
+    "paraphrase",
+    false,
+    0.5208749944726603,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.49953473438705553,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Cumilla?",
+    "paraphrase",
+    false,
+    0.49953473438705553,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5642799040467835,
+    null,
+    "What is the longest time it may operate of the sunlight electricity panel in Mongla?",
+    "paraphrase",
+    false,
+    0.5642799040467835,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5500473036039575,
+    null,
+    "What is the production per day of the refrigerated warehouse in Bogura?",
+    "paraphrase",
+    false,
+    0.5500473036039575,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5213529324383868,
+    null,
+    "What is the yearly upkeep money of the backup power unit in Cumilla?",
+    "paraphrase",
+    false,
+    0.5213529324383868,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5727263346856958,
+    null,
+    "What is the production per day of the steam-making unit in Bogura?",
+    "paraphrase",
+    false,
+    0.5727263346856958,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.47977056181993,
+    null,
+    "What is the yearly upkeep money of the truck weighing scale in Sylhet?",
+    "paraphrase",
+    false,
+    0.47977056181993,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5954146286534764,
+    null,
+    "What is the production per day of the backup power unit in Bogura?",
+    "paraphrase",
+    false,
+    0.5954146286534764,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5860424729513296,
+    null,
+    "What is the amount covered by insurance of the steam-making unit in Dinajpur?",
+    "paraphrase",
+    false,
+    0.5860424729513296,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6188042683760979,
+    null,
+    "What is the amount covered by insurance of the sunlight electricity panel in Rangpur?",
+    "paraphrase",
+    false,
+    0.6188042683760979,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.4431061275983904,
+    null,
+    "What is the longest time it may operate of the backup power unit in Rangpur?",
+    "paraphrase",
+    false,
+    0.4431061275983904,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5710489537838273,
+    null,
+    "What is the amount covered by insurance of the pallet lifting truck in Dinajpur?",
+    "paraphrase",
+    false,
+    0.5710489537838273,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5195483687785343,
+    null,
+    "What is the production per day of the machine that moves water in Jashore?",
+    "paraphrase",
+    false,
+    0.5195483687785343,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.4854598869273247,
+    null,
+    "What is the longest time it may operate of the truck weighing scale in Dinajpur?",
+    "paraphrase",
+    false,
+    0.4854598869273247,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6294292856600168,
+    null,
+    "What is the longest time it may operate of the sunlight electricity panel in Bogura?",
+    "paraphrase",
+    false,
+    0.6294292856600168,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.45671451253084894,
+    null,
+    "What is the longest time it may operate of the pallet lifting truck in Sylhet?",
+    "paraphrase",
+    false,
+    0.45671451253084894,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5966972767608564,
+    null,
+    "What is the amount covered by insurance of the refrigerated warehouse in Mongla?",
+    "paraphrase",
+    false,
+    0.5966972767608564,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.5025572363453683,
+    null,
+    "What is the yearly upkeep money of the pallet lifting truck in Rangpur?",
+    "paraphrase",
+    false,
+    0.5025572363453683,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.6087828618951437,
+    null,
+    "What is the amount covered by insurance of the machine that moves water in Cumilla?",
+    "paraphrase",
+    false,
+    0.6087828618951437,
+    null,
+    "en"
+   ],
+   [
+    false,
+    0,
+    0.538027621544036,
+    null,
+    "What is the production per day of the machine that moves water in Rangpur?",
+    "paraphrase",
+    false,
+    0.538027621544036,
+    null,
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6623872253156896,
+    null,
+    "What is the annual maintenance budget of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.6623872253156896,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6432486099815334,
+    null,
+    "What is the annual maintenance budget of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.6432486099815334,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5966625546360761,
+    null,
+    "What is the daily output of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.5966625546360761,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5293873428740322,
+    null,
+    "What is the daily output of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.5293873428740322,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.650795827727665,
+    null,
+    "What is the insured value of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.650795827727665,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6337451880584074,
+    null,
+    "What is the insured value of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.6337451880584074,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.6120537514433428,
+    null,
+    "What is the running hours limit of the boiler in Khulna?",
+    "no_answer",
+    false,
+    0.6120537514433428,
+    "other place",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.5856882765961207,
+    null,
+    "What is the running hours limit of the tractor in Mongla?",
+    "no_answer",
+    false,
+    0.5856882765961207,
+    "other thing",
+    "en"
+   ],
+   [
+    true,
+    0,
+    0.17637010724018534,
+    null,
+    "Who won the football world cup in 1998?",
+    "no_answer",
+    false,
+    0.17637010724018534,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.6046868918497195,
+    null,
+    "asset EQ-9999999",
+    "no_answer",
+    false,
+    0.6046868918497195,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.1588700942463049,
+    null,
+    "What is the capital of Peru?",
+    "no_answer",
+    false,
+    0.1588700942463049,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.3842568234142601,
+    null,
+    "বিরিয়ানি রান্নার নিয়ম কী?",
+    "no_answer",
+    false,
+    0.3842568234142601,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.29378226367454446,
+    null,
+    "Which vitamins are in an orange?",
+    "no_answer",
+    false,
+    0.29378226367454446,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.23070805283819637,
+    null,
+    "Explain the theory of relativity",
+    "no_answer",
+    false,
+    0.23070805283819637,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.37682345026964587,
+    null,
+    "symptoms of dengue fever",
+    "no_answer",
+    false,
+    0.37682345026964587,
+    "other subject",
+    "xx"
+   ],
+   [
+    true,
+    0,
+    0.36696194881442357,
+    null,
+    "আমার ব্যাংক হিসাব কীভাবে খুলব?",
+    "no_answer",
+    false,
+    0.36696194881442357,
+    "other subject",
+    "xx"
+   ]
+  ]
+ }
+]

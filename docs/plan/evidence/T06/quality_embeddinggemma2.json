@@ -1,0 +1,25 @@
+{
+ "model": "embeddinggemma2",
+ "bn": {
+  "queries": 40,
+  "passages": 240,
+  "hit1": 0.825,
+  "hit5": 0.925,
+  "mrr10": 0.869,
+  "passages_per_s": 0.63,
+  "chars_per_s": 308,
+  "query_ms_p50": 206,
+  "query_ms_p95": 398
+ },
+ "en": {
+  "queries": 40,
+  "passages": 240,
+  "hit1": 0.7,
+  "hit5": 0.875,
+  "mrr10": 0.777,
+  "passages_per_s": 0.66,
+  "chars_per_s": 366,
+  "query_ms_p50": 345,
+  "query_ms_p95": 810
+ }
+}

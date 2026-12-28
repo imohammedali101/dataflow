@@ -1,0 +1,93 @@
+ok   newer: price list v2.docx | price list v2.0.docx 
+ok   newer: policy v1.docx | policy v1.0.docx 
+ok   newer: rules v1.10.docx | rules v1.9.docx 
+ok   newer: rules v3.docx | rules v2.docx 
+ok   newer: rules draft v3.docx | rules final v2.docx 
+ok   newer: valve rev 3 drawing 2024-01-05.pdf | valve rev 2 drawing 2024-06-05.pdf 
+ok   newer: tariff 2024-25.xlsx | tariff 2025-26.xlsx 
+ok   newer: নীতিমালা সংস্করণ ১০.docx | নীতিমালা সংস্করণ ৯.docx 
+ok   newer: price list (new).docx | price list.docx 
+ok   newer: price list old.docx | price list.docx 
+ok   newer: New York office.docx | York office.docx 
+ok   newer: pump v220.docx | pump v380.docx 
+ok   newer: contract 01.02.2025.docx | contract 02.01.2025.docx 
+ok   the same name but for its age: price list v2.docx | price list v2.0.docx 
+ok   the same name but for its age: Rent agreement New Market.docx | Rent agreement Mirpur.docx 
+ok   the same name but for its age: New York office rules.docx | Dhaka office rules.docx 
+ok   the same name but for its age: rules draft v3.docx | rules final v2.docx 
+ok   the same name but for its age: pump 1200 v220.docx | pump 1200 v380.docx 
+ok   the same name but for its age: Notes 12-10-2024.docx | notes_10-12-2024.docx 
+ok   the same name but for its age: নীতিমালা (নতুন).docx | নীতিমালা.docx 
+ok   the same name but for its age: list (1).docx | list.docx 
+ok   two things with other names: neither is newer 
+ok   a copy that differs in spaces and separators is a duplicate 
+ok   a copy that differs in a minus sign is a changed copy 
+ok   a copy that differs in brackets is a changed copy 
+ok   a copy that differs in a point is a changed copy 
+ok   a copy that differs in a vowel sign is a changed copy 
+ok   a difference far behind in a sentence is shown 
+ok   not the same wording: rate .5 percent | rate 5 percent 
+ok   not the same wording: discount 5% | discount 5 
+ok   not the same wording: pay $500 | pay €500 
+ok   not the same wording: p < 5 | p > 5 
+ok   not the same wording: ~~900~~ 700 | 900 ~~700~~ 
+ok   not the same wording: ☑ approved ☐ refused | ☐ approved ☑ refused 
+ok   not the same wording: 1,5 metre | 15 metre 
+ok   not the same wording: grade A+ | grade A- 
+ok   not the same wording: grade A- | grade A 
+ok   the same wording: −5 | -5 
+ok   the same wording: - 5 | -5 
+ok   the same wording: ( 500 ) | (500) 
+ok   the same wording: 5 % | 5% 
+ok   the same wording: ৫০০ | 500 
+ok   the same wording: 1,25,000 | 125000 
+ok   the same wording: hose | 5 | hose; 5 
+ok   the same wording: .5 | 0.5 
+ok   receipts by day: a later one does not replace an earlier one 
+ok   minutes by day: a later one does not replace an earlier one 
+ok   years: a later one does not replace an earlier one 
+ok   fiscal years: a later one does not replace an earlier one 
+ok   two papers with one code: a later one does not replace an earlier one 
+ok   version 2 does replace version 1 
+ok   two days are marked as such 
+ok   newer: contract v2.docx | contract final.docx 
+ok   newer: plan v3.docx | plan 2025.docx 
+ok   1,250 and 1250.00 do not contradict each other 
+ok   1,250 and 1300 do 
+ok   a sentence that one document says with several numbers contradicts nothing 
+ok   a translation is not also a reference 
+ok   70 letters (restricted) do not hide a translation 
+ok   70 letters (deleted) do not hide a translation 
+ok   70 letters (collection) do not hide a translation 
+ok   210 closed copies do not turn a changed copy into a duplicate 
+ok   and there is a limit for them 
+ok   what came in while a document was deleted is connected with it afterwards 
+ok   Budget 2024-25 final.docx does not replace Budget 2023-24 draft.docx 
+ok   Board minutes 2025-05-14 final.docx does not replace Board minutes 2025-03-12 draft.docx 
+ok   Annual audit 2024 v2.pdf does not replace Annual audit 2023 v1.pdf 
+ok   Budget 2024-25 revised.xlsx does not replace Budget 2023-24.xlsx 
+ok   বাজেট ২০২৪ চূড়ান্ত.docx does not replace বাজেট ২০২৩ খসড়া.docx 
+ok   Salary sheet February 2025 final.xlsx does not replace Salary sheet January 2025 draft.xlsx 
+ok   Purchase order PO-1202.pdf does not replace Purchase order PO-1201.pdf 
+ok   Invoice 102.pdf does not replace Invoice 101.pdf 
+ok   Lease flat 4 v2.docx does not replace Lease flat 3 v1.docx 
+ok   Quotation Karim Traders v2.docx does not replace Quotation Rahim Traders v1.docx 
+ok   Chapter 2 final.docx does not replace Chapter 1 draft.docx 
+ok   Safety rules.docx replaces Safety rules old.docx, also with much new text 
+ok   Safety rules (new).docx replaces Safety rules.docx, also with much new text 
+ok   Safety rules.docx replaces Safety rules obsolete.docx, also with much new text 
+ok   Safety rules v2.docx replaces Safety rules v1.docx, also with much new text 
+ok   Safety_rules_v2.docx replaces Safety_rules_v1.docx, also with much new text 
+ok   Safety rules V2 2024-06-01.docx replaces Safety rules V1 2024-01-01.docx, also with much new text 
+ok   Safety rules final.docx replaces Safety rules draft.docx, also with much new text 
+ok   নিরাপত্তা নীতিমালা চূড়ান্ত.docx replaces নিরাপত্তা নীতিমালা খসড়া.docx, also with much new text 
+ok   নিরাপত্তা নীতিমালা হালনাগাদ.docx replaces নিরাপত্তা নীতিমালা.docx, also with much new text 
+ok   নিরাপত্তা নীতিমালা.docx replaces নিরাপত্তা নীতিমালা পুরাতন.docx, also with much new text 
+ok   নিরাপত্তা নীতিমালা সংস্করণ ২.docx replaces নিরাপত্তা নীতিমালা সংস্করণ ১.docx, also with much new text 
+ok   a later date in the name is named, no more 
+ok   price list v2 replaces v1 when 25% of the prices are new 
+ok   price list v2 replaces v1 when 75% of the prices are new 
+ok   price list v2 replaces v1 when 100% of the prices are new 
+ok   two counts of the same articles on two days are not versions 
+ok   few links to closed documents are kept 
+failed 0 of 92

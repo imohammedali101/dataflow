@@ -1,0 +1,119 @@
+ok   control: both can be found (waited 2.28 s)  6s
+ok   isolated and restricted  11s
+ok   a change that is undone does not bring the isolated paragraph back  15s
+ok   old content of a restricted document under a new name is closed  15s
+ok   nor does an invisible character help  15s
+ok   undone_change: the system is not locked  16s
+ok   control: the sheet can be found  20s
+ok   a page number of another version is never used  24s
+ok   and the owner is told  25s
+ok   said again, the rest comes back without it  26s
+ok   isolate_while_a_change_waits: the system is not locked  26s
+ok   control: the document is found  31s
+ok   only the right "excerpt" on a linked document: answers go on  31s
+ok   and with "excerpt" alone it is not named  31s
+ok   only the right "search" on a linked document: answers go on  32s
+ok   and with "search" alone it is not named  32s
+ok   one right taken away on the sister: answers go on  32s
+ok   rights_on_linked_documents: the system is not locked  33s
+ok   two questions, each answered in another edition: both answers are there  39s
+ok   two_editions: the system is not locked  39s
+ok   control: erased for good while the new version is written  76s
+ok   nothing of the text is left  85s
+ok   the words that marked an isolated section are kept nowhere  95s
+ok   purge_while_writing: the system is not locked  95s
+ok   one enormous value: answers stay small and the gateway goes on  195s
+ok   316 abandoned questions: another person still gets answers (middle 1085, longest 1197 ms)  217s
+ok   and search by meaning is back within 2.5 s (before 718 ms)  217s
+[[1.2, 1201, False], [2.5, 755, False]]
+ok   six abandoned calculations do not go on (others 311 ms, processor 1% after 3 s)  224s
+ok   one_person_against_all: the system is not locked  225s
+ok   not supported: The profit was 500 taka.  231s
+ok   not supported: 31 people died and 1003 were injured.  231s
+ok   not supported: There were 44 cases and 12 deaths.  231s
+ok   not supported: The price was -$250.  231s
+ok   not supported: It has 1987 members.  231s
+ok   not supported: The report says ‘the shop earned a very large profit’ this year.  231s
+ok   not supported: The report says „the shop earned a very large profit“ this year.  231s
+ok   supported: The result was -500 taka.  231s
+ok   supported: The price was $250.  231s
+ok   supported: The meeting was on 2026-03-31.  231s
+ok   supported: The machine is EQ-1003.  231s
+ok   supported_or_not: the system is not locked  231s
+ok   two tables below each other are two tables: stacked.xlsx  239s
+ok   two tables below each other are two tables: stacked.csv  240s
+ok   one table with an empty line stays one  241s
+ok   a row with the total is not added without a word: t1.csv  241s
+ok   a row with the total is not added without a word: t2.csv  242s
+ok   a row with the total is not added without a word: t3.csv  242s
+ok   a row with the total is not added without a word: t4.csv  242s
+ok   a quotation mark that is never closed: the owner looks at it first  243s
+ok   the long minus sign is a minus  243s
+ok   markdown: empty first cell and \| stay in their columns  244s
+ok   json: a name given twice keeps both values  244s
+ok   totals: the system is not locked  245s
+ok   found: EQ-1777  251s
+ok   found: finance officer  251s
+ok   found: investment  251s
+ok   found: 10kg  251s
+ok   found: 500ml glue  251s
+ok   found: ১০কেজি  251s
+ok   found: COVID-19  251s
+ok   words: the system is not locked  251s
+ok   plain.pdf: every line once, the table once, 10⁶ is not 106  260s
+ok   plain.pdf: every place lies on the page  260s
+ok   plain.pdf: the table can be calculated  261s
+ok   crop.pdf: every line once, the table once, 10⁶ is not 106  261s
+ok   crop.pdf: every place lies on the page  261s
+ok   crop.pdf: the table can be calculated  262s
+ok   half.pdf: every line once, the table once, 10⁶ is not 106  262s
+ok   half.pdf: every place lies on the page  262s
+ok   half.pdf: the table can be calculated  263s
+ok   turn90.pdf: every line once, the table once, 10⁶ is not 106  264s
+ok   turn90.pdf: every place lies on the page  264s
+ok   turn90.pdf: the table can be calculated  264s
+ok   turn180.pdf: every line once, the table once, 10⁶ is not 106  265s
+ok   turn180.pdf: every place lies on the page  265s
+ok   turn180.pdf: the table can be calculated  266s
+ok   turn270.pdf: every line once, the table once, 10⁶ is not 106  266s
+ok   turn270.pdf: every place lies on the page  266s
+ok   turn270.pdf: the table can be calculated  267s
+ok   side90.pdf: every line once, the table once, 10⁶ is not 106  268s
+ok   side90.pdf: every place lies on the page  268s
+ok   side90.pdf: the table can be calculated  268s
+ok   side180.pdf: every line once, the table once, 10⁶ is not 106  269s
+ok   side180.pdf: every place lies on the page  269s
+ok   side180.pdf: the table can be calculated  270s
+ok   side270.pdf: every line once, the table once, 10⁶ is not 106  270s
+ok   side270.pdf: every place lies on the page  270s
+ok   side270.pdf: the table can be calculated  271s
+ok   an isolated part of such a page takes its table with it  282s
+ok   pdf_pages: the system is not locked  283s
+ok   control: the section can be read  299s
+ok   a section inside it is hidden at once  312s
+ok   and after the cut, also from old citations; the rest is back  313s
+ok   control: page 1 can be read  323s
+ok   a name used again does not show the old part  339s
+ok   nor later; the new part can be read  340s
+ok   sections_of_one_document: the system is not locked  340s
+ok   control  346s
+ok   formulas that use the sheet are named  347s
+ok   a file that holds the same rows is closed too  349s
+ok   a second part: the owner is told that formulas could not be looked at  349s
+ok   copy_of_a_section: the system is not locked  350s
+ok   control: both are named with all rights  359s
+ok   related does not name what may not be searched  359s
+ok   nor does a calculation over all files  359s
+ok   named_only_if_found: the system is not locked  360s
+ok   a part of a table with 40,000 rows is cut in 31 s, a small file waits 6 s  414s
+ok   and exactly this part is missing  416s
+ok   long_table: the system is not locked  417s
+ok   the stored original is gone  437s
+ok   a backup after erasing is complete  447s
+ok   going back does not bring the erased original back  461s
+ok   erased_and_backup: the system is not locked  462s
+ok   control  475s
+ok   a sheet in front of it: still closed  483s
+ok   after going back to a copy from before: closed  514s
+ok   restored_before_isolate: the system is not locked  515s
+failed 0 of 117

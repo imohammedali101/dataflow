@@ -1,0 +1,42 @@
+{
+ "client": "python mcp 2.4.1",
+ "server": "knowledge",
+ "protocol": "2025-11-25",
+ "tools": [
+  "check_answer",
+  "fetch",
+  "list_documents",
+  "related",
+  "search",
+  "table_query",
+  "verify_quote"
+ ],
+ "schemas": true,
+ "search": [
+  "copy_of_record_EQ-1001.docx",
+  "Water Pump record EQ-1001\nThe water pump EQ-1001 at the Bogura site has an annual maintenance budget of 640,785 BDT.\nVis",
+  [
+   {
+    "paragraph": 1
+   }
+  ]
+ ],
+ "same_text_in_fetch": true,
+ "check": [
+  [
+   "eq-1001",
+   "supported"
+  ],
+  [
+   "640785",
+   "supported"
+  ],
+  [
+   "640786",
+   "not_found"
+  ]
+ ],
+ "documents": 18,
+ "total": "1902751",
+ "pass": true
+}

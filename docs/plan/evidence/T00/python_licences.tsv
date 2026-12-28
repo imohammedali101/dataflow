@@ -1,0 +1,82 @@
+annotated-types	0.8.0	MIT
+anyio	4.16.0	MIT
+attrs	26.1.0	MIT
+beautifulsoup4	4.15.0	MIT License
+bnunicodenormalizer	0.1.7	MIT License
+brotli	1.2.1	MIT
+certifi	2026.11.20	Mozilla Public License 2.0 (MPL 2.0)
+cffi	2.1.1	MIT-0
+charset-normalizer	3.5.3	MIT
+click	8.5.1	BSD-3-Clause
+contourpy	1.4.0	BSD-3-Clause
+cryptography	51.0.1	Apache-2.0 OR BSD-3-Clause
+cssselect2	0.10.1	BSD License
+cycler	0.12.1	BSD License
+duckdb	2.0.1	MIT License
+et_xmlfile	2.0.0	MIT License
+filelock	4.7.0	MIT
+flatbuffers	26.12.11	Apache 2.0
+fonttools	4.69.1	MIT
+fsspec	2026.9.0	BSD-3-Clause
+h11	0.16.0	MIT License
+hf-xet	1.8.2	Apache-2.0
+httpcore	1.0.9	BSD-3-Clause
+httpcore2	2.18.2	BSD-3-Clause
+httpx	0.29.0	BSD-3-Clause
+httpx2	2.18.2	BSD-3-Clause
+huggingface_hub	2.8.0	Apache Software License
+idna	3.22	BSD-3-Clause
+jsonschema	4.26.0	MIT
+jsonschema-specifications	2025.9.1	MIT
+kiwisolver	1.5.1	BSD License
+lxml	6.2.1	BSD-3-Clause
+matplotlib	3.11.2	Python Software Foundation License
+mcp	2.4.1	MIT License
+mcp-types	2.4.1	MIT License
+numpy	2.5.5	BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+onnxruntime	1.32.0	MIT License
+openpyxl	3.1.5	MIT License
+opentelemetry-api	1.46.2	Apache-2.0
+packaging	26.4	Apache-2.0 OR BSD-2-Clause
+pdfminer.six	20260107	MIT
+pdfplumber	0.11.11	MIT License
+pillow	13.0.0	MIT-CMU
+pip	25.0.1	MIT License
+protobuf	7.37.1	BSD-3-Clause
+psutil	7.2.2	BSD-3-Clause
+pycparser	3.12	BSD-3-Clause
+pydantic	2.14.4	MIT
+pydantic_core	2.50.5	MIT
+pydyf	0.13.0	BSD License
+PyJWT	2.15.1	MIT
+PyMySQL	1.2.4	MIT
+pyparsing	3.3.4	MIT
+pypdfium2	5.16.0	BSD-3-Clause, Apache-2.0, dependency licenses
+pyphen	0.19.0	GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1
+python-dateutil	4.0.0	BSD-3-Clause
+python-docx	1.2.0	MIT License
+python-multipart	0.0.37	Apache-2.0
+python-pptx	1.0.2	MIT License
+PyYAML	6.0.5	MIT License
+RapidFuzz	4.0.1	MIT
+referencing	0.37.0	MIT
+requests	2.34.2	Apache Software License
+rpds-py	2026.9.1	MIT
+soupsieve	4.1.6	MIT
+sse-starlette	4.0.1	BSD-3-Clause
+starlette	1.11.2	BSD-3-Clause
+tinycss2	1.5.1	BSD License
+tinyhtml5	2.1.0	MIT License
+tokenizers	1.0.0	?
+tqdm	4.70.2	MPL-2.0 AND MIT
+truststore	0.10.5	MIT
+typing-inspection	0.4.5	MIT
+typing_extensions	4.16.0	PSF-2.0
+tzdata	2026.6	Apache-2.0
+urllib3	2.8.1	MIT
+uvicorn	0.58.0	BSD-3-Clause
+weasyprint	70.0	BSD License
+webencodings	0.6.1	BSD License
+xlrd	2.0.2	BSD License
+xlsxwriter	3.3.7	BSD-2-Clause
+zopfli	0.4.3	Apache Software License

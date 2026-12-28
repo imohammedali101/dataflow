@@ -1,0 +1,52 @@
+{
+ "checks": [
+  [
+   "right values are supported",
+   true,
+   "76/76"
+  ],
+  [
+   "one changed digit is always noticed",
+   true,
+   "76/76"
+  ],
+  [
+   "true quotations pass",
+   true,
+   "76/76"
+  ],
+  [
+   "changed quotations fail",
+   true,
+   "76/76"
+  ],
+  [
+   "the picture itself is returned",
+   true,
+   [
+    "text",
+    "image"
+   ]
+  ],
+  [
+   "and only when asked for",
+   true,
+   null
+  ],
+  [
+   "no picture of a restricted document",
+   true,
+   null
+  ],
+  [
+   "older and newer versions are named together",
+   true,
+   "27/27"
+  ],
+  [
+   "changed values are shown with both numbers",
+   true,
+   "11/12"
+  ]
+ ]
+}

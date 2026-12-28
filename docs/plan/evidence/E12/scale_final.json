@@ -1,0 +1,314 @@
+[
+ {
+  "stage": "s1",
+  "files": 2001,
+  "steps": {
+   "active": 2001
+  },
+  "copied_s": 39,
+  "readable_s": 884,
+  "by_meaning_s": 884,
+  "files_per_hour": 8149,
+  "during": {
+   "ai_translates": {
+    "n": 340,
+    "mean": 98.8,
+    "p50": 88.8,
+    "p95": 193.7,
+    "p99": 294.0,
+    "max": 309
+   },
+   "local": {
+    "n": 341,
+    "mean": 497.9,
+    "p50": 432.6,
+    "p95": 944.4,
+    "p99": 1321.0,
+    "max": 1705
+   }
+  },
+  "documents": 3086,
+  "passages": 4233,
+  "after": {
+   "1_ai_translates": {
+    "n": 100,
+    "mean": 29.3,
+    "p50": 28.3,
+    "p95": 39.9,
+    "p99": 51.6,
+    "max": 52,
+    "failed": 0
+   },
+   "1_local": {
+    "n": 100,
+    "mean": 224.7,
+    "p50": 212.9,
+    "p95": 374.5,
+    "p99": 427.5,
+    "max": 428,
+    "failed": 0
+   },
+   "3_ai_translates": {
+    "n": 120,
+    "mean": 69.6,
+    "p50": 68.5,
+    "p95": 87.2,
+    "p99": 95.4,
+    "max": 101,
+    "failed": 0
+   },
+   "3_local": {
+    "n": 120,
+    "mean": 441.4,
+    "p50": 414.2,
+    "p95": 681.9,
+    "p99": 728.3,
+    "max": 742,
+    "failed": 0
+   }
+  },
+  "memory": {
+   "kgt-gateway-1": "40.04MiB / 1.172GiB 0.42%",
+   "kgt-importer-1": "97.82MiB / 1.074GiB 0.09%",
+   "kgt-brain-1": "877.9MiB / 1.367GiB 0.02%",
+   "kgt-reader-1": "52.77MiB / 1.758GiB 0.04%",
+   "kgt-vectors-1": "57.23MiB / 900MiB 0.04%"
+  },
+  "disk": "43 MB",
+  "links": 3029
+ },
+ {
+  "stage": "s2",
+  "files": 2001,
+  "steps": {
+   "active": 2001
+  },
+  "copied_s": 38,
+  "readable_s": 926,
+  "by_meaning_s": 926,
+  "files_per_hour": 7779,
+  "during": {
+   "ai_translates": {
+    "n": 359,
+    "mean": 97.0,
+    "p50": 82.4,
+    "p95": 188.8,
+    "p99": 248.6,
+    "max": 263
+   },
+   "local": {
+    "n": 360,
+    "mean": 476.7,
+    "p50": 431.6,
+    "p95": 833.9,
+    "p99": 1086.7,
+    "max": 1462
+   }
+  },
+  "documents": 5086,
+  "passages": 7184,
+  "after": {
+   "1_ai_translates": {
+    "n": 100,
+    "mean": 32.3,
+    "p50": 31.3,
+    "p95": 43.1,
+    "p99": 46.2,
+    "max": 46,
+    "failed": 0
+   },
+   "1_local": {
+    "n": 100,
+    "mean": 221.4,
+    "p50": 212.3,
+    "p95": 343.4,
+    "p99": 526.0,
+    "max": 526,
+    "failed": 0
+   },
+   "3_ai_translates": {
+    "n": 120,
+    "mean": 87.0,
+    "p50": 79.4,
+    "p95": 157.1,
+    "p99": 195.2,
+    "max": 222,
+    "failed": 0
+   },
+   "3_local": {
+    "n": 120,
+    "mean": 428.2,
+    "p50": 404.9,
+    "p95": 695.7,
+    "p99": 793.3,
+    "max": 840,
+    "failed": 0
+   }
+  },
+  "memory": {
+   "kgt-gateway-1": "56.09MiB / 1.172GiB 0.38%",
+   "kgt-importer-1": "130.1MiB / 1.074GiB 0.05%",
+   "kgt-brain-1": "880.8MiB / 1.367GiB 0.02%",
+   "kgt-reader-1": "52.88MiB / 1.758GiB 0.02%",
+   "kgt-vectors-1": "57.97MiB / 900MiB 0.03%"
+  },
+  "disk": "65 MB",
+  "links": 5650
+ },
+ {
+  "stage": "s3",
+  "files": 2501,
+  "steps": {
+   "active": 2501
+  },
+  "copied_s": 45,
+  "readable_s": 1198,
+  "by_meaning_s": 1198,
+  "files_per_hour": 7516,
+  "during": {
+   "ai_translates": {
+    "n": 459,
+    "mean": 114.4,
+    "p50": 103.8,
+    "p95": 206.1,
+    "p99": 260.9,
+    "max": 332
+   },
+   "local": {
+    "n": 460,
+    "mean": 491.4,
+    "p50": 428.8,
+    "p95": 866.5,
+    "p99": 1083.8,
+    "max": 1518
+   }
+  },
+  "documents": 7586,
+  "passages": 10891,
+  "after": {
+   "1_ai_translates": {
+    "n": 100,
+    "mean": 32.6,
+    "p50": 32.4,
+    "p95": 45.5,
+    "p99": 72.5,
+    "max": 73,
+    "failed": 0
+   },
+   "1_local": {
+    "n": 100,
+    "mean": 268.6,
+    "p50": 248.9,
+    "p95": 456.5,
+    "p99": 692.7,
+    "max": 693,
+    "failed": 0
+   },
+   "3_ai_translates": {
+    "n": 120,
+    "mean": 77.9,
+    "p50": 75.0,
+    "p95": 113.9,
+    "p99": 143.4,
+    "max": 158,
+    "failed": 0
+   },
+   "3_local": {
+    "n": 120,
+    "mean": 443.8,
+    "p50": 417.5,
+    "p95": 691.7,
+    "p99": 827.3,
+    "max": 829,
+    "failed": 0
+   }
+  },
+  "memory": {
+   "kgt-gateway-1": "74.45MiB / 1.172GiB 0.65%",
+   "kgt-importer-1": "159.8MiB / 1.074GiB 0.06%",
+   "kgt-brain-1": "882.4MiB / 1.367GiB 0.02%",
+   "kgt-reader-1": "52.55MiB / 1.758GiB 0.03%",
+   "kgt-vectors-1": "59.23MiB / 900MiB 0.05%"
+  },
+  "disk": "94 MB",
+  "links": 8995
+ },
+ {
+  "stage": "s4",
+  "files": 2501,
+  "steps": {
+   "active": 2501
+  },
+  "copied_s": 45,
+  "readable_s": 1160,
+  "by_meaning_s": 1160,
+  "files_per_hour": 7762,
+  "during": {
+   "ai_translates": {
+    "n": 440,
+    "mean": 126.2,
+    "p50": 110.9,
+    "p95": 243.1,
+    "p99": 289.7,
+    "max": 343
+   },
+   "local": {
+    "n": 440,
+    "mean": 508.5,
+    "p50": 479.6,
+    "p95": 820.9,
+    "p99": 994.9,
+    "max": 1452
+   }
+  },
+  "documents": 10086,
+  "passages": 14625,
+  "after": {
+   "1_ai_translates": {
+    "n": 100,
+    "mean": 40.7,
+    "p50": 38.0,
+    "p95": 78.8,
+    "p99": 106.1,
+    "max": 106,
+    "failed": 0
+   },
+   "1_local": {
+    "n": 100,
+    "mean": 227.2,
+    "p50": 223.9,
+    "p95": 346.7,
+    "p99": 486.5,
+    "max": 487,
+    "failed": 0
+   },
+   "3_ai_translates": {
+    "n": 120,
+    "mean": 75.9,
+    "p50": 75.6,
+    "p95": 97.1,
+    "p99": 101.9,
+    "max": 103,
+    "failed": 0
+   },
+   "3_local": {
+    "n": 120,
+    "mean": 463.1,
+    "p50": 440.9,
+    "p95": 739.5,
+    "p99": 808.5,
+    "max": 1025,
+    "failed": 0
+   }
+  },
+  "memory": {
+   "kgt-gateway-1": "60.09MiB / 1.172GiB 0.48%",
+   "kgt-importer-1": "203.2MiB / 1.074GiB 0.08%",
+   "kgt-brain-1": "882.8MiB / 1.367GiB 0.02%",
+   "kgt-reader-1": "53.97MiB / 1.758GiB 0.02%",
+   "kgt-vectors-1": "60.37MiB / 900MiB 0.03%"
+  },
+  "disk": "134 MB",
+  "links": 12267
+ }
+]

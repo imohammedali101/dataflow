@@ -1,0 +1,75 @@
+{
+ "documents": 1000,
+ "planted": {
+  "duplicate": {
+   "n": 18,
+   "found": 18
+  },
+  "version_of": {
+   "n": 27,
+   "found": 27
+  },
+  "references": {
+   "n": 191,
+   "found": 191
+  }
+ },
+ "missed": [],
+ "references_to_absent_files": 0,
+ "all_types": {
+  "duplicate": 18,
+  "references": 212,
+  "shares_codes": 41,
+  "version_of": 106,
+  "changed_value": 27
+ },
+ "not_planted": {
+  "references": 21,
+  "shares_codes": 41,
+  "changed_value": 27,
+  "version_of": 79
+ },
+ "calculations": {
+  "n": 228,
+  "exact": 228,
+  "wrong": []
+ },
+ "across_files": [
+  {
+   "column": "annual maintenance budget (BDT)",
+   "files": 55,
+   "total": "219266177",
+   "sum_of_single": 219266177.0,
+   "ok": true
+  },
+  {
+   "column": "running hours limit (hours)",
+   "files": 55,
+   "total": "1837524",
+   "sum_of_single": 1837524.0,
+   "ok": true
+  },
+  {
+   "column": "insured value (BDT)",
+   "files": 57,
+   "total": "2623490231",
+   "sum_of_single": 2623490231.0,
+   "ok": true
+  },
+  {
+   "column": "daily output (kg)",
+   "files": 61,
+   "total": "2441255",
+   "sum_of_single": 2441255.0,
+   "ok": true
+  }
+ ],
+ "related_ms": {
+  "p50": 20.6,
+  "p95": 40.3
+ },
+ "table_ms": {
+  "p50": 6.2,
+  "p95": 11.6
+ }
+}

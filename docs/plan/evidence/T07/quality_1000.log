@@ -1,0 +1,634 @@
+gateway {'n': 267, 'hit1': 0.682, 'hit5': 0.85, 'hit6': 0.861} 641
+native {'n': 267, 'hit1': 0.678, 'hit5': 0.742, 'hit6': 0.757} 570
+lexical {'n': 267, 'hit1': 0.629, 'hit5': 0.697, 'hit6': 0.704} 284
+vector {'n': 267, 'hit1': 0.468, 'hit5': 0.723, 'hit6': 0.753} 368
+{
+ "documents": 1000,
+ "questions": 267,
+ "search": {
+  "gateway": {
+   "slices": {
+    "all": {
+     "n": 267,
+     "hit1": 0.682,
+     "hit5": 0.85,
+     "hit6": 0.861
+    },
+    "fmt:csv": {
+     "n": 14,
+     "hit1": 0.929,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "fmt:docx": {
+     "n": 57,
+     "hit1": 0.614,
+     "hit5": 0.895,
+     "hit6": 0.895
+    },
+    "fmt:html": {
+     "n": 9,
+     "hit1": 0.333,
+     "hit5": 0.889,
+     "hit6": 0.889
+    },
+    "fmt:json": {
+     "n": 20,
+     "hit1": 0.4,
+     "hit5": 0.6,
+     "hit6": 0.6
+    },
+    "fmt:md": {
+     "n": 21,
+     "hit1": 0.667,
+     "hit5": 0.857,
+     "hit6": 0.857
+    },
+    "fmt:pdf": {
+     "n": 118,
+     "hit1": 0.712,
+     "hit5": 0.814,
+     "hit6": 0.839
+    },
+    "fmt:pptx": {
+     "n": 9,
+     "hit1": 1.0,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "fmt:xlsx": {
+     "n": 19,
+     "hit1": 0.842,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "lang:bn": {
+     "n": 32,
+     "hit1": 0.969,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "lang:bn>en": {
+     "n": 40,
+     "hit1": 0.0,
+     "hit5": 0.225,
+     "hit6": 0.275
+    },
+    "lang:en": {
+     "n": 166,
+     "hit1": 0.825,
+     "hit5": 0.952,
+     "hit6": 0.952
+    },
+    "lang:en>bn": {
+     "n": 16,
+     "hit1": 0.062,
+     "hit5": 0.938,
+     "hit6": 1.0
+    },
+    "lang:mix": {
+     "n": 13,
+     "hit1": 1.0,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "type:cross_language": {
+     "n": 56,
+     "hit1": 0.018,
+     "hit5": 0.429,
+     "hit6": 0.482
+    },
+    "type:exact_id": {
+     "n": 104,
+     "hit1": 0.981,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "type:paraphrase": {
+     "n": 40,
+     "hit1": 0.45,
+     "hit5": 0.8,
+     "hit6": 0.8
+    },
+    "type:semantic": {
+     "n": 34,
+     "hit1": 0.941,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "type:table": {
+     "n": 33,
+     "hit1": 0.879,
+     "hit5": 1.0,
+     "hit6": 1.0
+    }
+   },
+   "ms_p50": 641,
+   "ms_p95": 970
+  },
+  "native": {
+   "slices": {
+    "all": {
+     "n": 267,
+     "hit1": 0.678,
+     "hit5": 0.742,
+     "hit6": 0.757
+    },
+    "fmt:csv": {
+     "n": 14,
+     "hit1": 0.929,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "fmt:docx": {
+     "n": 57,
+     "hit1": 0.684,
+     "hit5": 0.719,
+     "hit6": 0.737
+    },
+    "fmt:html": {
+     "n": 9,
+     "hit1": 0.333,
+     "hit5": 0.556,
+     "hit6": 0.556
+    },
+    "fmt:json": {
+     "n": 20,
+     "hit1": 0.45,
+     "hit5": 0.55,
+     "hit6": 0.6
+    },
+    "fmt:md": {
+     "n": 21,
+     "hit1": 0.619,
+     "hit5": 0.619,
+     "hit6": 0.619
+    },
+    "fmt:pdf": {
+     "n": 118,
+     "hit1": 0.653,
+     "hit5": 0.737,
+     "hit6": 0.754
+    },
+    "fmt:pptx": {
+     "n": 9,
+     "hit1": 0.889,
+     "hit5": 0.889,
+     "hit6": 0.889
+    },
+    "fmt:xlsx": {
+     "n": 19,
+     "hit1": 1.0,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "lang:bn": {
+     "n": 32,
+     "hit1": 0.938,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "lang:bn>en": {
+     "n": 40,
+     "hit1": 0.0,
+     "hit5": 0.0,
+     "hit6": 0.0
+    },
+    "lang:en": {
+     "n": 166,
+     "hit1": 0.837,
+     "hit5": 0.928,
+     "hit6": 0.952
+    },
+    "lang:en>bn": {
+     "n": 16,
+     "hit1": 0.0,
+     "hit5": 0.0,
+     "hit6": 0.0
+    },
+    "lang:mix": {
+     "n": 13,
+     "hit1": 0.923,
+     "hit5": 0.923,
+     "hit6": 0.923
+    },
+    "type:cross_language": {
+     "n": 56,
+     "hit1": 0.0,
+     "hit5": 0.0,
+     "hit6": 0.0
+    },
+    "type:exact_id": {
+     "n": 104,
+     "hit1": 0.942,
+     "hit5": 0.952,
+     "hit6": 0.952
+    },
+    "type:paraphrase": {
+     "n": 40,
+     "hit1": 0.5,
+     "hit5": 0.825,
+     "hit6": 0.925
+    },
+    "type:semantic": {
+     "n": 34,
+     "hit1": 0.912,
+     "hit5": 0.971,
+     "hit6": 0.971
+    },
+    "type:table": {
+     "n": 33,
+     "hit1": 0.97,
+     "hit5": 1.0,
+     "hit6": 1.0
+    }
+   },
+   "ms_p50": 570,
+   "ms_p95": 867
+  },
+  "lexical": {
+   "slices": {
+    "all": {
+     "n": 267,
+     "hit1": 0.629,
+     "hit5": 0.697,
+     "hit6": 0.704
+    },
+    "fmt:csv": {
+     "n": 14,
+     "hit1": 1.0,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "fmt:docx": {
+     "n": 57,
+     "hit1": 0.632,
+     "hit5": 0.702,
+     "hit6": 0.719
+    },
+    "fmt:html": {
+     "n": 9,
+     "hit1": 0.222,
+     "hit5": 0.444,
+     "hit6": 0.444
+    },
+    "fmt:json": {
+     "n": 20,
+     "hit1": 0.4,
+     "hit5": 0.45,
+     "hit6": 0.45
+    },
+    "fmt:md": {
+     "n": 21,
+     "hit1": 0.476,
+     "hit5": 0.524,
+     "hit6": 0.571
+    },
+    "fmt:pdf": {
+     "n": 118,
+     "hit1": 0.602,
+     "hit5": 0.678,
+     "hit6": 0.678
+    },
+    "fmt:pptx": {
+     "n": 9,
+     "hit1": 0.889,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "fmt:xlsx": {
+     "n": 19,
+     "hit1": 1.0,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "lang:bn": {
+     "n": 32,
+     "hit1": 0.844,
+     "hit5": 0.938,
+     "hit6": 0.969
+    },
+    "lang:bn>en": {
+     "n": 40,
+     "hit1": 0.0,
+     "hit5": 0.0,
+     "hit6": 0.0
+    },
+    "lang:en": {
+     "n": 166,
+     "hit1": 0.777,
+     "hit5": 0.861,
+     "hit6": 0.867
+    },
+    "lang:en>bn": {
+     "n": 16,
+     "hit1": 0.0,
+     "hit5": 0.0,
+     "hit6": 0.0
+    },
+    "lang:mix": {
+     "n": 13,
+     "hit1": 0.923,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "type:cross_language": {
+     "n": 56,
+     "hit1": 0.0,
+     "hit5": 0.0,
+     "hit6": 0.0
+    },
+    "type:exact_id": {
+     "n": 104,
+     "hit1": 0.99,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "type:paraphrase": {
+     "n": 40,
+     "hit1": 0.175,
+     "hit5": 0.45,
+     "hit6": 0.475
+    },
+    "type:semantic": {
+     "n": 34,
+     "hit1": 0.735,
+     "hit5": 0.912,
+     "hit6": 0.941
+    },
+    "type:table": {
+     "n": 33,
+     "hit1": 1.0,
+     "hit5": 1.0,
+     "hit6": 1.0
+    }
+   },
+   "ms_p50": 284,
+   "ms_p95": 443
+  },
+  "vector": {
+   "slices": {
+    "all": {
+     "n": 267,
+     "hit1": 0.468,
+     "hit5": 0.723,
+     "hit6": 0.753
+    },
+    "fmt:csv": {
+     "n": 14,
+     "hit1": 0.643,
+     "hit5": 0.929,
+     "hit6": 0.929
+    },
+    "fmt:docx": {
+     "n": 57,
+     "hit1": 0.456,
+     "hit5": 0.789,
+     "hit6": 0.825
+    },
+    "fmt:html": {
+     "n": 9,
+     "hit1": 0.222,
+     "hit5": 0.667,
+     "hit6": 0.667
+    },
+    "fmt:json": {
+     "n": 20,
+     "hit1": 0.35,
+     "hit5": 0.55,
+     "hit6": 0.6
+    },
+    "fmt:md": {
+     "n": 21,
+     "hit1": 0.429,
+     "hit5": 0.524,
+     "hit6": 0.524
+    },
+    "fmt:pdf": {
+     "n": 118,
+     "hit1": 0.475,
+     "hit5": 0.695,
+     "hit6": 0.729
+    },
+    "fmt:pptx": {
+     "n": 9,
+     "hit1": 0.556,
+     "hit5": 0.778,
+     "hit6": 0.889
+    },
+    "fmt:xlsx": {
+     "n": 19,
+     "hit1": 0.579,
+     "hit5": 0.947,
+     "hit6": 0.947
+    },
+    "lang:bn": {
+     "n": 32,
+     "hit1": 0.75,
+     "hit5": 0.844,
+     "hit6": 0.875
+    },
+    "lang:bn>en": {
+     "n": 40,
+     "hit1": 0.0,
+     "hit5": 0.15,
+     "hit6": 0.2
+    },
+    "lang:en": {
+     "n": 166,
+     "hit1": 0.548,
+     "hit5": 0.849,
+     "hit6": 0.88
+    },
+    "lang:en>bn": {
+     "n": 16,
+     "hit1": 0.062,
+     "hit5": 0.375,
+     "hit6": 0.375
+    },
+    "lang:mix": {
+     "n": 13,
+     "hit1": 0.692,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "type:cross_language": {
+     "n": 56,
+     "hit1": 0.018,
+     "hit5": 0.214,
+     "hit6": 0.25
+    },
+    "type:exact_id": {
+     "n": 104,
+     "hit1": 0.548,
+     "hit5": 0.779,
+     "hit6": 0.817
+    },
+    "type:paraphrase": {
+     "n": 40,
+     "hit1": 0.475,
+     "hit5": 0.875,
+     "hit6": 0.925
+    },
+    "type:semantic": {
+     "n": 34,
+     "hit1": 0.824,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "type:table": {
+     "n": 33,
+     "hit1": 0.606,
+     "hit5": 0.939,
+     "hit6": 0.939
+    }
+   },
+   "ms_p50": 368,
+   "ms_p95": 631
+  }
+ },
+ "calc": {
+  "n": 228,
+  "exact": 228,
+  "wrong": []
+ },
+ "links": {
+  "planted": {
+   "duplicate": {
+    "n": 18,
+    "found": 18
+   },
+   "version_of": {
+    "n": 27,
+    "found": 27
+   },
+   "references": {
+    "n": 191,
+    "found": 28
+   }
+  },
+  "unplanted_of_type": {
+   "references": [
+    1,
+    29
+   ],
+   "version_of": [
+    0,
+    27
+   ],
+   "duplicate": [
+    0,
+    18
+   ]
+  },
+  "all_types": {
+   "similar": 19400,
+   "duplicate": 18,
+   "near_duplicate": 153,
+   "shares_codes": 178,
+   "changed_value": 27,
+   "version_of": 27,
+   "references": 29
+  },
+  "missed": [
+   [
+    "record_EQ-1008.md",
+    "record_EQ-1007.pdf",
+    "references",
+    [
+     "shares_codes"
+    ]
+   ],
+   [
+    "record_EQ-1020.html",
+    "record_EQ-1005.pdf",
+    "references",
+    [
+     "shares_codes"
+    ]
+   ],
+   [
+    "record_EQ-1026.pdf",
+    "record_EQ-1014.pdf",
+    "references",
+    [
+     "shares_codes",
+     "similar"
+    ]
+   ],
+   [
+    "record_EQ-1035.pptx",
+    "record_EQ-1034.pdf",
+    "references",
+    [
+     "shares_codes"
+    ]
+   ],
+   [
+    "record_EQ-1051.pptx",
+    "record_EQ-1008.md",
+    "references",
+    [
+     "shares_codes"
+    ]
+   ],
+   [
+    "record_EQ-1055.json",
+    "record_EQ-1030.pdf",
+    "references",
+    [
+     "shares_codes"
+    ]
+   ],
+   [
+    "record_EQ-1064.pptx",
+    "record_EQ-1012.docx",
+    "references",
+    [
+     "shares_codes"
+    ]
+   ],
+   [
+    "record_EQ-1066.docx",
+    "record_EQ-1035.pptx",
+    "references",
+    [
+     "shares_codes"
+    ]
+   ],
+   [
+    "record_EQ-1067.json",
+    "record_EQ-1047.pdf",
+    "references",
+    [
+     "shares_codes"
+    ]
+   ],
+   [
+    "record_EQ-1071.pdf",
+    "register_EQ-1065.xlsx",
+    "references",
+    []
+   ]
+  ],
+  "unplanted_examples": [
+   [
+    "record_EQ-1884.docx",
+    "record_EQ-1803_v2.pdf"
+   ]
+  ]
+ }
+}
+failed 37
+{'q': 'রংপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?', 'file': 'record_EQ-1123.json', 'type': 'cross_language', 'got': ['record_EQ-1931.pdf', 'record_EQ-1438.docx', 'record_EQ-1781.html', 'record_EQ-1216_v2.pdf', 'record_EQ-1216.pdf', 'record_EQ-1932.pdf']}
+{'q': 'বরিশাল এর হিমাগার এর দৈনিক উৎপাদন কত?', 'file': 'record_EQ-1019.json', 'type': 'cross_language', 'got': ['record_EQ-1545.pdf', 'record_EQ-1657.pdf', 'copy_of_record_EQ-1657.pdf', 'record_EQ-1270.pdf', 'record_EQ-1068_v2.pdf', 'record_EQ-1068.pdf']}
+{'q': 'What is the production per day of the steam-making unit in Rangpur?', 'file': 'record_EQ-1088.pdf', 'type': 'paraphrase', 'got': ['register_EQ-1914.xlsx', 'register_EQ-1347.xlsx', 'register_EQ-1634.csv', 'record_EQ-1885.pptx', 'record_EQ-1767.pdf', 'record_EQ-1173.pptx']}
+{'q': 'বগুড়া এর হিমাগার এর দৈনিক উৎপাদন কত?', 'file': 'record_EQ-1844.pdf', 'type': 'cross_language', 'got': ['record_EQ-1545.pdf', 'record_EQ-1338.pptx', 'record_EQ-1106.pdf', 'record_EQ-1640.docx', 'record_EQ-1141.pptx', 'register_EQ-1914.xlsx']}
+{'q': 'What is the production per day of the machine that moves water in Jashore?', 'file': 'record_EQ-1597.json', 'type': 'paraphrase', 'got': ['register_EQ-1070.xlsx', 'record_EQ-1413.pdf', 'register_EQ-1191.xlsx', 'record_EQ-1725.pdf', 'record_EQ-1290.docx', 'record_EQ-1392.md']}
+{'q': 'মোংলা এর হিমাগার এর চলার সময়সীমা কত?', 'file': 'record_EQ-1919.pdf', 'type': 'cross_language', 'got': ['record_EQ-1819.pdf', 'record_EQ-1023.pdf', 'record_EQ-1208.pdf', 'record_EQ-1732.json', 'record_EQ-1095.json', 'record_EQ-1444.md']}
+{'q': 'দিনাজপুর এর ফর্কলিফট এর বীমাকৃত মূল্য কত?', 'file': 'record_EQ-1092.pdf', 'type': 'cross_language', 'got': ['record_EQ-1846.pdf', 'record_EQ-1385.docx', 'record_EQ-1846_v2.pdf', 'record_EQ-1465.pdf', 'record_EQ-1954.pptx', 'record_EQ-1348.docx']}
+{'q': 'রংপুর এর জেনারেটর এর দৈনিক উৎপাদন কত?', 'file': 'record_EQ-1162.docx', 'type': 'cross_language', 'got': ['record_EQ-1696.pdf', 'record_EQ-1872.pdf', 'record_EQ-1200.docx', 'record_EQ-1192.pdf', 'register_EQ-1634.csv', 'record_EQ-1635.html']}
+{'q': 'What is the production per day of the backup power unit in Rangpur?', 'file': 'record_EQ-1162.docx', 'type': 'paraphrase', 'got': ['register_EQ-1634.csv', 'register_EQ-1914.xlsx', 'register_EQ-1191.xlsx', 'register_EQ-1349.csv', 'record_EQ-1106.pdf', 'record_EQ-1192.pdf']}
+{'q': 'যশোর এর পানির পাম্প এর দৈনিক উৎপাদন কত?', 'file': 'record_EQ-1597.json', 'type': 'cross_language', 'got': ['record_EQ-1316.pptx', 'record_EQ-1335.docx', 'record_EQ-1725.pdf', 'record_EQ-1392.md', 'register_EQ-1191.xlsx', 'record_EQ-1466.docx']}
+{'q': 'কুমিল্লা এর পানির পাম্প এর বীমাকৃত মূল্য কত?', 'file': 'record_EQ-1058.pdf', 'type': 'cross_language', 'got': ['record_EQ-1108.pdf', 'record_EQ-1633.pdf', 'record_EQ-1440.docx', 'record_EQ-1699.docx', 'record_EQ-1757.pptx', 'record_EQ-1799.pdf']}
+{'q': 'সিলেট এর হিমাগার এর চলার সময়সীমা কত?', 'file': 'record_EQ-1504.pdf', 'type': 'cross_language', 'got': ['record_EQ-1101.pdf', 'record_EQ-1023.pdf', 'record_EQ-1160.pdf', 'record_EQ-1603.html', 'record_EQ-1223.pptx', 'record_EQ-1154.pdf']}

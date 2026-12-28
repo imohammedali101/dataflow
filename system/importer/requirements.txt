@@ -1,0 +1,14 @@
+apsw==3.55.0.0
+beautifulsoup4==4.15.0
+charset-normalizer==3.5.3
+ctranslate2==4.9.4
+lxml==6.2.1
+numpy==2.5.5
+onnxruntime==1.32.0
+openpyxl==3.1.5
+pdfplumber==0.11.11
+pillow==13.0.0
+pypdfium2==5.16.0
+python-pptx==1.0.2
+sentencepiece==0.2.3
+xlrd==2.0.2

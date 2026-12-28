@@ -1,0 +1,203 @@
+ok   setup Checking the models, downloading what is missing ...
+16 model files are complete and unchanged
+
+Ready. AI programs on this computer can reach it at http://127.0.0.1:8804/mcp
+Next: kg add FOLDER COLLECTION
+ 8s
+ok   add a folder Taking in C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\My files & it's $x ভাষা. It is watched from now on. The files are only read, never changed.
+See how far it is: kg status. Who may read it: kg allow NAME office
+ 11s
+ok   an overlapping folder is refused This folder overlaps with C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\My files & it's $x ভাষা, which is watched already. Its files would be taken twice.
+ 12s
+ok   files found by the watcher after 1.4 s 14s
+ok   a new user sees nothing  15s
+ok   after the right was given  16s
+ok   search {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer. In no document you may read: repair, cost. Check that the passages mean the same thing under another name.', 'results': [{'document': 'bm5kjvnbcfu4hfbuzzzyvvwgnq', 'evidence_id': 'b4vbxnw54gcf 16s
+ok   Bangla document, English question {'advice': 'Answer only from these passages and cite evidence_id. Say so if they do not contain the answer. In no document you may read: monthly, salary, employee. Check that the passages mean the same thing under another name.', 'results': [{'document': 'nbclfmbxwwhgay2jn44lxsnb7u', 'evidence_id':  16s
+ok   a new file is found without doing anything after 5.2 s 22s
+ok   a changed file too after 5.1 s 27s
+ok   connect refuses a name that nobody has error: nobody has this name; make the person known first: user claud
+ 28s
+ok   connect keeps the end date knowledge http://127.0.0.1:8804/mcp --header "Authorization: Bearer <token>"
+
+Other MCP programs: address http://127.0.0.1:8804/mcp, header  Authorization: Bearer <token>
+This person sees nothing yet unless you gave rights: kg allow claude COLLECTION
+ 30s
+ok   connect prints the line for Claude Code only until 2031-05-02 00:00 (UTC+06:00) (change it with -until or -forever)
+A new token for claude. It is shown only now. For Claude Code, run this once:
+
+claude mcp add --scope user --transport http knowledge http://127.0.0.1:8804/mcp --header "Authorization: Bearer <token>"
+
+Other MCP programs: address http://127.0.0.1:8804/mcp, header  Authorization: Bearer <token>
+This person sees nothing yet unless you gave rights: kg allow claude COLLECTION
+ 30s
+ok   status documents	4
+passages	4
+documents without meaning search yet	0
+files active	4
+users	2
+free disk space	893 GB
+
+free on C:	213 GB
+brain: Up 26 seconds
+gateway: Up 25 seconds (healthy)
+importer: Up 24 seconds
+reader: Up 25 seconds
+vectors: Up 26 seconds
+watcher: Up 21 seconds
+
+ 32s
+documents	4
+passages	4
+documents without meaning search yet	0
+files active	4
+users	2
+free disk space	893 GB
+
+free on C:	213 GB
+brain: Up 26 seconds
+gateway: Up 25 seconds (healthy)
+importer: Up 24 seconds
+reader: Up 25 seconds
+vectors: Up 26 seconds
+watcher: Up 21 seconds
+
+
+ok   folders C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\My files & it's $x ভাষা  ->  office
+ 33s
+ok   a backup into a watched folder is refused This place lies in the watched folder C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\My files & it's $x ভাষা. The backup would be taken in as documents. Choose a place outside, best on another disk.
+ 34s
+ok   backup originals: 5 copied, 0 MB
+
+backup complete: /to/20261226-181931
+
+5 of 5 originals are in the copy
+
+Complete: C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\copies\20261226-181931. It contains the text of all documents and the keys. Keep it as safe as the documents themselves.
+ 39s
+ok   before: the plan can be read  39s
+ok   restore Going back to 20261226-181931 ...
+restored; 4 later change(s) of rights were applied again
+
+originals: 0 copied, 0 MB
+
+Restored and running.
+ 54s
+ok   a restriction made after the copy still holds {'documents': [{'document': 'bojwnl4qmskf25qft3kvfvdbsu', 'language': 'English or mixed', 'search_state': 'complete', 'title': 'new note.txt', 'version': 1}, {'document': 'bm5kjvnbcfu4hfbuzzzyvvwgnq', 'language': 'English or mixed', 'search_state': 'complete', 'title': 'pump.txt', 'version': 2}, {'d 54s
+ok   search after restoring  54s
+ok   lost originals come back Going back to 20261226-181931 ...
+restored; 4 later change(s) of rights were applied again
+
+originals: 5 copied, 0 MB
+
+Restored and running.
+ 66s
+ok   second copy only adds what is new originals: 0 copied, 0 MB
+
+backup complete: /to/20261226-182003
+
+5 of 5 originals are in the copy
+
+Complete: C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\copies\20261226-182003. It contains the text of all documents and the keys. Keep it as safe as the documents themselves.
+ 71s
+ok   a damaged original in the copy, of the same size, is noticed and replaced originals: 1 copied, 0 MB
+
+backup complete: /to/20261226-182008
+
+5 of 5 originals are in the copy
+
+Complete: C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\copies\20261226-182008. It contains the text of all documents and the keys. Keep it as safe as the documents themselves.
+ 76s
+ok   a backup cannot be taken in as documents: \copies C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\copies holds a backup of a library. A backup contains the text of all documents and must not be taken in. Choose another folder, or move the backup away first.
+ 77s
+ok   a backup cannot be taken in as documents: \copies\originals C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\copies\originals holds a backup of a library. A backup contains the text of all documents and must not be taken in. Choose another folder, or move the backup away first.
+ 77s
+ok   a backup cannot be taken in as documents: \copies\20261226-181931 C:\Users\<user>\AppData\Local\Temp\kg ops 4j1uvaeq\copies\20261226-181931 holds a backup of a library. A backup contains the text of all documents and must not be taken in. Choose another folder, or move the backup away first.
+ 78s
+ok   a damaged copy is refused Going back to 20261226-181931 ...
+error: the backup is damaged: kg.db
+
+Nothing was restored. The system runs again with the data it had.
+ 86s
+ok    gateway is running
+ok    brain is running
+ok    reader is running
+ok    importer is running
+ok    vectors is running
+ok    the folders are being watched
+ok    the gateway answers
+ok    only this computer can reach it
+ok    documents have no way to the internet
+16 model files are complete and unchanged
+ok    the model files are unchanged
+ok    the database is sound and agrees with the record of rights
+ok    a stranger is refused
+      4 of 4 test questions brought their passage back
+ok    searching brings documents back
+ok    enough disk space
+ok    enough free memory
+
+Everything is in order.
+
+ok   doctor ok    gateway is running
+ok    brain is running
+ok    reader is running
+ok    importer is running
+ok    vectors is running
+ok    the folders are being watched
+ok    the gateway answers
+ok    only this computer can reach it
+ok    documents have no way to the internet
+16 model files are complete and unchanged
+ok    the model files are unchanged
+ok    the database is sound and agrees with the record of rights
+ok    a stranger is refused
+      4 of 4 test questions brought their passage back
+ok    searching brings documents back
+ok    enough disk space
+ok    enough free memory
+
+Everything is in order.
+ 100s
+ok   doctor notices a stopped service ok    gateway is running
+WRONG brain is running
+      Run: kg start. If it stops again, look at: kg logs brain
+ok    reader is running
+ok    importer is running
+ok    vectors is running
+ok    the folders are being watched
+ok    the gateway answers
+ok    only this computer can reach it
+ok    documents have no way to the internet
+16 model files are complete and unchanged
+ok    the model files are unchanged
+ok    the database is sound and agrees with the record of rights
+ok    a stranger is refused
+      4 of 4 test questions brought their passage back
+ok    searching brings documents back
+ok    enough disk space
+ok    enough free memory
+
+1 problem(s) found.
+ 107s
+ok   stop and start Running at http://127.0.0.1:8804/mcp
+ 113s
+ok   forget No longer watched. Its documents stay until you delete them.
+ 115s
+ok   documents stay  115s
+ok   update Testing and building the gateway ...
+Building the importer, readers and models program ...
+Trying the new programs on a copy of your data ...
+4 of 4 test questions brought their passage back
+Now running v261226182052. To go back: kg rollback
+ 152s
+ok   answers after the update  152s
+ok   rollback Running dev again.
+ 160s
+ok   answers after going back  160s
+ok   an unknown command is explained ne consistent copy, checked after writing
+  restore FOLDER                     stop the system first; rights taken away since the backup stay taken away
+System.Management.Automation.RemoteException
+
+ 162s
+failed 0 of 38

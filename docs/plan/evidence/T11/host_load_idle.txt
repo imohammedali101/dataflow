@@ -1,0 +1,15 @@
+﻿2026-12-24T07:04:37 docker_vm_cpu=87% outside_cpu=527% (800%=all threads) available_mb=1025
+2026-12-24T07:04:43 docker_vm_cpu=344% outside_cpu=393% (800%=all threads) available_mb=985
+2026-12-24T07:04:49 docker_vm_cpu=201% outside_cpu=492% (800%=all threads) available_mb=1021
+2026-12-24T07:04:55 docker_vm_cpu=199% outside_cpu=461% (800%=all threads) available_mb=955
+2026-12-24T07:05:01 docker_vm_cpu=278% outside_cpu=335% (800%=all threads) available_mb=934
+2026-12-24T07:05:07 docker_vm_cpu=266% outside_cpu=485% (800%=all threads) available_mb=923
+2026-12-24T07:05:14 docker_vm_cpu=361% outside_cpu=426% (800%=all threads) available_mb=1013
+2026-12-24T07:05:20 docker_vm_cpu=249% outside_cpu=249% (800%=all threads) available_mb=1010
+2026-12-24T07:05:26 docker_vm_cpu=280% outside_cpu=449% (800%=all threads) available_mb=996
+2026-12-24T07:05:32 docker_vm_cpu=311% outside_cpu=383% (800%=all threads) available_mb=967
+2026-12-24T07:05:38 docker_vm_cpu=337% outside_cpu=317% (800%=all threads) available_mb=950
+2026-12-24T07:05:44 docker_vm_cpu=384% outside_cpu=405% (800%=all threads) available_mb=964
+2026-12-24T07:05:50 docker_vm_cpu=349% outside_cpu=414% (800%=all threads) available_mb=977
+2026-12-24T07:05:56 docker_vm_cpu=389% outside_cpu=375% (800%=all threads) available_mb=927
+2026-12-24T07:06:02 docker_vm_cpu=404% outside_cpu=396% (800%=all threads) available_mb=949

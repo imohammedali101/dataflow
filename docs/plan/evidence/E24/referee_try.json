@@ -1,0 +1,37 @@
+{
+ "seed": 5,
+ "documents": 1318,
+ "part1": {
+  "actions": 34,
+  "requests": 12132,
+  "looks": 68,
+  "actions_by_kind": {
+   "deny": 4,
+   "allow": 7,
+   "version": 1,
+   "delete": 2,
+   "restrict": 2,
+   "member-remove": 1,
+   "revoke": 4,
+   "user-on": 4,
+   "unrestrict": 2,
+   "member": 5,
+   "user-off": 1,
+   "undeny": 1
+  }
+ },
+ "part2": {
+  "requests": 14401,
+  "refused or error": 3506,
+  "answers with documents": 2965,
+  "changes of rights": 976,
+  "files imported": 200,
+  "kills": 1,
+  "maps": 4947,
+  "seconds": 47,
+  "p50": 19.5,
+  "p95": 65.9,
+  "p99": 137.8
+ },
+ "wrong": []
+}

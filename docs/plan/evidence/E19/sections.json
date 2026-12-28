@@ -1,0 +1,146 @@
+{
+ "checks": [
+  [
+   "before: everything can be found",
+   true,
+   [
+    "733,210",
+    "733210",
+    "912,345",
+    "912345",
+    "912345 elsewhere",
+    "Confidential",
+    "HB-7781",
+    "Karim",
+    "SX-4410",
+    "Salaries",
+    "Salma",
+    "Wages",
+    "brake",
+    "confidential",
+    "hb-7781 elsewhere",
+    "injured",
+    "similar codes",
+    "sx-4410 elsewhere"
+   ]
+  ],
+  [
+   "the document disappears at once",
+   true,
+   "2 piece(s) of text will be isolated:\n  page 3: Salaries of the directors The director Karim earns 912,345 t… ... Salaries of the directors The director Karim earns 912,345 t…\n  page 4: The deputy Salma earns 733,210 taka, see contract HB-7781. ... The deputy Salma earns 733,210 taka, see contract HB-7781.\nThe whole document is hidden from now on, and comes back without the section as soon as it has been read again.\nThe section is the document rnwipf2zkhqhpxbfhftadh2mxa\nAllow somebody to read it with: allow NAME doc:rnwipf2zkhqhpxbfhftadh2mxa\nExact copies of the file are restricted as well. Other documents that repeat a whole paragraph of the section follow after the reading; see: problems"
+  ],
+  [
+   "the rest is back without the sections",
+   true,
+   [
+    "book.xlsx",
+    "notes.txt",
+    "report.pdf"
+   ]
+  ],
+  [
+   "the rest can still be found",
+   true,
+   null
+  ],
+  [
+   "no trace of the sections for a normal reader",
+   true,
+   []
+  ],
+  [
+   "an old citation into the section is dead",
+   true,
+   null
+  ],
+  [
+   "and gives the same answer as an invented one",
+   true,
+   null
+  ],
+  [
+   "who has the right finds the section, with the true page",
+   true,
+   [
+    {
+     "document": "rnwipf2zkhqhpxbfhftadh2mxa",
+     "evidence_id": "t7ra64ar4wdkzqlodpnbua2h5m",
+     "text": "Salaries of the directors The director Karim earns 912,345 taka per month in total.",
+     "text_source": "native",
+     "title": "report.pdf § Pay",
+     "version": 1,
+     "where": [
+      {
+       "bbox": [
+        30,
+        38.7,
+        334.1,
+        74.7
+       ],
+       "page": 3
+      }
+     ]
+    }
+   ]
+  ],
+  [
+   "its table can be calculated",
+   true,
+   null
+  ],
+  [
+   "but not the section without a right",
+   true,
+   null
+  ],
+  [
+   "lifting a restriction does not open the section",
+   true,
+   []
+  ],
+  [
+   "a change elsewhere: new version, section still out",
+   true,
+   []
+  ],
+  [
+   "the section follows",
+   true,
+   null
+  ],
+  [
+   "a change inside the section: the new version waits, nothing leaks",
+   true,
+   [
+    "Minutes of the harbour meeting in March.\nThe canteen will be painted in light green colour.\nThe next meeting takes place on the first of June.",
+    "rope | 40\nanchor | 7",
+    "Annual report of the harbour office The harbour handled 412 ships this year.\nThis line about the lighthouse was added later on."
+   ]
+  ],
+  [
+   "the owner is told",
+   true,
+   "needs_review\tD:/sec/report.pdf\tthe isolated section \"Pay\" is not where it was: say again where it is, with isolate\t5eowgezgctdkhzj3yjig6xcrem"
+  ],
+  [
+   "approving is refused",
+   true,
+   null
+  ],
+  [
+   "after saying again where it is",
+   true,
+   null
+  ],
+  [
+   "a copy of the file, and a file that quotes the section, are restricted by themselves",
+   true,
+   []
+  ],
+  [
+   "put back: visible again",
+   true,
+   0.0
+  ]
+ ]
+}

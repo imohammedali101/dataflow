@@ -1,0 +1,2 @@
+engine=29.9.3 mem=8247738368 cpus=8 kernel=6.18.58.1-microsoft-standard-WSL2 driver=overlayfs
+windows_free_gb=5.08 windows_total_gb=15.85 c_free_bytes=266665721856 at=2026-12-24T03:21:59

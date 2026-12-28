@@ -1,0 +1,110 @@
+{
+ "en|clean": {
+  "pages": 2,
+  "cer": 0.0409,
+  "codes_found": null,
+  "s_per_page_including_indexing": 42.6,
+  "samples": [
+   [
+    "COMPLETED",
+    "Extraterrestrial real estate GregoryW.Nemitz claimed ownership of Asteroid 433 Eros,onwhichNEARShoemakerlanded in2001.Hi",
+    ""
+   ],
+   [
+    "COMPLETED",
+    "Oshin of Lampron Oshin of Lampron (-\"Oshin Lambronatsi\") was an Armenian nakharar.Historicalsourcesmentionedthathewasalo",
+    ""
+   ]
+  ]
+ },
+ "en|degraded": {
+  "pages": 2,
+  "cer": 0.1178,
+  "codes_found": null,
+  "s_per_page_including_indexing": 33.9,
+  "samples": [
+   [
+    "COMPLETED",
+    "ExtraterrestrialrealestateGregoryW.NemitzclaimedownershipofAsteroid433 Eros,onwhichNEARShoemakerlanded in2001.Hiscompany",
+    ""
+   ],
+   [
+    "COMPLETED",
+    "Oshinof LampronOshinof Lampron(-\"OshinLambronatsi\")wasanArmenian nakharar.Historical sourcesmentioned thathewas a lord o",
+    ""
+   ]
+  ]
+ },
+ "bn|clean": {
+  "pages": 2,
+  "cer": 0.9886,
+  "codes_found": null,
+  "s_per_page_including_indexing": 42.8,
+  "samples": [
+   [
+    "COMPLETED",
+    "",
+    ""
+   ],
+   [
+    "COMPLETED",
+    "-ma_4 , - , fOrmUa_45 C , O",
+    ""
+   ]
+  ]
+ },
+ "bn|degraded": {
+  "pages": 2,
+  "cer": 1.0,
+  "codes_found": null,
+  "s_per_page_including_indexing": 27.3,
+  "samples": [
+   [
+    "COMPLETED",
+    "",
+    ""
+   ],
+   [
+    "COMPLETED",
+    "T",
+    ""
+   ]
+  ]
+ },
+ "mixed|clean": {
+  "pages": 2,
+  "cer": 0.9235,
+  "codes_found": "6/16",
+  "s_per_page_including_indexing": 23.9,
+  "samples": [
+   [
+    "COMPLETED",
+    "P674M0478 EQ-8628(0,8M0 826 MG-18490,M09481 MG-2854M452",
+    ""
+   ],
+   [
+    "COMPLETED",
+    "I-990R00M01 899 N EQ-5085 A 90,bM01 5805 EQ-4550 ,M0 0554 2 INV-5579,M019755",
+    ""
+   ]
+  ]
+ },
+ "mixed|degraded": {
+  "pages": 2,
+  "cer": 0.9731,
+  "codes_found": "0/16",
+  "s_per_page_including_indexing": 20.2,
+  "samples": [
+   [
+    "COMPLETED",
+    "3644 EQ3273M3723 G102M0",
+    ""
+   ],
+   [
+    "COMPLETED",
+    "G73M7 42588M8524",
+    ""
+   ]
+  ]
+ }
+}

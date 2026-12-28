@@ -1,0 +1,659 @@
+{
+ "checks": [
+  [
+   "number '12,50' is None",
+   true,
+   null
+  ],
+  [
+   "number '1,250' is 1250",
+   true,
+   null
+  ],
+  [
+   "number '12,34,500' is 1234500",
+   true,
+   null
+  ],
+  [
+   "number '12,34,500.50' is 1234500.50",
+   true,
+   null
+  ],
+  [
+   "number '1,2,3' is None",
+   true,
+   null
+  ],
+  [
+   "number '10,000' is 10000",
+   true,
+   null
+  ],
+  [
+   "number '১০,০০০' is 10000",
+   true,
+   null
+  ],
+  [
+   "number '১২,৫০' is None",
+   true,
+   null
+  ],
+  [
+   "number '1,00,000' is 100000",
+   true,
+   null
+  ],
+  [
+   "number '0,125' is None",
+   true,
+   null
+  ],
+  [
+   "number '1234' is 1234",
+   true,
+   null
+  ],
+  [
+   "number '-5.25' is -5.25",
+   true,
+   null
+  ],
+  [
+   "number '+7' is 7",
+   true,
+   null
+  ],
+  [
+   "number '1,234,56' is None",
+   true,
+   null
+  ],
+  [
+   "number '100,000.5' is 100000.5",
+   true,
+   null
+  ],
+  [
+   "number '1.2.3' is None",
+   true,
+   null
+  ],
+  [
+   "number '' is None",
+   true,
+   null
+  ],
+  [
+   "number '12a' is None",
+   true,
+   null
+  ],
+  [
+   "number '1,000,' is None",
+   true,
+   null
+  ],
+  [
+   "number '2,50,000' is 250000",
+   true,
+   null
+  ],
+  [
+   "number ' 42 ' is 42",
+   true,
+   null
+  ],
+  [
+   "number '1000,000' is None",
+   true,
+   null
+  ],
+  [
+   "value 1e-07",
+   true,
+   null
+  ],
+  [
+   "value 1e+16",
+   true,
+   null
+  ],
+  [
+   "value 0.1",
+   true,
+   null
+  ],
+  [
+   "value 12",
+   true,
+   null
+  ],
+  [
+   "value -2.5",
+   true,
+   null
+  ],
+  [
+   "value nan",
+   true,
+   null
+  ],
+  [
+   "value inf",
+   true,
+   null
+  ],
+  [
+   "each chart belongs to its own sheet",
+   true,
+   null
+  ],
+  [
+   "the picture belongs to its sheet",
+   true,
+   null
+  ],
+  [
+   "pieces stand in the order of the sheets",
+   true,
+   null
+  ],
+  [
+   "nothing of an isolated sheet stays in the open part",
+   true,
+   null
+  ],
+  [
+   "and nothing else is taken with it",
+   true,
+   null
+  ],
+  [
+   "the section holds all of the sheet",
+   true,
+   null
+  ],
+  [
+   "very small and very large numbers keep their value",
+   true,
+   null
+  ],
+  [
+   "a cell merged over two rows is known in both",
+   true,
+   null
+  ],
+  [
+   "old Excel: dates are dates",
+   true,
+   null
+  ],
+  [
+   "old Excel: an error is not a number",
+   true,
+   null
+  ],
+  [
+   "old Excel: yes and no",
+   true,
+   null
+  ],
+  [
+   "old Excel: numbers",
+   true,
+   null
+  ],
+  [
+   "Word: notes, comments and charts stand behind their paragraph",
+   true,
+   null
+  ],
+  [
+   "Word: the isolated part takes its notes, comments and charts with it",
+   true,
+   null
+  ],
+  [
+   "Word: the others stay",
+   true,
+   null
+  ],
+  [
+   "Word: a wide cell does not push values into the wrong column",
+   true,
+   null
+  ],
+  [
+   "Word: a tall cell counts for all its rows",
+   true,
+   null
+  ],
+  [
+   "Word: cells inside form fields",
+   true,
+   null
+  ],
+  [
+   "Word: paragraphs inside form fields",
+   true,
+   null
+  ],
+  [
+   "Word: text boxes once",
+   true,
+   null
+  ],
+  [
+   "slides: charts and pictures on their own slide",
+   true,
+   null
+  ],
+  [
+   "nothing of an isolated slide stays",
+   true,
+   null
+  ],
+  [
+   "slides: the others stay",
+   true,
+   null
+  ],
+  [
+   "web: wide and tall cells",
+   true,
+   null
+  ],
+  [
+   "web: text in plain boxes is read, once",
+   true,
+   null
+  ],
+  [
+   "PDF: a table over three pages is one table",
+   true,
+   null
+  ],
+  [
+   "PDF: every row keeps its page",
+   true,
+   null
+  ],
+  [
+   "PDF: a repeated heading row is not data",
+   true,
+   null
+  ],
+  [
+   "PDF: another table stays another table",
+   true,
+   null
+  ],
+  [
+   "PDF: also when the parts of a long file are read apart",
+   true,
+   null
+  ],
+  [
+   "PDF: a table inside the isolated part goes with it",
+   true,
+   null
+  ],
+  [
+   "PDF: the table before it stays",
+   true,
+   null
+  ],
+  [
+   "a picture file: no part shows the whole picture",
+   true,
+   null
+  ],
+  [
+   "words that occur twice are refused",
+   true,
+   null
+  ],
+  [
+   "merged cells: filled in when nothing is isolated",
+   true,
+   null
+  ],
+  [
+   "merged cells: a name from an isolated row does not stay in the rows below",
+   true,
+   null
+  ],
+  [
+   "merged cells: the text for searching is written anew",
+   true,
+   null
+  ],
+  [
+   "merged cells: nor does the isolated part show a name of the open one",
+   true,
+   null
+  ],
+  [
+   "merged cells: the open part keeps its headings",
+   true,
+   null
+  ],
+  [
+   "merged cells: the same in Excel",
+   true,
+   null
+  ],
+  [
+   "headings on an isolated page do not stay with the rows of the next",
+   true,
+   null
+  ],
+  [
+   "a chart knows its sheets",
+   true,
+   null
+  ],
+  [
+   "a chart on an open sheet that shows an isolated one goes with it",
+   true,
+   null
+  ],
+  [
+   "one section inside another: the inner one keeps its text for itself",
+   true,
+   null
+  ],
+  [
+   "and the same when the file is read again",
+   true,
+   null
+  ],
+  [
+   "a section without any text of its own is refused",
+   true,
+   null
+  ],
+  [
+   "CSV: titles above the table are titles",
+   true,
+   null
+  ],
+  [
+   "CSV: a cell outside the headings is not lost",
+   true,
+   null
+  ],
+  [
+   "CSV: the line in the file is known",
+   true,
+   null
+  ],
+  [
+   "CSV: also after a cell of two lines",
+   true,
+   null
+  ],
+  [
+   "CSV: only empty lines",
+   true,
+   null
+  ],
+  [
+   "CSV: a single column",
+   true,
+   null
+  ],
+  [
+   "a heading without text of its own can be found",
+   true,
+   null
+  ],
+  [
+   "20,000 headings take less than 5 s",
+   true,
+   null
+  ],
+  [
+   "periods: January sales.csv / February sales.csv",
+   true,
+   null
+  ],
+  [
+   "periods: sales Jan 2026 / sales jan 2026 copy",
+   true,
+   null
+  ],
+  [
+   "periods: report_2025-03.pdf / report 2025-04.pdf",
+   true,
+   null
+  ],
+  [
+   "periods: Budget 2025 / Budget 2026",
+   true,
+   null
+  ],
+  [
+   "periods: Q1 plan / Q2 plan",
+   true,
+   null
+  ],
+  [
+   "periods: মার্চ প্রতিবেদন / এপ্রিল প্রতিবেদন",
+   true,
+   null
+  ],
+  [
+   "periods: Budget 2025 / Budget March",
+   true,
+   null
+  ],
+  [
+   "periods: pump list / pump table",
+   true,
+   null
+  ],
+  [
+   "periods: rates 2025 / rates 2025 new",
+   true,
+   null
+  ],
+  [
+   "a text of one huge block (block) takes less than 10 s",
+   true,
+   null
+  ],
+  [
+   "a text of one huge block (letters) takes less than 10 s",
+   true,
+   null
+  ],
+  [
+   "a text of one huge block (code) takes less than 10 s",
+   true,
+   null
+  ],
+  [
+   "a text of one huge block (codes) takes less than 10 s",
+   true,
+   null
+  ],
+  [
+   "a text of one huge block (minus) takes less than 10 s",
+   true,
+   null
+  ],
+  [
+   "no place in a file holds a value that JSON does not know",
+   true,
+   null
+  ],
+  [
+   "control: a plain line chart is measured",
+   true,
+   null
+  ],
+  [
+   "no guess: two scales",
+   true,
+   null
+  ],
+  [
+   "no guess: two places with one name",
+   true,
+   null
+  ],
+  [
+   "no guess: metres",
+   true,
+   null
+  ],
+  [
+   "no guess: a comma as decimal sign",
+   true,
+   null
+  ],
+  [
+   "no guess: the same with three digits",
+   true,
+   null
+  ],
+  [
+   "the owner looks first: even number of stray quotes",
+   true,
+   null
+  ],
+  [
+   "the owner looks first: closed by a later row",
+   true,
+   null
+  ],
+  [
+   "a quoted address over two lines is fine",
+   true,
+   null
+  ],
+  [
+   "a row without values behind an empty line is not a heading",
+   true,
+   null
+  ],
+  [
+   "a crossed-out cell is no number",
+   true,
+   null
+  ],
+  [
+   "old Excel: title, two tables and a hidden row",
+   true,
+   null
+  ],
+  [
+   "a part of 60,000 rows is found at once (0.01 s)",
+   true,
+   null
+  ],
+  [
+   "text outside the visible page is left out and reported",
+   true,
+   null
+  ],
+  [
+   "(50), 75- and (১২০) are below zero in a column of numbers",
+   true,
+   null
+  ],
+  [
+   "(1) beside words stays a footnote",
+   true,
+   null
+  ],
+  [
+   "and the text stays as it is written",
+   true,
+   null
+  ],
+  [
+   "mostly brackets: no guess",
+   true,
+   null
+  ],
+  [
+   "footnotes in brackets are not below zero",
+   true,
+   null
+  ],
+  [
+   "a year in brackets is not below zero",
+   true,
+   null
+  ],
+  [
+   "Excel: two tables beside each other are two",
+   true,
+   null
+  ],
+  [
+   "their places in the sheet",
+   true,
+   null
+  ],
+  [
+   "Excel: one table stays one: an empty column inside one table",
+   true,
+   null
+  ],
+  [
+   "Excel: one table stays one: names on both sides and lines that belong together",
+   true,
+   null
+  ],
+  [
+   "Excel: the same headings twice are two tables",
+   true,
+   null
+  ],
+  [
+   "PDF: a form value that is stored in the field above",
+   true,
+   null
+  ],
+  [
+   "PDF: a line that is not shown is marked",
+   true,
+   null
+  ],
+  [
+   "PDF: a page of unseen text counts as machine reading",
+   true,
+   null
+  ],
+  [
+   "Word: hidden text in a table is marked",
+   true,
+   null
+  ],
+  [
+   "Excel: beside each other only when each side has numbers",
+   true,
+   null
+  ],
+  [
+   "Excel: missing values at the end prove nothing",
+   true,
+   null
+  ],
+  [
+   ".5 is a half",
+   true,
+   null
+  ],
+  [
+   "brackets on the second page are read with the numbers of the first",
+   true,
+   null
+  ]
+ ]
+}

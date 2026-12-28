@@ -1,0 +1,8 @@
+after_crashes {'states': {'active': 37, 'failed': 28, 'needs_review': 1}, 'errors': ['index:', 'too_large_expanded', 'empty', 'encrypted', 'unsafe_archive', 'corrupt', 'type_mismatch', 'unsafe_xml'], 'chunks': 56, 'index_entries': 56, 'versions': 66, 'documents': 66}
+retry 42
+kill database at 40
+{'search': {'http': 401}, 'list_documents': {'http': 401}, 'fetch': {'http': 401}, 'related': {'http': 401}}
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: GET /datasets/f107deee31da445eb511a91bf4efee3c/documents -> {"code": 401, "message": "Invalid access token"}
+after_database_crash {'states': {'active': 40, 'extracted': 2, 'failed': 7, 'needs_review': 1, 'uploaded': 16}, 'errors': ['index:', 'too_large_expanded', 'empty', 'encrypted', 'unsafe_archive', 'corrupt', 'type_mismatch', 'unsafe_xml'], 'chunks': 59, 'index_entries': 60, 'versions': 66, 'documents': 66}
+retry 0

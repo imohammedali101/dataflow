@@ -1,0 +1,423 @@
+{
+ "label": "old",
+ "seed": 2,
+ "documents": 62,
+ "planted_found": {
+  "version": "4/4",
+  "references": "21/21",
+  "duplicate": "1/1",
+  "joins_table": "0/1",
+  "conflict": "3/3",
+  "translation (named as such)": "0/3"
+ },
+ "named_and_true": {
+  "changed_value": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  },
+  "conflicts_with": {
+   "named": 93,
+   "true": 3,
+   "share": 0.03
+  },
+  "duplicate": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "near_duplicate": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "references": {
+   "named": 30,
+   "true": 30,
+   "share": 1.0
+  },
+  "shares_codes": {
+   "named": 46,
+   "true": 46,
+   "share": 1.0
+  },
+  "similar": {
+   "named": 95,
+   "true": 89,
+   "share": 0.94
+  },
+  "version_of": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  }
+ },
+ "newer_right": "0/4",
+ "newer_wrong": 0,
+ "related_ms": {
+  "p50": 4.3,
+  "p95": 6.7
+ },
+ "wrong": [
+  [
+   "conflicts_with",
+   "সরবরাহকারীর বিল পরিশোধ.docx",
+   "দাপ্তরিক ভ্রমণ.docx",
+   {
+    "other": "6-2-2025 তারিখ থেকে কার্যকর ।",
+    "this": "3-2-2025 তারিখ থেকে কার্যকর ।"
+   }
+  ],
+  [
+   "conflicts_with",
+   "সরবরাহকারীর বিল পরিশোধ.docx",
+   "উচ্চতায় কাজ.docx",
+   {
+    "other": "8-2-2025 তারিখ থেকে কার্যকর ।",
+    "this": "3-2-2025 তারিখ থেকে কার্যকর ।"
+   }
+  ],
+  [
+   "conflicts_with",
+   "উচ্চতায় কাজ.docx",
+   "দাপ্তরিক ভ্রমণ.docx",
+   {
+    "other": "6-2-2025 তারিখ থেকে কার্যকর ।",
+    "this": "8-2-2025 তারিখ থেকে কার্যকর ।"
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Surma Electric CT-2025-630.md",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Teesta Packaging CT-2025-730.md",
+   {
+    "other": "Delivery takes place within 56 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Buriganga Paints CT-2025-332 2025-02-10.md",
+   {
+    "other": "Delivery takes place within 116 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Buriganga Paints CT-2025-332 2025-05-20.md",
+   {
+    "other": "Delivery takes place within 116 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   {
+    "other": "Delivery takes place within 115 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   {
+    "other": "Delivery takes place within 115 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "copy of Padma Cold Chain CT-2025-217.docx",
+   {
+    "other": "Delivery takes place within 25 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Padma Cold Chain CT-2025-217.docx",
+   {
+    "other": "Delivery takes place within 25 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Matamuhuri Cables CT-2025-873.docx",
+   {
+    "other": "Delivery takes place within 80 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v1.docx",
+   "Jamuna Scales CT-2025-533 amended.docx",
+   {
+    "other": "Delivery takes place within 27 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Surma Electric CT-2025-630.md",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Teesta Packaging CT-2025-730.md",
+   {
+    "other": "Delivery takes place within 56 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Buriganga Paints CT-2025-332 2025-02-10.md",
+   {
+    "other": "Delivery takes place within 116 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Buriganga Paints CT-2025-332 2025-05-20.md",
+   {
+    "other": "Delivery takes place within 116 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   {
+    "other": "Delivery takes place within 115 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   {
+    "other": "Delivery takes place within 115 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "copy of Padma Cold Chain CT-2025-217.docx",
+   {
+    "other": "Delivery takes place within 25 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Padma Cold Chain CT-2025-217.docx",
+   {
+    "other": "Delivery takes place within 25 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Matamuhuri Cables CT-2025-873.docx",
+   {
+    "other": "Delivery takes place within 80 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Karnaphuli Pumps CT-2025-675 v2.docx",
+   "Jamuna Scales CT-2025-533 amended.docx",
+   {
+    "other": "Delivery takes place within 27 days of signature.",
+    "this": "Delivery takes place within 59 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   "Surma Electric CT-2025-630.md",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   "Teesta Packaging CT-2025-730.md",
+   {
+    "other": "Delivery takes place within 56 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   "Buriganga Paints CT-2025-332 2025-02-10.md",
+   {
+    "other": "Delivery takes place within 116 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   "Buriganga Paints CT-2025-332 2025-05-20.md",
+   {
+    "other": "Delivery takes place within 116 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   "copy of Padma Cold Chain CT-2025-217.docx",
+   {
+    "other": "Delivery takes place within 25 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   "Padma Cold Chain CT-2025-217.docx",
+   {
+    "other": "Delivery takes place within 25 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   "Matamuhuri Cables CT-2025-873.docx",
+   {
+    "other": "Delivery takes place within 80 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v1.docx",
+   "Jamuna Scales CT-2025-533 amended.docx",
+   {
+    "other": "Delivery takes place within 27 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   "Surma Electric CT-2025-630.md",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   "Teesta Packaging CT-2025-730.md",
+   {
+    "other": "Delivery takes place within 56 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   "Buriganga Paints CT-2025-332 2025-02-10.md",
+   {
+    "other": "Delivery takes place within 116 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   "Buriganga Paints CT-2025-332 2025-05-20.md",
+   {
+    "other": "Delivery takes place within 116 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   "copy of Padma Cold Chain CT-2025-217.docx",
+   {
+    "other": "Delivery takes place within 25 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   "Padma Cold Chain CT-2025-217.docx",
+   {
+    "other": "Delivery takes place within 25 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   "Matamuhuri Cables CT-2025-873.docx",
+   {
+    "other": "Delivery takes place within 80 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Bangshi Logistics CT-2025-843 v2.docx",
+   "Jamuna Scales CT-2025-533 amended.docx",
+   {
+    "other": "Delivery takes place within 27 days of signature.",
+    "this": "Delivery takes place within 115 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Buriganga Paints CT-2025-332 2025-02-10.md",
+   "Surma Electric CT-2025-630.md",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 116 days of signature."
+   }
+  ]
+ ]
+}

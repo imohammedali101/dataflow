@@ -1,0 +1,7 @@
+80 mixed files each, same generator, new importer (one status call a second)
+RAGFlow workers 1: 80 files in 263 s = 1095 files/hour; {'active': 210, 'failed': 7, 'needs_review': 1}
+rfprobe-ingestor-1 323.4MiB / 1.465GiB
+RAGFlow workers 3: 80 files in 224 s = 1285 files/hour; {'active': 290, 'failed': 7, 'needs_review': 1}
+rfprobe-ingestor-1 341.6MiB / 1.465GiB
+RAGFlow workers 1: 80 files in 256 s = 1125 files/hour; {'active': 370, 'failed': 7, 'needs_review': 1}
+RAGFlow workers 3: 80 files in 201 s = 1432 files/hour; {'active': 450, 'failed': 7, 'needs_review': 1}

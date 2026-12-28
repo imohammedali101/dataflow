@@ -1,0 +1,122 @@
+{
+ "files": 42,
+ "kills": {
+  "all": 8,
+  "vectors": 8,
+  "importer": 27,
+  "reader": 11,
+  "gateway": 5,
+  "brain": 1
+ },
+ "checks": [
+  [
+   "every file accounted for",
+   true,
+   42
+  ],
+  [
+   "the same documents as without faults",
+   true,
+   "42 and 42"
+  ],
+  [
+   "every text, table, picture and vector identical",
+   true,
+   []
+  ],
+  [
+   "no document twice",
+   true,
+   null
+  ],
+  [
+   "one current version each",
+   true,
+   null
+  ],
+  [
+   "no half versions",
+   true,
+   null
+  ],
+  [
+   "nothing marked as failed because of a kill",
+   true,
+   []
+  ],
+  [
+   "database sound",
+   true,
+   null
+  ],
+  [
+   "a second importer steps back",
+   true,
+   "12:24:22 another importer is running already"
+  ],
+  [
+   "search works",
+   true,
+   null
+  ],
+  [
+   "without the question model words still work, and the answer says so",
+   true,
+   "854 ms"
+  ],
+  [
+   "a damaged original is noticed",
+   true,
+   2
+  ],
+  [
+   "damaged texts, tables and vectors are made again",
+   true,
+   [
+    57,
+    [
+     [
+      "hit",
+      "register_EQ-1006.xlsx"
+     ],
+     [
+      "ref",
+      "register_EQ-1006.xlsx"
+     ]
+    ],
+    "151 s"
+   ]
+  ],
+  [
+   "all as before the damage",
+   true,
+   [
+    [],
+    "16 s"
+   ]
+  ],
+  [
+   "repaired in their place: no new versions, all citations still valid",
+   true,
+   [
+    84,
+    84
+   ]
+  ],
+  [
+   "damaged blocks of the index are made again",
+   true,
+   "1"
+  ],
+  [
+   "with the same answers",
+   true,
+   null
+  ],
+  [
+   "a damaged database is recognised",
+   true,
+   "*** in database main ***\nTree 18 page 986: btreeInitPage() returns error code 11"
+  ]
+ ]
+}

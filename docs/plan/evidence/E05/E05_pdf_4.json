@@ -1,0 +1,117 @@
+{
+ "seed": 4,
+ "seconds_each": 0.08,
+ "results": {
+  "pdf/all": {
+   "charts": 150,
+   "answered": 140,
+   "values_given": 914,
+   "right": 914,
+   "values_drawn": 946
+  },
+  "pdf/bar": {
+   "charts": 51,
+   "answered": 49,
+   "values_given": 210,
+   "right": 210,
+   "values_drawn": 210
+  },
+  "pdf/barh": {
+   "charts": 19,
+   "answered": 19,
+   "values_given": 88,
+   "right": 88,
+   "values_drawn": 88
+  },
+  "pdf/grouped": {
+   "charts": 23,
+   "answered": 17,
+   "values_given": 158,
+   "right": 158,
+   "values_drawn": 190
+  },
+  "pdf/line": {
+   "charts": 22,
+   "answered": 22,
+   "values_given": 104,
+   "right": 104,
+   "values_drawn": 104
+  },
+  "pdf/lines": {
+   "charts": 14,
+   "answered": 13,
+   "values_given": 150,
+   "right": 150,
+   "values_drawn": 150
+  },
+  "pdf/stacked": {
+   "charts": 21,
+   "answered": 20,
+   "values_given": 204,
+   "right": 204,
+   "values_drawn": 204
+  }
+ },
+ "wrong_or_silent": [
+  [
+   "pdf",
+   2,
+   "grouped",
+   "fivethirtyeight"
+  ],
+  [
+   "pdf",
+   14,
+   "bar",
+   "fivethirtyeight"
+  ],
+  [
+   "pdf",
+   33,
+   "stacked",
+   "seaborn-v0_8-whitegrid"
+  ],
+  [
+   "pdf",
+   83,
+   "grouped",
+   "classic"
+  ],
+  [
+   "pdf",
+   86,
+   "grouped",
+   "fivethirtyeight"
+  ],
+  [
+   "pdf",
+   95,
+   "grouped",
+   "classic"
+  ],
+  [
+   "pdf",
+   105,
+   "grouped",
+   "fivethirtyeight"
+  ],
+  [
+   "pdf",
+   121,
+   "lines",
+   "fivethirtyeight"
+  ],
+  [
+   "pdf",
+   143,
+   "bar",
+   "classic"
+  ],
+  [
+   "pdf",
+   149,
+   "grouped",
+   "fivethirtyeight"
+  ]
+ ]
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "label": "400k passages, local translation",
+  "at": "2026-12-24 18:08",
+  "documents": null,
+  "times": {
+   "one person": {
+    "n": 60,
+    "p50": 212.1,
+    "p95": 352.4,
+    "p99": 517.5,
+    "max": 517,
+    "refused": 0,
+    "per_s": 4.4
+   },
+   "three at once": {
+    "n": 60,
+    "p50": 508.7,
+    "p95": 1091.7,
+    "p99": 1266.1,
+    "max": 1266,
+    "refused": 0,
+    "per_s": 5.3
+   },
+   "twenty at once": {
+    "n": 60,
+    "p50": 3084.8,
+    "p95": 3644.8,
+    "p99": 3748.7,
+    "max": 3749,
+    "refused": 0,
+    "per_s": 6.1
+   },
+   "codes, one person": {
+    "n": 40,
+    "p50": 2.6,
+    "p95": 3.3,
+    "p99": 3.3,
+    "max": 3,
+    "refused": 0,
+    "per_s": 366.6
+   }
+  },
+  "memory": [
+   "kgm-gateway-1 314MiB / 1.172GiB",
+   "kgm-importer-1 66.08MiB / 1.074GiB",
+   "kgm-brain-1 837.5MiB / 1.172GiB",
+   "kgm-reader-1 47.45MiB / 1.758GiB",
+   "kgm-vectors-1 55.5MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "400k passages, AI translates",
+  "at": "2026-12-24 18:09",
+  "documents": null,
+  "times": {
+   "one person": {
+    "n": 60,
+    "p50": 90.0,
+    "p95": 137.9,
+    "p99": 173.4,
+    "max": 173,
+    "refused": 0,
+    "per_s": 10.6
+   },
+   "three at once": {
+    "n": 60,
+    "p50": 159.1,
+    "p95": 207.4,
+    "p99": 230.0,
+    "max": 230,
+    "refused": 0,
+    "per_s": 18.4
+   },
+   "twenty at once": {
+    "n": 60,
+    "p50": 645.3,
+    "p95": 1382.9,
+    "p99": 1574.7,
+    "max": 1575,
+    "refused": 0,
+    "per_s": 26.6
+   },
+   "codes, one person": {
+    "n": 40,
+    "p50": 3.6,
+    "p95": 4.1,
+    "p99": 4.6,
+    "max": 5,
+    "refused": 0,
+    "per_s": 268.3
+   }
+  },
+  "memory": [
+   "kgm-gateway-1 414.8MiB / 1.172GiB",
+   "kgm-importer-1 64.98MiB / 1.074GiB",
+   "kgm-brain-1 843.8MiB / 1.172GiB",
+   "kgm-reader-1 45.96MiB / 1.758GiB",
+   "kgm-vectors-1 55.5MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "1M passages, AI translates",
+  "at": "2026-12-24 18:14",
+  "documents": null,
+  "times": {
+   "one person": {
+    "n": 60,
+    "p50": 232.9,
+    "p95": 367.8,
+    "p99": 543.3,
+    "max": 543,
+    "refused": 0,
+    "per_s": 4.2
+   },
+   "three at once": {
+    "n": 60,
+    "p50": 271.9,
+    "p95": 410.4,
+    "p99": 441.4,
+    "max": 441,
+    "refused": 0,
+    "per_s": 10.4
+   },
+   "twenty at once": {
+    "n": 60,
+    "p50": 1827.4,
+    "p95": 2356.8,
+    "p99": 2707.0,
+    "max": 2707,
+    "refused": 0,
+    "per_s": 10.5
+   },
+   "codes, one person": {
+    "n": 40,
+    "p50": 5.0,
+    "p95": 7.0,
+    "p99": 10.0,
+    "max": 10,
+    "refused": 0,
+    "per_s": 185.2
+   }
+  },
+  "memory": [
+   "kgm-gateway-1 877.3MiB / 1.172GiB",
+   "kgm-importer-1 50.11MiB / 1.074GiB",
+   "kgm-brain-1 825.2MiB / 1.172GiB",
+   "kgm-reader-1 45.72MiB / 1.758GiB",
+   "kgm-vectors-1 55.41MiB / 900MiB"
+  ]
+ },
+ {
+  "label": "1M passages, local translation",
+  "at": "2026-12-24 18:15",
+  "documents": null,
+  "times": {
+   "one person": {
+    "n": 60,
+    "p50": 338.3,
+    "p95": 568.9,
+    "p99": 642.8,
+    "max": 643,
+    "refused": 0,
+    "per_s": 2.8
+   },
+   "three at once": {
+    "n": 60,
+    "p50": 644.5,
+    "p95": 1235.1,
+    "p99": 1297.2,
+    "max": 1297,
+    "refused": 0,
+    "per_s": 4.4
+   },
+   "twenty at once": {
+    "n": 60,
+    "p50": 3914.2,
+    "p95": 4500.8,
+    "p99": 4624.1,
+    "max": 4624,
+    "refused": 0,
+    "per_s": 5.7
+   },
+   "codes, one person": {
+    "n": 40,
+    "p50": 3.6,
+    "p95": 4.2,
+    "p99": 4.5,
+    "max": 5,
+    "refused": 0,
+    "per_s": 274.4
+   }
+  },
+  "memory": [
+   "kgm-gateway-1 896.5MiB / 1.172GiB",
+   "kgm-importer-1 150.3MiB / 1.074GiB",
+   "kgm-brain-1 839.4MiB / 1.172GiB",
+   "kgm-reader-1 45.97MiB / 1.758GiB",
+   "kgm-vectors-1 55.41MiB / 900MiB"
+  ]
+ }
+]

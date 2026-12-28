@@ -1,0 +1,35 @@
+{
+ "question": "Is a hidden code recognisable by time? P-026",
+ "readable_codes": 9551,
+ "pairs": 78,
+ "look_alikes_each": 4,
+ "before": [
+  {
+   "n": 1950,
+   "hidden_ms": 8.753,
+   "invented_ms": 8.686,
+   "p": 0.401
+  },
+  {
+   "n": 1950,
+   "hidden_ms": 8.267,
+   "invented_ms": 8.225,
+   "p": 0.605
+  }
+ ],
+ "erased": [
+  {
+   "n": 1950,
+   "hidden_ms": 8.117,
+   "invented_ms": 8.093,
+   "p": 0.713
+  },
+  {
+   "n": 1950,
+   "hidden_ms": 9.013,
+   "invented_ms": 9.024,
+   "p": 0.932
+  }
+ ],
+ "program": "system/tests/e26_time.py 25"
+}

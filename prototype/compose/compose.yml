@@ -1,0 +1,181 @@
+# THROWAWAY PROTOTYPE. Not a production deployment.
+# No host ports are published. The network is internal, so no container can reach the internet.
+name: rfprobe
+x-rf: &rf
+  image: ${RAGFLOW_IMAGE:-infiniflow/ragflow:v1.1.0}
+  environment: &rfenv
+    RAGFLOW_INGESTOR_CONCURRENT_WORKERS: "${INGEST_WORKERS:-1}"
+    MYSQL_PASSWORD: ${MYSQL_PASSWORD:?}
+    ELASTIC_PASSWORD: ${ELASTIC_PASSWORD:?}
+    MINIO_PASSWORD: ${MINIO_PASSWORD:?}
+    REDIS_PASSWORD: ${REDIS_PASSWORD:?}
+    ADMIN_DEFAULT_PASSWORD: ${ADMIN_DEFAULT_PASSWORD:?}
+    MYSQL_HOST: mysql
+    ES_HOST: es
+    MINIO_HOST: minio
+    KVROCKS_HOST: kvrocks
+    NATS_HOST: nats
+    TEI_HOST: embed
+    DOC_ENGINE: elasticsearch
+    ALLOW_ANY_HOST: "0"
+    REGISTER_ENABLED: ${REGISTER_ENABLED:-1}
+    ENABLE_REGISTER: ${REGISTER_ENABLED:-1}
+    EMBEDDING_BATCH_SIZE: "8"
+    TZ: UTC
+  volumes:
+    - ./service_conf.yaml.template:/ragflow/conf/service_conf.yaml.template:ro
+    - ./entrypoint.sh:/ragflow/entrypoint.sh:ro
+    - ./mapping.json:/ragflow/conf/mapping.json:ro
+  networks: [internal]
+services:
+  es:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.19.4
+    environment:
+      ELASTIC_PASSWORD: ${ELASTIC_PASSWORD:?}
+      ES_JAVA_OPTS: "-Xms768m -Xmx768m"
+      discovery.type: single-node
+      xpack.security.enabled: "true"
+      xpack.security.http.ssl.enabled: "false"
+      xpack.security.transport.ssl.enabled: "false"
+      xpack.ml.enabled: "false"
+      ingest.geoip.downloader.enabled: "false"
+      cluster.routing.allocation.disk.watermark.low: 5gb
+      cluster.routing.allocation.disk.watermark.high: 3gb
+      cluster.routing.allocation.disk.watermark.flood_stage: 2gb
+    mem_limit: 1800m
+    ulimits: { nofile: { soft: 65536, hard: 65536 }, memlock: { soft: -1, hard: -1 } }
+    volumes: [es:/usr/share/elasticsearch/data]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -u \"elastic:$$ELASTIC_PASSWORD\" http://localhost:9200/_cluster/health >/dev/null"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+    networks: [internal]
+  mysql:
+    image: mysql:8.0.40
+    environment: { MYSQL_ROOT_PASSWORD: "${MYSQL_PASSWORD:?}" }
+    command:
+      - --max_connections=300
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --default-authentication-plugin=mysql_native_password
+      - --init-file=/data/application/init.sql
+      - --innodb-buffer-pool-size=256M
+      - --innodb-redo-log-capacity=256M
+      - --performance-schema=OFF
+      - --binlog_expire_logs_seconds=604800
+    mem_limit: 768m
+    volumes: ["mysql:/var/lib/mysql", "./init.sql:/data/application/init.sql:ro"]
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h127.0.0.1 -uroot -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 3s
+      timeout: 3s
+      retries: 60
+    networks: [internal]
+  minio:
+    image: pgsty/silo:RELEASE.2026-08-06T00-00-00Z
+    command: ["server", "--console-address", ":9001", "/data"]
+    environment: { MINIO_ROOT_USER: rag_flow, MINIO_ROOT_PASSWORD: "${MINIO_PASSWORD:?}" }
+    mem_limit: 384m
+    volumes: [minio:/data]
+    networks: [internal]
+  kvrocks:
+    image: apache/kvrocks:2.16.0
+    entrypoint: ["/bin/sh", "/etc/kvrocks/entrypoint.sh"]
+    user: "0:0"
+    environment: { REDIS_PASSWORD: "${REDIS_PASSWORD:?}" }
+    mem_limit: 384m
+    volumes: ["kvrocks:/var/lib/kvrocks", "./kvrocks-entrypoint.sh:/etc/kvrocks/entrypoint.sh:ro"]
+    # The image's own health check uses port 6666; this deployment listens on 6379.
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -p 6379 -a \"$$REDIS_PASSWORD\" --no-auth-warning ping | grep -q PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    networks: [internal]
+  nats:
+    image: nats:2.14.2
+    command: -js -sd /data --http_port 8222
+    mem_limit: 128m
+    volumes: [nats:/data]
+    networks: [internal]
+  embed:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command: ["-m", "/models/${EMBED_GGUF:-embeddinggemma-2-q8_0.gguf}", "--embedding", "--pooling", "${EMBED_POOLING:-mean}", "--host", "0.0.0.0", "--port", "80", "-c", "4096", "-np", "2", "-b", "2048", "-ub", "2048", "-t", "${EMBED_THREADS:-2}", "--alias", "kg-embed"]
+    mem_limit: 1600m
+    cpu_shares: 64 # passages give way to searches
+    volumes: ["models:/models:ro"]
+    networks: [internal]
+  # Same model, same file in memory, for questions only, so that a question never waits for a passage.
+  embedq:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    profiles: [app]
+    command: ["-m", "/models/${EMBED_GGUF:-embeddinggemma-2-q8_0.gguf}", "--embedding", "--pooling", "${EMBED_POOLING:-mean}", "--host", "0.0.0.0", "--port", "80", "-c", "1024", "-np", "2", "-b", "512", "-ub", "512", "-t", "${EMBED_THREADS:-2}", "--alias", "kg-embed"]
+    mem_limit: 800m
+    volumes: ["models:/models:ro"]
+    networks: [internal]
+  # Adds model prefixes and lets a live question overtake import work.
+  embedgw:
+    image: rfprobe-gateway:dev
+    profiles: [app]
+    command: ["embed-proxy"]
+    user: "0:0"
+    environment: { EMBED_UPSTREAM: "http://embed:80", EMBED_QUESTIONS: "${EMBED_QUESTIONS:-http://embedq:80}", QUERY_PREFIX: "${QUERY_PREFIX:-task: search result | query: }", DOC_PREFIX: "${DOC_PREFIX:-title: none | text: }" }
+    mem_limit: 128m
+    networks: [internal]
+  migrate:
+    <<: *rf
+    command: ["--migrate"]
+    depends_on: { mysql: { condition: service_healthy }, es: { condition: service_healthy } }
+  # Single-process form, used only to compare memory in T1.
+  allinone:
+    <<: *rf
+    profiles: [allinone]
+    mem_limit: 2g
+    depends_on: { mysql: { condition: service_healthy }, es: { condition: service_healthy } }
+  admin:
+    <<: *rf
+    command: ["--admin"]
+    mem_limit: 512m
+    depends_on: { migrate: { condition: service_completed_successfully } }
+  api:
+    <<: *rf
+    command: ["--api"]
+    mem_limit: 1g
+    depends_on: { migrate: { condition: service_completed_successfully } }
+  ingestor:
+    <<: *rf
+    command: ["--ingestor"]
+    cpu_shares: 64
+    mem_limit: 1500m
+    depends_on: { migrate: { condition: service_completed_successfully } }
+  gateway:
+    image: rfprobe-gateway:dev
+    profiles: [app]
+    environment:
+      MYSQL_DSN: "root:${MYSQL_PASSWORD}@tcp(mysql:3306)/kg?parseTime=true&multiStatements=true"
+      RAGFLOW_URL: http://api:9380
+      SEARCH_MODE: ${SEARCH_MODE:-}
+      RERANK_URL: ${RERANK_URL:-}
+      TEST_PAUSE: ${TEST_PAUSE:-0s}
+    mem_limit: 256m
+    volumes: ["store:/store", "runtime:/runtime"]
+    networks: [internal]
+  lab:
+    image: rfprobe-lab:dev
+    profiles: [app]
+    cpu_shares: 64 # text reading gives way to searches
+    command: ["sleep", "infinity"]
+    environment:
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?}
+      ELASTIC_PASSWORD: ${ELASTIC_PASSWORD:?}
+      ADMIN_DEFAULT_PASSWORD: ${ADMIN_DEFAULT_PASSWORD:?}
+      RF_PASSWORD: ${RF_PASSWORD:?}
+      PYTHONUTF8: "1"
+    mem_limit: 1500m
+    volumes: ["../..:/work", "store:/store", "runtime:/runtime", "models:/models:ro"]
+    working_dir: /work/prototype
+    networks: [internal]
+volumes: { es: , mysql: , minio: , kvrocks: , nats: , models: , store: , runtime: }
+networks:
+  internal: { internal: true }

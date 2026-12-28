@@ -1,0 +1,30 @@
+ok   reader: 1983 requests  57s
+ok   denied: 1983 requests  57s
+ok   disabled: 1 requests  57s
+ok   oldtoken: 1 requests  57s
+ok   two: 1983 requests  57s
+ok   admin: 1983 requests  57s
+ok   single: 1983 requests  57s
+ok   expired: 1983 requests  57s
+ok   nogrant: 1983 requests  57s
+ok   sealed: 1983 requests  57s
+ok   group: 1983 requests  57s
+ok   owner: 1983 requests  57s
+ok   searchonly: 1983 requests  57s
+ok   requests in all 21815 57s
+ok   search: leaks in 220 probes 0 82s
+ok   search: permitted documents are found 65/65 82s
+ok   no rights gives the normal empty answer  82s
+ok   no totals or scores in a search answer  83s
+ok   browser pages are refused 403 83s
+ok   a wrong token is refused  83s
+ok   no other way in  83s
+ok   time says nothing: opening an evidence id {'hidden': 3.31, 'invented': 3.29, 'deleted': 3.29} p=0.612 86s
+ok   time says nothing: contents of a document {'hidden': 2.73, 'invented': 2.73, 'deleted': 2.7} p=0.9545 89s
+ok   time says nothing: searching a code {'hidden': 4.21, 'invented': 4.3} p=0.4825 92s
+ok   time does not tell that somebody else asked the same new 160 ms, asked by another before 161 ms, p=0.9625 210s
+ok   asking again is fast, median of 9 17 211s
+ok   the same question twice gives the same bytes 0 235s
+ok   83 hidden documents erased, index rebuilt: answers that changed, of 98  300s
+ok   questions around a hidden code are as fast as after it was erased 0.994 0.992 (hidden/invented) 393s
+failed: 0 of 29

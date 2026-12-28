@@ -1,0 +1,579 @@
+{
+ "questions": 463,
+ "by_type": {
+  "all": {
+   "n": 432,
+   "first": 0.836,
+   "in5": 0.947,
+   "mrr": 0.876
+  },
+  "cross_language/bn>en": {
+   "n": 40,
+   "first": 0.675,
+   "in5": 0.9,
+   "mrr": 0.749
+  },
+  "cross_language/en>bn": {
+   "n": 16,
+   "first": 0.812,
+   "in5": 0.875,
+   "mrr": 0.844
+  },
+  "exact_id/bn": {
+   "n": 40,
+   "first": 1.0,
+   "in5": 1.0,
+   "mrr": 1.0
+  },
+  "exact_id/en": {
+   "n": 40,
+   "first": 1.0,
+   "in5": 1.0,
+   "mrr": 1.0
+  },
+  "new_wording/bn>en": {
+   "n": 40,
+   "first": 0.775,
+   "in5": 0.875,
+   "mrr": 0.817
+  },
+  "new_wording/en": {
+   "n": 40,
+   "first": 0.9,
+   "in5": 0.975,
+   "mrr": 0.933
+  },
+  "new_wording/en>bn": {
+   "n": 16,
+   "first": 0.125,
+   "in5": 0.75,
+   "mrr": 0.296
+  },
+  "paraphrase/en": {
+   "n": 40,
+   "first": 0.55,
+   "in5": 0.825,
+   "mrr": 0.654
+  },
+  "semantic/bn": {
+   "n": 40,
+   "first": 0.825,
+   "in5": 1.0,
+   "mrr": 0.892
+  },
+  "semantic/en": {
+   "n": 40,
+   "first": 0.95,
+   "in5": 1.0,
+   "mrr": 0.975
+  },
+  "semantic/mix": {
+   "n": 40,
+   "first": 0.975,
+   "in5": 1.0,
+   "mrr": 0.988
+  },
+  "table/en": {
+   "n": 40,
+   "first": 1.0,
+   "in5": 1.0,
+   "mrr": 1.0
+  }
+ },
+ "no_answer": {
+  "n": 31,
+  "said_so": 31
+ },
+ "ms": {
+  "cross_language": {
+   "p50": 214.6,
+   "p95": 429.0
+  },
+  "exact_id": {
+   "p50": 26.5,
+   "p95": 62.4
+  },
+  "new_wording": {
+   "p50": 247.2,
+   "p95": 499.6
+  },
+  "no_answer": {
+   "p50": 175.1,
+   "p95": 263.4
+  },
+  "paraphrase": {
+   "p50": 233.6,
+   "p95": 411.8
+  },
+  "semantic": {
+   "p50": 220.2,
+   "p95": 375.3
+  },
+  "table": {
+   "p50": 17.4,
+   "p95": 24.0
+  }
+ },
+ "failed": [
+  {
+   "q": "মোংলা এর হিমাগার এর চলার সময়সীমা কত?",
+   "type": "cross_language",
+   "lang": "bn>en",
+   "want": "record_EQ-1919.pdf",
+   "got": [
+    [
+     "record_EQ-1208.pdf",
+     "হিমাগার নথি EQ-1208\nযশোর কেন্দ্রের হিমাগার EQ-1208 এর চলার স"
+    ],
+    [
+     "record_EQ-1732.json",
+     "হিমাগার নথি EQ-1732\nরংপুর কেন্দ্রের হিমাগার EQ-1732 এর চলার "
+    ],
+    [
+     "record_EQ-1939.pdf",
+     "বয়লার নথি EQ-1939\nমোংলা কেন্দ্রের বয়লার EQ-1939 এর চলার সম"
+    ]
+   ]
+  },
+  {
+   "q": "দিনাজপুর এর ওজন সেতু এর চলার সময়সীমা কত?",
+   "type": "cross_language",
+   "lang": "bn>en",
+   "want": "record_EQ-1155.md",
+   "got": [
+    [
+     "record_EQ-1249.pdf",
+     "ওজন সেতু নথি EQ-1249\nদিনাজপুর কেন্দ্রের ওজন সেতু EQ-1249 এর "
+    ],
+    [
+     "record_EQ-1381.pdf",
+     "ওজন সেতু নথি EQ-1381\nদিনাজপুর কেন্দ্রের ওজন সেতু EQ-1381 এর "
+    ],
+    [
+     "record_EQ-1364.pdf",
+     "Weighbridge record EQ-1364\nThe weighbridge EQ-1364 at the Di"
+    ]
+   ]
+  },
+  {
+   "q": "মোংলা এর হিমাগার এর বীমাকৃত মূল্য কত?",
+   "type": "cross_language",
+   "lang": "bn>en",
+   "want": "record_EQ-1594.json",
+   "got": [
+    [
+     "record_EQ-1495.pdf",
+     "হিমাগার নথি EQ-1495\nবগুড়া কেন্দ্রের হিমাগার EQ-1495 এর বীমা"
+    ],
+    [
+     "record_EQ-1665.pdf",
+     "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site "
+    ],
+    [
+     "record_EQ-1695.docx",
+     "ওজন সেতু নথি EQ-1695\nমোংলা কেন্দ্রের ওজন সেতু EQ-1695 এর বীম"
+    ]
+   ]
+  },
+  {
+   "q": "বগুড়া এর হিমাগার এর দৈনিক উৎপাদন কত?",
+   "type": "cross_language",
+   "lang": "bn>en",
+   "want": "record_EQ-1844.pdf",
+   "got": [
+    [
+     "record_EQ-1657.pdf",
+     "হিমাগার নথি EQ-1657\nযশোর কেন্দ্রের হিমাগার EQ-1657 এর দৈনিক "
+    ],
+    [
+     "record_EQ-1640.docx",
+     "হিমাগার নথি EQ-1640\nদিনাজপুর কেন্দ্রের হিমাগার EQ-1640 এর দৈ"
+    ],
+    [
+     "record_EQ-1338.pptx",
+     "হিমাগার নথি EQ-1338\nমোংলা কেন্দ্রের হিমাগার EQ-1338 এর দৈনিক"
+    ]
+   ]
+  },
+  {
+   "q": "How much is the daily output for the Jashore cold storage?",
+   "type": "cross_language",
+   "lang": "en>bn",
+   "want": "record_EQ-1657.pdf",
+   "got": [
+    [
+     "record_EQ-1319.json",
+     "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the "
+    ],
+    [
+     "record_EQ-1705.pdf",
+     "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the "
+    ],
+    [
+     "record_EQ-1035.pptx",
+     "Cold Storage record EQ-1035\nThe cold storage EQ-1035 at the "
+    ]
+   ]
+  },
+  {
+   "q": "How much is the running hours limit for the Jashore cold storage?",
+   "type": "cross_language",
+   "lang": "en>bn",
+   "want": "record_EQ-1208.pdf",
+   "got": [
+    [
+     "record_EQ-1505.docx",
+     "Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the "
+    ],
+    [
+     "record_EQ-1705.pdf",
+     "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the "
+    ],
+    [
+     "record_EQ-1429.html",
+     "Cold Storage record EQ-1429\nThe cold storage EQ-1429 at the "
+    ]
+   ]
+  },
+  {
+   "q": "মোংলার হিমাগার কত টাকার বিমা করা আছে?",
+   "type": "new_wording",
+   "lang": "bn>en",
+   "want": "record_EQ-1594.json",
+   "got": [
+    [
+     "record_EQ-1587.md",
+     "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site "
+    ],
+    [
+     "record_EQ-1665.pdf",
+     "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site "
+    ],
+    [
+     "record_EQ-1412.pdf",
+     "Weighbridge record EQ-1412\nThe weighbridge EQ-1412 at the Mo"
+    ]
+   ]
+  },
+  {
+   "q": "মোংলার হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+   "type": "new_wording",
+   "lang": "bn>en",
+   "want": "record_EQ-1919.pdf",
+   "got": [
+    [
+     "record_EQ-1132.docx",
+     "Forklift record EQ-1132\nThe forklift EQ-1132 at the Mongla s"
+    ],
+    [
+     "record_EQ-1559.pdf",
+     "Generator record EQ-1559\nThe generator EQ-1559 at the Mongla"
+    ],
+    [
+     "record_EQ-1534.pdf",
+     "Conveyor Belt record EQ-1534\nThe conveyor belt EQ-1534 at th"
+    ]
+   ]
+  },
+  {
+   "q": "যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে?",
+   "type": "new_wording",
+   "lang": "bn>en",
+   "want": "record_EQ-1597.json",
+   "got": [
+    [
+     "record_EQ-1399.pdf",
+     "পানির পাম্প নথি চ0-1399\nযশোর কেন্দ্রের পানির পাম্প EQ-1399 এ"
+    ],
+    [
+     "record_EQ-1316.pptx",
+     "পানির পাম্প নথি EQ-1316\nযশোর কেন্দ্রের পানির পাম্প EQ-1316 এ"
+    ],
+    [
+     "record_EQ-1808.docx",
+     "Water Pump record EQ-1808\nThe water pump EQ-1808 at the Jash"
+    ]
+   ]
+  },
+  {
+   "q": "বগুড়ার হিমাগার দিনে কতটা উৎপাদন করে?",
+   "type": "new_wording",
+   "lang": "bn>en",
+   "want": "record_EQ-1844.pdf",
+   "got": [
+    [
+     "record_EQ-1339.md",
+     "Forklift record EQ-1339\nThe forklift EQ-1339 at the Bogura s"
+    ],
+    [
+     "record_EQ-1180.md",
+     "Forklift record EQ-1180\nThe forklift EQ-1180 at the Bogura s"
+    ],
+    [
+     "record_EQ-1495.pdf",
+     "হিমাগার নথি EQ-1495\nবগুড়া কেন্দ্রের হিমাগার EQ-1495 এর বীমা"
+    ]
+   ]
+  },
+  {
+   "q": "সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে?",
+   "type": "new_wording",
+   "lang": "bn>en",
+   "want": "record_EQ-1504.pdf",
+   "got": [
+    [
+     "record_EQ-1223.pptx",
+     "Boiler record EQ-1223\nThe boiler EQ-1223 at the Sylhet site "
+    ],
+    [
+     "record_EQ-1868.pdf",
+     "Generator record EQ-1868\nThe generator EQ-1868 at the Sylhet"
+    ],
+    [
+     "record_EQ-1424.docx",
+     "Weighbridge record EQ-1424\nThe weighbridge EQ-1424 at the Sy"
+    ]
+   ]
+  },
+  {
+   "q": "In one day, how much does the water pump in Jashore deliver?",
+   "type": "new_wording",
+   "lang": "en",
+   "want": "record_EQ-1597.json",
+   "got": [
+    [
+     "record_EQ-1759.docx",
+     "Water Pump record EQ-1759\nThe water pump EQ-1759 at the Jash"
+    ],
+    [
+     "record_EQ-1331.docx",
+     "Water Pump record EQ-1331\nThe water pump EQ-1331 at the Jash"
+    ],
+    [
+     "record_EQ-1808.docx",
+     "Water Pump record EQ-1808\nThe water pump EQ-1808 at the Jash"
+    ]
+   ]
+  },
+  {
+   "q": "If the solar panel at Mongla were destroyed, for what sum is it covered?",
+   "type": "new_wording",
+   "lang": "en>bn",
+   "want": "record_EQ-1843.docx",
+   "got": [
+    [
+     "record_EQ-1796_v2.pdf",
+     "Solar Panel record EQ-1796 v2\nThe solar panel EQ-1796 at the"
+    ],
+    [
+     "record_EQ-1387.docx",
+     "সৌর প্যানেল নথি EQ-1387\nমোংলা কেন্দ্রের সৌর প্যানেল EQ-1387 "
+    ],
+    [
+     "record_EQ-1317.pdf",
+     "সৌর প্যানেল নথি EQ-1317\nমোংলা কেন্দ্রের সৌর প্যানেল EQ-1317 "
+    ]
+   ]
+  },
+  {
+   "q": "In one day, how much does the cold storage in Jashore deliver?",
+   "type": "new_wording",
+   "lang": "en>bn",
+   "want": "record_EQ-1657.pdf",
+   "got": [
+    [
+     "record_EQ-1319.json",
+     "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the "
+    ],
+    [
+     "record_EQ-1505.docx",
+     "Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the "
+    ],
+    [
+     "record_EQ-1705.pdf",
+     "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the "
+    ]
+   ]
+  },
+  {
+   "q": "In one day, how much does the boiler in Mongla deliver?",
+   "type": "new_wording",
+   "lang": "en>bn",
+   "want": "record_EQ-1855.md",
+   "got": [
+    [
+     "record_EQ-1714.pptx",
+     "Boiler record EQ-1714\nThe boiler EQ-1714 at the Mongla site "
+    ],
+    [
+     "record_EQ-1447.pdf",
+     "Boiler record EQ-1447\nThe boiler EQ-1447 at the Mongla site "
+    ],
+    [
+     "record_EQ-1587.md",
+     "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site "
+    ]
+   ]
+  },
+  {
+   "q": "After how many hours of operation must the cold storage at Jashore stop?",
+   "type": "new_wording",
+   "lang": "en>bn",
+   "want": "record_EQ-1208.pdf",
+   "got": [
+    [
+     "record_EQ-1705.pdf",
+     "Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the "
+    ],
+    [
+     "record_EQ-1319.json",
+     "Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the "
+    ],
+    [
+     "record_EQ-1505.docx",
+     "Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the "
+    ]
+   ]
+  },
+  {
+   "q": "What is the yearly upkeep money of the steam-making unit in Cumilla?",
+   "type": "paraphrase",
+   "lang": "en",
+   "want": "record_EQ-1232.docx",
+   "got": [
+    [
+     "record_EQ-1206.docx",
+     "পানির পাম্প নথি EQ-1206\nকুমিল্লা কেন্দ্রের পানির পাম্প EQ-12"
+    ],
+    [
+     "record_EQ-1161.pdf",
+     "Forklift record EQ-1161\nThe forklift EQ-1161 at the Cumilla "
+    ],
+    [
+     "record_EQ-1632.docx",
+     "Weighbridge record EQ-1632\nThe weighbridge EQ-1632 at the Cu"
+    ]
+   ]
+  },
+  {
+   "q": "What is the production per day of the refrigerated warehouse in Bogura?",
+   "type": "paraphrase",
+   "lang": "en",
+   "want": "record_EQ-1844.pdf",
+   "got": [
+    [
+     "record_EQ-1137.pdf",
+     "Generator record EQ-1137\nThe generator EQ-1137 at the Bogura"
+    ],
+    [
+     "record_EQ-1141.pptx",
+     "Cold Storage record EQ-1141\nThe cold storage EQ-1141 at the "
+    ],
+    [
+     "record_EQ-1408.pdf",
+     "Generator record EQ-1408\nThe generator EQ-1408 at the Bogura"
+    ]
+   ]
+  },
+  {
+   "q": "What is the yearly upkeep money of the backup power unit in Cumilla?",
+   "type": "paraphrase",
+   "lang": "en",
+   "want": "record_EQ-1836.docx",
+   "got": [
+    [
+     "record_EQ-1161.pdf",
+     "Forklift record EQ-1161\nThe forklift EQ-1161 at the Cumilla "
+    ],
+    [
+     "record_EQ-1954.pptx",
+     "Forklift record EQ-1954\nThe forklift EQ-1954 at the Cumilla "
+    ],
+    [
+     "record_EQ-1174.pdf",
+     "Forklift record EQ-1174\nThe forklift EQ-1174 at the Cumilla "
+    ]
+   ]
+  },
+  {
+   "q": "What is the longest time it may operate of the refrigerated warehouse in Sylhet?",
+   "type": "paraphrase",
+   "lang": "en",
+   "want": "record_EQ-1504.pdf",
+   "got": [
+    [
+     "record_EQ-1424.docx",
+     "Weighbridge record EQ-1424\nThe weighbridge EQ-1424 at the Sy"
+    ],
+    [
+     "record_EQ-1468.pdf",
+     "Conveyor Belt record EQ-1468\nThe conveyor belt EQ-1468 at th"
+    ],
+    [
+     "record_EQ-1868.pdf",
+     "Generator record EQ-1868\nThe generator EQ-1868 at the Sylhet"
+    ]
+   ]
+  },
+  {
+   "q": "What is the production per day of the machine that moves water in Jashore?",
+   "type": "paraphrase",
+   "lang": "en",
+   "want": "record_EQ-1597.json",
+   "got": [
+    [
+     "record_EQ-1761.docx",
+     "Generator record EQ-1761\nThe generator EQ-1761 at the Jashor"
+    ],
+    [
+     "record_EQ-1934.pdf",
+     "Water Pump record EQ-1934\nThe water pump EQ-1934 at the Jash"
+    ],
+    [
+     "record_EQ-1398.docx",
+     "Water Pump record EQ-1398\nThe water pump EQ-1398 at the Jash"
+    ]
+   ]
+  },
+  {
+   "q": "What is the amount covered by insurance of the refrigerated warehouse in Mongla?",
+   "type": "paraphrase",
+   "lang": "en",
+   "want": "record_EQ-1594.json",
+   "got": [
+    [
+     "record_EQ-1587.md",
+     "Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site "
+    ],
+    [
+     "record_EQ-1665.pdf",
+     "Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site "
+    ],
+    [
+     "record_EQ-1259.pdf",
+     "Boiler record EQ-1259\nThe boiler EQ-1259 at the Mongla site "
+    ]
+   ]
+  },
+  {
+   "q": "What is the yearly upkeep money of the pallet lifting truck in Rangpur?",
+   "type": "paraphrase",
+   "lang": "en",
+   "want": "record_EQ-1009.json",
+   "got": [
+    [
+     "record_EQ-1872.pdf",
+     "জেনারেটর নথি চ0-1872\nরংপুর কেন্দ্রের জেনারেটর EQ-1872 এর বার"
+    ],
+    [
+     "record_EQ-1730.docx",
+     "বয়লার নথি EQ-1730\nরংপুর কেন্দ্রের বয়লার EQ-1730 এর বার্ষিক"
+    ],
+    [
+     "record_EQ-1102.html",
+     "Forklift record EQ-1102\nThe forklift EQ-1102 at the Rangpur "
+    ]
+   ]
+  }
+ ]
+}

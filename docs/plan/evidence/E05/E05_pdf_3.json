@@ -1,0 +1,75 @@
+{
+ "seed": 3,
+ "seconds_each": 0.06,
+ "results": {
+  "pdf/all": {
+   "charts": 60,
+   "answered": 57,
+   "values_given": 403,
+   "right": 403,
+   "values_drawn": 413
+  },
+  "pdf/bar": {
+   "charts": 17,
+   "answered": 15,
+   "values_given": 70,
+   "right": 70,
+   "values_drawn": 70
+  },
+  "pdf/barh": {
+   "charts": 12,
+   "answered": 12,
+   "values_given": 55,
+   "right": 55,
+   "values_drawn": 55
+  },
+  "pdf/grouped": {
+   "charts": 9,
+   "answered": 9,
+   "values_given": 77,
+   "right": 77,
+   "values_drawn": 87
+  },
+  "pdf/line": {
+   "charts": 4,
+   "answered": 3,
+   "values_given": 15,
+   "right": 15,
+   "values_drawn": 15
+  },
+  "pdf/lines": {
+   "charts": 6,
+   "answered": 6,
+   "values_given": 53,
+   "right": 53,
+   "values_drawn": 53
+  },
+  "pdf/stacked": {
+   "charts": 12,
+   "answered": 12,
+   "values_given": 133,
+   "right": 133,
+   "values_drawn": 133
+  }
+ },
+ "wrong_or_silent": [
+  [
+   "pdf",
+   16,
+   "line",
+   "fivethirtyeight"
+  ],
+  [
+   "pdf",
+   58,
+   "bar",
+   "classic"
+  ],
+  [
+   "pdf",
+   59,
+   "bar",
+   "fivethirtyeight"
+  ]
+ ]
+}

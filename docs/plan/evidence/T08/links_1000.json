@@ -1,0 +1,638 @@
+{
+ "documents": 1000,
+ "questions": 97,
+ "search": {
+  "gateway": {
+   "slices": {
+    "all": {
+     "n": 97,
+     "hit1": 0.206,
+     "hit5": 0.588,
+     "hit6": 0.619
+    },
+    "fmt:docx": {
+     "n": 21,
+     "hit1": 0.143,
+     "hit5": 0.714,
+     "hit6": 0.714
+    },
+    "fmt:html": {
+     "n": 7,
+     "hit1": 0.143,
+     "hit5": 0.857,
+     "hit6": 0.857
+    },
+    "fmt:json": {
+     "n": 14,
+     "hit1": 0.143,
+     "hit5": 0.429,
+     "hit6": 0.429
+    },
+    "fmt:md": {
+     "n": 10,
+     "hit1": 0.3,
+     "hit5": 0.7,
+     "hit6": 0.7
+    },
+    "fmt:pdf": {
+     "n": 45,
+     "hit1": 0.244,
+     "hit5": 0.511,
+     "hit6": 0.578
+    },
+    "lang:bn>en": {
+     "n": 40,
+     "hit1": 0.0,
+     "hit5": 0.225,
+     "hit6": 0.275
+    },
+    "lang:en": {
+     "n": 41,
+     "hit1": 0.463,
+     "hit5": 0.805,
+     "hit6": 0.805
+    },
+    "lang:en>bn": {
+     "n": 16,
+     "hit1": 0.062,
+     "hit5": 0.938,
+     "hit6": 1.0
+    },
+    "type:cross_language": {
+     "n": 56,
+     "hit1": 0.018,
+     "hit5": 0.429,
+     "hit6": 0.482
+    },
+    "type:exact_id": {
+     "n": 1,
+     "hit1": 1.0,
+     "hit5": 1.0,
+     "hit6": 1.0
+    },
+    "type:paraphrase": {
+     "n": 40,
+     "hit1": 0.45,
+     "hit5": 0.8,
+     "hit6": 0.8
+    }
+   },
+   "ms_p50": 520,
+   "ms_p95": 763
+  }
+ },
+ "calc": {
+  "n": 228,
+  "exact": 228,
+  "wrong": []
+ },
+ "links": {
+  "planted": {
+   "duplicate": {
+    "n": 18,
+    "found": 18
+   },
+   "version_of": {
+    "n": 27,
+    "found": 27
+   },
+   "references": {
+    "n": 191,
+    "found": 191
+   }
+  },
+  "unplanted_of_type": {
+   "references": [
+    21,
+    212
+   ],
+   "version_of": [
+    0,
+    27
+   ],
+   "duplicate": [
+    0,
+    18
+   ]
+  },
+  "all_types": {
+   "similar": 9689,
+   "duplicate": 18,
+   "near_duplicate": 153,
+   "references": 212,
+   "version_of": 27,
+   "changed_value": 27,
+   "shares_codes": 41
+  },
+  "missed": [],
+  "unplanted_examples": [
+   [
+    "copy_of_record_EQ-1795.pdf",
+    "register_EQ-1432.csv"
+   ],
+   [
+    "copy_of_record_EQ-1560.pdf",
+    "record_EQ-1072.pdf"
+   ],
+   [
+    "record_EQ-1138.pptx",
+    "record_EQ-1216_v2.pdf"
+   ],
+   [
+    "record_EQ-1056_v2.docx",
+    "record_EQ-1564.pdf"
+   ],
+   [
+    "record_EQ-1038_v2.docx",
+    "record_EQ-1175.json"
+   ],
+   [
+    "record_EQ-1116.pptx",
+    "record_EQ-1038_v2.docx"
+   ]
+  ]
+ },
+ "failed_questions": [
+  {
+   "q": "রংপুর এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?",
+   "file": "record_EQ-1123.json",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1931.pdf",
+    "record_EQ-1438.docx",
+    "record_EQ-1781.html",
+    "record_EQ-1216_v2.pdf",
+    "record_EQ-1216.pdf",
+    "record_EQ-1932.pdf"
+   ]
+  },
+  {
+   "q": "বরিশাল এর হিমাগার এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1019.json",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1545.pdf",
+    "record_EQ-1657.pdf",
+    "copy_of_record_EQ-1657.pdf",
+    "record_EQ-1270.pdf",
+    "record_EQ-1068_v2.pdf",
+    "record_EQ-1068.pdf"
+   ]
+  },
+  {
+   "q": "What is the production per day of the steam-making unit in Rangpur?",
+   "file": "record_EQ-1088.pdf",
+   "type": "paraphrase",
+   "got": [
+    "register_EQ-1914.xlsx",
+    "register_EQ-1347.xlsx",
+    "register_EQ-1634.csv",
+    "record_EQ-1885.pptx",
+    "record_EQ-1767.pdf",
+    "record_EQ-1173.pptx"
+   ]
+  },
+  {
+   "q": "বগুড়া এর হিমাগার এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1844.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1545.pdf",
+    "record_EQ-1338.pptx",
+    "record_EQ-1106.pdf",
+    "record_EQ-1640.docx",
+    "record_EQ-1141.pptx",
+    "register_EQ-1914.xlsx"
+   ]
+  },
+  {
+   "q": "What is the production per day of the machine that moves water in Jashore?",
+   "file": "record_EQ-1597.json",
+   "type": "paraphrase",
+   "got": [
+    "register_EQ-1070.xlsx",
+    "record_EQ-1413.pdf",
+    "register_EQ-1191.xlsx",
+    "record_EQ-1725.pdf",
+    "record_EQ-1290.docx",
+    "record_EQ-1392.md"
+   ]
+  },
+  {
+   "q": "মোংলা এর হিমাগার এর চলার সময়সীমা কত?",
+   "file": "record_EQ-1919.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1819.pdf",
+    "record_EQ-1023.pdf",
+    "record_EQ-1208.pdf",
+    "record_EQ-1732.json",
+    "record_EQ-1095.json",
+    "record_EQ-1444.md"
+   ]
+  },
+  {
+   "q": "দিনাজপুর এর ফর্কলিফট এর বীমাকৃত মূল্য কত?",
+   "file": "record_EQ-1092.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1846.pdf",
+    "record_EQ-1385.docx",
+    "record_EQ-1846_v2.pdf",
+    "record_EQ-1465.pdf",
+    "record_EQ-1954.pptx",
+    "record_EQ-1348.docx"
+   ]
+  },
+  {
+   "q": "রংপুর এর জেনারেটর এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1162.docx",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1696.pdf",
+    "record_EQ-1872.pdf",
+    "record_EQ-1200.docx",
+    "record_EQ-1192.pdf",
+    "register_EQ-1634.csv",
+    "record_EQ-1635.html"
+   ]
+  },
+  {
+   "q": "What is the production per day of the backup power unit in Rangpur?",
+   "file": "record_EQ-1162.docx",
+   "type": "paraphrase",
+   "got": [
+    "register_EQ-1634.csv",
+    "register_EQ-1914.xlsx",
+    "register_EQ-1191.xlsx",
+    "register_EQ-1349.csv",
+    "record_EQ-1106.pdf",
+    "record_EQ-1192.pdf"
+   ]
+  },
+  {
+   "q": "যশোর এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1597.json",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1316.pptx",
+    "record_EQ-1335.docx",
+    "record_EQ-1725.pdf",
+    "record_EQ-1392.md",
+    "register_EQ-1191.xlsx",
+    "record_EQ-1466.docx"
+   ]
+  },
+  {
+   "q": "কুমিল্লা এর পানির পাম্প এর বীমাকৃত মূল্য কত?",
+   "file": "record_EQ-1058.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1108.pdf",
+    "record_EQ-1633.pdf",
+    "record_EQ-1440.docx",
+    "record_EQ-1699.docx",
+    "record_EQ-1757.pptx",
+    "record_EQ-1799.pdf"
+   ]
+  },
+  {
+   "q": "সিলেট এর হিমাগার এর চলার সময়সীমা কত?",
+   "file": "record_EQ-1504.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1101.pdf",
+    "record_EQ-1023.pdf",
+    "record_EQ-1160.pdf",
+    "record_EQ-1603.html",
+    "record_EQ-1223.pptx",
+    "record_EQ-1154.pdf"
+   ]
+  },
+  {
+   "q": "রংপুর এর বয়লার এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1088.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1904.pptx",
+    "record_EQ-1730.docx",
+    "record_EQ-1173.pptx",
+    "record_EQ-1519.pdf",
+    "register_EQ-1914.xlsx",
+    "record_EQ-1510.pdf"
+   ]
+  },
+  {
+   "q": "বগুড়া এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+   "file": "record_EQ-1110.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1213.pdf",
+    "record_EQ-1363.pdf",
+    "record_EQ-1004.docx",
+    "record_EQ-1645.pdf",
+    "record_EQ-1586.docx",
+    "record_EQ-1194.docx"
+   ]
+  },
+  {
+   "q": "বগুড়া এর সৌর প্যানেল এর বীমাকৃত মূল্য কত?",
+   "file": "record_EQ-1497.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1004.docx",
+    "record_EQ-1213.pdf",
+    "record_EQ-1438.docx",
+    "record_EQ-1931.pdf",
+    "record_EQ-1216_v2.pdf",
+    "record_EQ-1216.pdf"
+   ]
+  },
+  {
+   "q": "রংপুর এর পানির পাম্প এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+   "file": "record_EQ-1703.docx",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1840.docx",
+    "record_EQ-1673.pptx",
+    "copy_of_record_EQ-1001.docx",
+    "record_EQ-1001.docx",
+    "register_EQ-1272.csv",
+    "record_EQ-1735.docx"
+   ]
+  },
+  {
+   "q": "সিলেট এর ওজন সেতু এর বীমাকৃত মূল্য কত?",
+   "file": "record_EQ-1434.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1530.docx",
+    "record_EQ-1695.docx",
+    "record_EQ-1053.docx",
+    "record_EQ-1631.html",
+    "register_EQ-1601.xlsx",
+    "register_EQ-1700.xlsx"
+   ]
+  },
+  {
+   "q": "রংপুর এর ফর্কলিফট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+   "file": "record_EQ-1009.json",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1283.pdf",
+    "record_EQ-1465.pdf",
+    "record_EQ-1253.pdf",
+    "record_EQ-1818.pptx",
+    "record_EQ-1186.pdf",
+    "record_EQ-1561.json"
+   ]
+  },
+  {
+   "q": "বগুড়া এর জেনারেটর এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1137.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1507.docx",
+    "register_EQ-1634.csv",
+    "record_EQ-1192.pdf",
+    "record_EQ-1309.pptx",
+    "register_EQ-1163.xlsx",
+    "record_EQ-1099.pdf"
+   ]
+  },
+  {
+   "q": "বগুড়া এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1013.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1440.docx",
+    "record_EQ-1555.pdf",
+    "record_EQ-1392.md",
+    "register_EQ-1070.xlsx",
+    "register_EQ-1191.xlsx",
+    "record_EQ-1001.docx"
+   ]
+  },
+  {
+   "q": "সিলেট এর ফর্কলিফট এর চলার সময়সীমা কত?",
+   "file": "record_EQ-1071.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1952.docx",
+    "record_EQ-1846.pdf",
+    "record_EQ-1906.json",
+    "record_EQ-1443.html",
+    "record_EQ-1186.pdf",
+    "record_EQ-1908.pdf"
+   ]
+  },
+  {
+   "q": "What is the production per day of the backup power unit in Jashore?",
+   "file": "record_EQ-1066.docx",
+   "type": "paraphrase",
+   "got": [
+    "register_EQ-1634.csv",
+    "register_EQ-1914.xlsx",
+    "register_EQ-1285.xlsx",
+    "record_EQ-1118.pdf",
+    "record_EQ-1042.md",
+    "record_EQ-1928.pdf"
+   ]
+  },
+  {
+   "q": "মোংলা এর সৌর প্যানেল এর চলার সময়সীমা কত?",
+   "file": "record_EQ-1853.md",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1017.pdf",
+    "record_EQ-1866.html",
+    "record_EQ-1645.pdf",
+    "record_EQ-1015.docx",
+    "record_EQ-1690.pdf",
+    "record_EQ-1084.pdf"
+   ]
+  },
+  {
+   "q": "What is the amount covered by insurance of the pallet lifting truck in Dinajpur?",
+   "file": "record_EQ-1092.pdf",
+   "type": "paraphrase",
+   "got": [
+    "register_EQ-1437.xlsx",
+    "record_EQ-1269.pdf",
+    "record_EQ-1252.pdf",
+    "record_EQ-1382.pptx",
+    "record_EQ-1037.pdf",
+    "record_EQ-1053.docx"
+   ]
+  },
+  {
+   "q": "দিনাজপুর এর ওজন সেতু এর চলার সময়সীমা কত?",
+   "file": "record_EQ-1155.md",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1381.pdf",
+    "record_EQ-1153.pdf",
+    "record_EQ-1053.docx",
+    "record_EQ-1862.json",
+    "record_EQ-1252.pdf",
+    "record_EQ-1286.docx"
+   ]
+  },
+  {
+   "q": "রংপুর এর পানির পাম্প এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1261.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1392.md",
+    "register_EQ-1191.xlsx",
+    "record_EQ-1757.pptx",
+    "record_EQ-1290.docx",
+    "register_EQ-1070.xlsx",
+    "register_EQ-1347.xlsx"
+   ]
+  },
+  {
+   "q": "দিনাজপুর এর কনভেয়র বেল্ট এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+   "file": "record_EQ-1834.docx",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1482.pptx",
+    "record_EQ-1773.docx",
+    "record_EQ-1198.json",
+    "record_EQ-1300.json",
+    "record_EQ-1269.pdf",
+    "record_EQ-1916.pdf"
+   ]
+  },
+  {
+   "q": "বগুড়া এর ওজন সেতু এর চলার সময়সীমা কত?",
+   "file": "record_EQ-1176.json",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1203.pptx",
+    "record_EQ-1618.docx",
+    "record_EQ-1862.json",
+    "record_EQ-1153.pdf",
+    "record_EQ-1343.pptx",
+    "record_EQ-1793.pdf"
+   ]
+  },
+  {
+   "q": "What is the yearly upkeep money of the pallet lifting truck in Rangpur?",
+   "file": "record_EQ-1009.json",
+   "type": "paraphrase",
+   "got": [
+    "register_EQ-1473.csv",
+    "register_EQ-1805.xlsx",
+    "register_EQ-1275.xlsx",
+    "register_EQ-1858.xlsx",
+    "record_EQ-1283.pdf",
+    "record_EQ-1578.pdf"
+   ]
+  },
+  {
+   "q": "কুমিল্লা এর ওজন সেতু এর চলার সময়সীমা কত?",
+   "file": "record_EQ-1362.md",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1153.pdf",
+    "record_EQ-1803.pdf",
+    "record_EQ-1343.pptx",
+    "record_EQ-1803_v2.pdf",
+    "record_EQ-1185.pdf",
+    "record_EQ-1139.pdf"
+   ]
+  },
+  {
+   "q": "মোংলা এর ফর্কলিফট এর বীমাকৃত মূল্য কত?",
+   "file": "record_EQ-1817.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1599.pdf",
+    "record_EQ-1954.pptx",
+    "record_EQ-1483.pdf",
+    "record_EQ-1145.pdf",
+    "record_EQ-1799.pdf",
+    "record_EQ-1121.pdf"
+   ]
+  },
+  {
+   "q": "বগুড়া এর বয়লার এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1135.html",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1904.pptx",
+    "record_EQ-1782.pptx",
+    "record_EQ-1415.pdf",
+    "record_EQ-1173.pptx",
+    "record_EQ-1446.pptx",
+    "register_EQ-1914.xlsx"
+   ]
+  },
+  {
+   "q": "দিনাজপুর এর হিমাগার এর বার্ষিক রক্ষণাবেক্ষণ বাজেট কত?",
+   "file": "record_EQ-1531.pdf",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1619.docx",
+    "copy_of_record_EQ-1811.pdf",
+    "record_EQ-1840.docx",
+    "record_EQ-1811.pdf",
+    "record_EQ-1561.json",
+    "record_EQ-1233.pdf"
+   ]
+  },
+  {
+   "q": "যশোর এর জেনারেটর এর দৈনিক উৎপাদন কত?",
+   "file": "record_EQ-1066.docx",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1928.pdf",
+    "record_EQ-1045.docx",
+    "record_EQ-1042.md",
+    "record_EQ-1200.docx",
+    "register_EQ-1634.csv",
+    "record_EQ-1608.pdf"
+   ]
+  },
+  {
+   "q": "What is the production per day of the machine that moves water in Bogura?",
+   "file": "record_EQ-1013.pdf",
+   "type": "paraphrase",
+   "got": [
+    "register_EQ-1914.xlsx",
+    "register_EQ-1070.xlsx",
+    "register_EQ-1502.xlsx",
+    "register_EQ-1191.xlsx",
+    "record_EQ-1392.md",
+    "record_EQ-1642.pdf"
+   ]
+  },
+  {
+   "q": "মোংলা এর হিমাগার এর বীমাকৃত মূল্য কত?",
+   "file": "record_EQ-1594.json",
+   "type": "cross_language",
+   "got": [
+    "record_EQ-1695.docx",
+    "record_EQ-1548.md",
+    "record_EQ-1384.pdf",
+    "record_EQ-1338.pptx",
+    "record_EQ-1799.pdf",
+    "record_EQ-1404.docx"
+   ]
+  },
+  {
+   "q": "What is the production per day of the backup power unit in Bogura?",
+   "file": "record_EQ-1137.pdf",
+   "type": "paraphrase",
+   "got": [
+    "register_EQ-1634.csv",
+    "register_EQ-1914.xlsx",
+    "register_EQ-1163.xlsx",
+    "register_EQ-1268.csv",
+    "record_EQ-1213.pdf",
+    "record_EQ-1309.pptx"
+   ]
+  }
+ ]
+}

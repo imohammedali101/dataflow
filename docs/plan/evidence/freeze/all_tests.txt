@@ -1,0 +1,18 @@
+# All functional tests on the frozen code, 2026-12-25 05:52-06:40
+e23 exit 0 23s | failed 0 of 112
+e3 exit 0 18s | 23 files, 173 checks, 2 failed
+e2 exit 0 141s | 
+e8 exit 0 10s | 
+e15 exit 0 9s | failed 0 of 9
+e17 exit 0 3s | 
+e18 exit 0 148s | failed 0 of 7
+e22 exit 0 432s | failed 0 of 63 asked 41006
+e19 exit 0 44s | failed 0 of 19
+e9 exit 0 622s | failed: 0 of 28
+e14 exit 0 213s | failed 0 of 64
+e9_race exit 0 223s | failed 0 of 21
+e28 exit 0 616s | failed 0 of 117
+e16 exit 0 284s | failed 0 of 38
+e10 exit 1 766s | 
+e13 exit 0 489s | failed 0 of 18 489s
+e10 repeated after correcting the test (see process.md P-025): 7,435 of 7,435 places, pass

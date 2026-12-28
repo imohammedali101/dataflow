@@ -1,0 +1,110 @@
+[
+ {
+  "label": "final local",
+  "at": "2026-12-25 03:20",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 90,
+    "mean": 215.7,
+    "p50": 196.5,
+    "p95": 363.2,
+    "p99": 468.0,
+    "max": 468,
+    "refused": 0,
+    "per_s": 4.6
+   },
+   "three at once": {
+    "n": 90,
+    "mean": 409.0,
+    "p50": 398.2,
+    "p95": 585.8,
+    "p99": 676.3,
+    "max": 676,
+    "refused": 0,
+    "per_s": 7.3
+   },
+   "twenty at once": {
+    "n": 80,
+    "mean": 2881.0,
+    "p50": 3050.3,
+    "p95": 3728.6,
+    "p99": 4108.6,
+    "max": 4109,
+    "refused": 0,
+    "per_s": 6.2
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 7.2,
+    "p50": 7.0,
+    "p95": 9.9,
+    "p99": 10.6,
+    "max": 11,
+    "refused": 0,
+    "per_s": 138.1
+   }
+  },
+  "memory": [
+   "kgt-importer-1 48.79MiB / 1.074GiB",
+   "kgt-reader-1 47.11MiB / 1.758GiB",
+   "kgt-vectors-1 55.88MiB / 900MiB",
+   "kgt-brain-1 893.8MiB / 1.367GiB",
+   "kgt-gateway-1 56.84MiB / 1.172GiB"
+  ]
+ },
+ {
+  "label": "final AI",
+  "at": "2026-12-25 03:20",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 90,
+    "mean": 36.9,
+    "p50": 35.7,
+    "p95": 46.0,
+    "p99": 82.5,
+    "max": 83,
+    "refused": 0,
+    "per_s": 26.9
+   },
+   "three at once": {
+    "n": 90,
+    "mean": 62.8,
+    "p50": 59.4,
+    "p95": 82.3,
+    "p99": 92.3,
+    "max": 92,
+    "refused": 0,
+    "per_s": 46.9
+   },
+   "twenty at once": {
+    "n": 80,
+    "mean": 508.9,
+    "p50": 548.3,
+    "p95": 1061.7,
+    "p99": 1363.1,
+    "max": 1363,
+    "refused": 0,
+    "per_s": 33.0
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 7.6,
+    "p50": 7.6,
+    "p95": 10.5,
+    "p99": 11.6,
+    "max": 12,
+    "refused": 0,
+    "per_s": 130.2
+   }
+  },
+  "memory": [
+   "kgt-importer-1 49.66MiB / 1.074GiB",
+   "kgt-reader-1 46.61MiB / 1.758GiB",
+   "kgt-vectors-1 56.38MiB / 900MiB",
+   "kgt-brain-1 898.6MiB / 1.367GiB",
+   "kgt-gateway-1 60MiB / 1.172GiB"
+  ]
+ }
+]

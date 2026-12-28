@@ -1,0 +1,68 @@
+[
+ {
+  "chart": "bar_labels",
+  "values_printed": true,
+  "values": 6,
+  "exact": 6,
+  "within_5pct": 6,
+  "categories_found": 2,
+  "categories": 3,
+  "seconds": 67.0,
+  "output": "<otsl><loc_0><loc_0><loc_500><loc_500><ched>chart<ched>symbol<ched>value<ched>percentage<nl><fcel>2025<fcel>120<fcel>135<fcel>72<nl><fcel>2026<fcel>135<fcel>135<fcel>72<nl><fcel>Khulna<fcel>85<fcel>90<fcel>90<nl><fcel>Sylhet<fcel>60<fcel>60<fcel>60<nl></otsl><|end_of_text|>"
+ },
+ {
+  "chart": "bar_nolabels",
+  "values_printed": false,
+  "values": 6,
+  "exact": 1,
+  "within_5pct": 4,
+  "categories_found": 3,
+  "categories": 3,
+  "seconds": 79.5,
+  "output": "<otsl><loc_0><loc_0><loc_500><loc_500><ched><big>2025</big><ched><big>Dhaka</big><ched><big>Khulna</big><ched><big>Sylhet</big><nl><fcel>120.04<fcel>120.04<fcel>86.04<fcel>0.04<nl><fcel>86.04<fcel>86.04<fcel>90.04<fcel>0.04<nl><fcel>60.04<fcel>60.04<fcel>60.04<fcel>0.04<nl><fcel>60.04<fcel>60.04<fcel>60.04<fcel>0.04<nl><fcel>60.04<fcel>60.04<fcel>60.04<fcel>0.04<nl><fcel>60.04<fcel>60.04<fcel>60.04<fcel>0.04<nl><fcel>60.04<fcel>60.04<fcel>60.04<fcel>0.04<nl><fcel>60.04<fcel>60.04<fcel>60.04<fcel"
+ },
+ {
+  "chart": "line_labels",
+  "values_printed": true,
+  "values": 5,
+  "exact": 5,
+  "within_5pct": 5,
+  "categories_found": 5,
+  "categories": 5,
+  "seconds": 71.2,
+  "output": "<otsl><loc_0><loc_0><loc_500><loc_500><ched>line chart (Jul 2014)<ched>line chart (Jul 2014)<ched>color(c) (Jul 2014)<ched>line chart (Apr 2014)<ched>color(c) (Apr 2014)<ched>line chart (May 2014)<ched>color(c) (May 2014)<nl><fcel>Jan<fcel>14.2<fcel>14.2<fcel>19.4<fcel>19.4<fcel>19.4<fcel>14.2<nl><fcel>Feb<fcel>15.8<fcel>15.8<fcel>16.8<fcel>16.8<fcel>16.8<fcel>15.8<nl><fcel>Mar<fcel>13.1<fcel>13.1<fcel>13.1<fcel>13.1<fcel>13.1<fcel>13.1<nl><fcel>Apr<fcel>17.6<fcel>17.6<fcel>17.6<fcel>17.6<fcel>1"
+ },
+ {
+  "chart": "line_nolabels",
+  "values_printed": false,
+  "values": 5,
+  "exact": 0,
+  "within_5pct": 5,
+  "categories_found": 5,
+  "categories": 5,
+  "seconds": 67.8,
+  "output": "<otsl><loc_0><loc_0><loc_500><loc_500><ched>line chart<ched>label<ched>value<ched>color<nl><fcel>Jan<fcel>14.15<fcel>14.15<fcel>13.15<nl><fcel>Feb<fcel>15.65<fcel>15.65<fcel>13.65<nl><fcel>Mar<fcel>13.15<fcel>13.15<fcel>13.15<nl><fcel>Apr<fcel>17.65<fcel>17.65<fcel>17.65<nl><fcel>May<fcel>19.15<fcel>19.15<fcel>19.15<nl></otsl><|end_of_text|>"
+ },
+ {
+  "chart": "pie_labels",
+  "values_printed": true,
+  "values": 3,
+  "exact": 3,
+  "within_5pct": 3,
+  "categories_found": 3,
+  "categories": 3,
+  "seconds": 65.3,
+  "output": "<otsl><loc_0><loc_0><loc_500><loc_500><ched>(Dollars in thousands)<ched>pie chart<nl><fcel>30.0%<fcel>55.0%<nl><fcel>Jute<fcel>15.0%<nl><fcel>Silk<fcel>15.0%<nl><fcel>Cotton<fcel>55.0%<nl></otsl><|end_of_text|>"
+ },
+ {
+  "chart": "bar_bangla_labels",
+  "values_printed": true,
+  "values": 3,
+  "exact": 3,
+  "within_5pct": 3,
+  "categories_found": 0,
+  "categories": 3,
+  "seconds": 66.2,
+  "output": "<chart><loc_0><loc_0><loc_500><loc_500><unknown><fcel>Characteristic<fcel>Value<nl><fcel>1.0<fcel>450.0<nl><fcel>1.0<fcel>320.0<nl><fcel>1.0<fcel>275.0<nl></chart><|end_of_text|>"
+ }
+]

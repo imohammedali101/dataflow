@@ -1,0 +1,77 @@
+[
+ [
+  "a revocation during a search removes the passage from that same answer",
+  true,
+  [
+   {
+    "revoked_at": 1.23,
+    "answered_at": 3.23,
+    "results": 0,
+    "title_in_body": false
+   },
+   {
+    "revoked_at": 1.25,
+    "answered_at": 3.27,
+    "results": 0,
+    "title_in_body": false
+   },
+   {
+    "revoked_at": 1.24,
+    "answered_at": 3.12,
+    "results": 0,
+    "title_in_body": false
+   },
+   {
+    "revoked_at": 1.26,
+    "answered_at": 3.04,
+    "results": 0,
+    "title_in_body": false
+   },
+   {
+    "revoked_at": 1.25,
+    "answered_at": 3.17,
+    "results": 0,
+    "title_in_body": false
+   },
+   {
+    "revoked_at": 1.24,
+    "answered_at": 3.1,
+    "results": 0,
+    "title_in_body": false
+   }
+  ]
+ ],
+ [
+  "control: without revocation the paused search does return it",
+  true,
+  null
+ ],
+ [
+  "hidden documents in ANOTHER domain change nothing",
+  true,
+  {
+   "queries": 34,
+   "repeat_run_differs": 0,
+   "changed_answers": 0,
+   "changed_members": 0,
+   "changed_order_only": 0,
+   "median_ms_present": 446.2,
+   "median_ms_absent": 477.3,
+   "expected_zero": true
+  }
+ ],
+ [
+  "hidden documents in the SAME domain (reported, not required)",
+  true,
+  {
+   "queries": 21,
+   "repeat_run_differs": 0,
+   "changed_answers": 15,
+   "changed_members": 0,
+   "changed_order_only": 15,
+   "median_ms_present": 384.6,
+   "median_ms_absent": 429.9,
+   "expected_zero": false
+  }
+ ]
+]

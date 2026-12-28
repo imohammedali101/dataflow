@@ -1,0 +1,37 @@
+# Licences read from the GitHub and Hugging Face APIs, 2026-12-24 04:11:17
+# columns: repository, SPDX id, last push, archived
+ClickHouse/ClickHouse	Apache-2.0	2026-12-23T22:04:55Z	false
+Kozea/WeasyPrint	BSD-3-Clause	2026-12-20T11:40:03Z	false
+apache/kvrocks	Apache-2.0	2026-12-23T15:18:54Z	false
+docling-project/docling	MIT	2026-12-23T16:20:20Z	false
+duckdb/duckdb	MIT	2026-12-23T15:51:08Z	false
+elastic/elasticsearch	NOASSERTION	2026-12-23T22:06:43Z	false
+ggml-org/llama.cpp	MIT	2026-12-23T22:08:05Z	false
+go-sql-driver/mysql	MPL-2.0	2026-12-14T16:50:26Z	false
+huggingface/text-embeddings-inference	Apache-2.0	2026-12-08T14:44:30Z	false
+infiniflow/infinity	Apache-2.0	2026-12-23T12:13:31Z	false
+infiniflow/ragflow	Apache-2.0	2026-12-23T13:08:22Z	false
+jsvine/pdfplumber	MIT	2026-11-21T02:32:23Z	false
+modelcontextprotocol/go-sdk	NOASSERTION	2026-12-22T11:18:27Z	false
+modelcontextprotocol/python-sdk	MIT	2026-12-23T10:42:02Z	false
+mysql/mysql-server	NOASSERTION	2026-12-21T09:52:10Z	false
+nats-io/nats-server	Apache-2.0	2026-12-23T15:57:03Z	false
+pdfminer/pdfminer.six	MIT	2026-11-23T20:25:08Z	false
+pgsty/silo	AGPL-3.0	2026-12-23T04:45:40Z	false
+pypdfium2-team/pypdfium2	none	2026-12-23T14:37:18Z	false
+qpdf/qpdf	Apache-2.0	2026-12-20T23:34:59Z	false
+rapidfuzz/RapidFuzz	MIT	2026-12-22T14:17:44Z	false
+tesseract-ocr/tessdata_fast	Apache-2.0	2024-08-01T19:42:06Z	false
+tesseract-ocr/tesseract	Apache-2.0	2026-12-21T16:04:07Z	false
+# columns: model, licence, revision, gated, last modified
+BAAI/bge-m3	mit	5617a9f61b028005a4858fdac845db406aefb181	False	2024-07-03T14:50:10.000Z
+BAAI/bge-reranker-v2-m3	apache-2.0	953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e	False	2024-06-24T14:08:45.000Z
+InfiniFlow/deepdoc	apache-2.0	9c7aa2c730d7a242d7f04cf6109a6a239aefc717	False	2026-09-04T12:17:00.000Z
+PaddlePaddle/PP-Chart2Table	apache-2.0	c3b56301c8bd63a82bcc602927e0f797d9f38096	False	2025-07-22T10:18:27.000Z
+PaddlePaddle/PP-Chart2Table_safetensors	apache-2.0	13f9fa591480881e8eba90080dee5f82020007b2	False	2026-04-03T08:59:34.000Z
+Qwen/Qwen3-Embedding-0.6B	apache-2.0	97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3	False	2026-04-20T02:45:58.000Z
+Qwen/Qwen3-Embedding-0.6B-GGUF	apache-2.0	370f27d7550e0def9b39c1f16d3fbaa13aa67728	False	2025-07-14T23:19:36.000Z
+dataset mteb/MIRACLReranking	cc-by-sa-4.0	ab6f54eff185a84bc1f6ab96b56bc7df87433228
+ggml-org/bge-m3-Q8_0-GGUF	mit	9eba04c5d75ba5a1595e45de734d36bef4e5cb98	False	2025-10-12T12:27:15.000Z
+ibm-granite/granite-docling-258M	apache-2.0	cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a	False	2026-11-30T13:36:59.000Z
+intfloat/multilingual-e5-small	mit	614241f622f53c4eeff9890bdc4f31cfecc418b3	False	2026-04-02T02:16:05.000Z

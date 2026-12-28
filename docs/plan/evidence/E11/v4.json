@@ -1,0 +1,110 @@
+[
+ {
+  "label": "v4 ",
+  "at": "2026-12-26 04:58",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 90,
+    "mean": 230.0,
+    "p50": 223.8,
+    "p95": 369.3,
+    "p99": 426.4,
+    "max": 426,
+    "refused": 0,
+    "per_s": 4.3
+   },
+   "three at once": {
+    "n": 90,
+    "mean": 452.6,
+    "p50": 426.2,
+    "p95": 709.9,
+    "p99": 935.7,
+    "max": 936,
+    "refused": 0,
+    "per_s": 6.6
+   },
+   "twenty at once": {
+    "n": 80,
+    "mean": 2636.9,
+    "p50": 2880.2,
+    "p95": 3381.2,
+    "p99": 3615.9,
+    "max": 3616,
+    "refused": 0,
+    "per_s": 6.8
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 9.6,
+    "p50": 9.0,
+    "p95": 15.1,
+    "p99": 22.6,
+    "max": 23,
+    "refused": 0,
+    "per_s": 101.4
+   }
+  },
+  "memory": [
+   "kgt-gateway-1 104.4MiB / 1.172GiB",
+   "kgt-importer-1 51.11MiB / 1.074GiB",
+   "kgt-vectors-1 56.55MiB / 900MiB",
+   "kgt-brain-1 905.8MiB / 1.367GiB",
+   "kgt-reader-1 47.39MiB / 1.758GiB"
+  ]
+ },
+ {
+  "label": "v4 AI translates",
+  "at": "2026-12-26 04:59",
+  "documents": 10092,
+  "times": {
+   "one person": {
+    "n": 90,
+    "mean": 43.0,
+    "p50": 42.5,
+    "p95": 55.3,
+    "p99": 62.0,
+    "max": 62,
+    "refused": 0,
+    "per_s": 23.1
+   },
+   "three at once": {
+    "n": 90,
+    "mean": 92.2,
+    "p50": 76.5,
+    "p95": 161.4,
+    "p99": 214.1,
+    "max": 214,
+    "refused": 0,
+    "per_s": 31.6
+   },
+   "twenty at once": {
+    "n": 80,
+    "mean": 447.5,
+    "p50": 453.0,
+    "p95": 750.3,
+    "p99": 866.1,
+    "max": 866,
+    "refused": 0,
+    "per_s": 40.2
+   },
+   "codes, one person": {
+    "n": 40,
+    "mean": 7.0,
+    "p50": 6.9,
+    "p95": 8.8,
+    "p99": 12.6,
+    "max": 13,
+    "refused": 0,
+    "per_s": 138.2
+   }
+  },
+  "memory": [
+   "kgt-gateway-1 128.4MiB / 1.172GiB",
+   "kgt-importer-1 51.11MiB / 1.074GiB",
+   "kgt-vectors-1 56.3MiB / 900MiB",
+   "kgt-brain-1 907.6MiB / 1.367GiB",
+   "kgt-reader-1 46.64MiB / 1.758GiB"
+  ]
+ }
+]

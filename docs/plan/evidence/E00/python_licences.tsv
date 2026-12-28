@@ -1,0 +1,27 @@
+apsw	3.55.0.0	any-OSI
+beautifulsoup4	4.15.0	MIT License
+cffi	2.1.1	MIT-0
+charset-normalizer	3.5.3	MIT
+cryptography	51.0.1	Apache-2.0 OR BSD-3-Clause
+ctranslate2	4.9.4	MIT
+et_xmlfile	2.0.0	MIT
+flatbuffers	26.12.11	Apache 2.0
+lxml	6.2.1	BSD-3-Clause
+numpy	2.5.5	BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+onnxruntime	1.32.0	MIT License
+openpyxl	3.1.5	MIT
+packaging	26.4	Apache-2.0 OR BSD-2-Clause
+pdfminer.six	20260107	MIT
+pdfplumber	0.11.11	MIT License
+pillow	13.0.0	MIT-CMU
+pip	25.0.1	MIT
+protobuf	7.37.1	BSD-3-Clause
+pycparser	3.12	BSD-3-Clause
+pypdfium2	5.16.0	BSD-3-Clause, Apache-2.0, dependency licenses
+python-pptx	1.0.2	MIT
+PyYAML	6.0.5	MIT
+sentencepiece	0.2.3	Apache-2.0
+soupsieve	4.1.6	MIT
+typing_extensions	4.16.0	PSF-2.0
+xlrd	2.0.2	BSD
+xlsxwriter	3.3.7	BSD-2-Clause

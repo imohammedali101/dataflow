@@ -1,0 +1,116 @@
+{
+ "label": "new",
+ "seed": 2,
+ "documents": 62,
+ "planted_found": {
+  "version": "4/4",
+  "references": "21/21",
+  "duplicate": "1/1",
+  "joins_table": "1/1",
+  "conflict": "3/3",
+  "translation (named as such)": "3/3"
+ },
+ "named_and_true": {
+  "changed_value": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  },
+  "conflicts_with": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  },
+  "duplicate": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "joins_table": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "references": {
+   "named": 30,
+   "true": 30,
+   "share": 1.0
+  },
+  "shares_codes": {
+   "named": 46,
+   "true": 46,
+   "share": 1.0
+  },
+  "similar": {
+   "named": 95,
+   "true": 89,
+   "share": 0.94
+  },
+  "translation_of": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  },
+  "version_of": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  }
+ },
+ "newer_right": "4/4",
+ "newer_wrong": 0,
+ "related_ms": {
+  "p50": 3.0,
+  "p95": 5.3
+ },
+ "wrong": [
+  [
+   "similar",
+   "equipment list.xlsx",
+   "expenses 2025-01.csv",
+   {
+    "similarity": 0.608
+   }
+  ],
+  [
+   "similar",
+   "equipment list.xlsx",
+   "expenses 2025-06.csv",
+   {
+    "similarity": 0.604
+   }
+  ],
+  [
+   "similar",
+   "equipment list.xlsx",
+   "expenses 2025-12.csv",
+   {
+    "similarity": 0.601
+   }
+  ],
+  [
+   "similar",
+   "survey Rangamati guard post.docx",
+   "safety walk Rangamati.docx",
+   {
+    "similarity": 0.711
+   }
+  ],
+  [
+   "similar",
+   "survey Madaripur water tank.docx",
+   "safety walk Madaripur.docx",
+   {
+    "similarity": 0.695
+   }
+  ],
+  [
+   "similar",
+   "survey Feni loading dock.docx",
+   "safety walk Feni.docx",
+   {
+    "similarity": 0.742
+   }
+  ]
+ ]
+}

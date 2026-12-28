@@ -1,0 +1,29 @@
+all                        {'n': 432, 'first': 0.84, 'in5': 0.949, 'mrr': 0.878}
+cross_language/bn>en       {'n': 40, 'first': 0.675, 'in5': 0.9, 'mrr': 0.745}
+cross_language/en>bn       {'n': 16, 'first': 0.812, 'in5': 0.875, 'mrr': 0.844}
+exact_id/bn                {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+exact_id/en                {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+new_wording/bn>en          {'n': 40, 'first': 0.775, 'in5': 0.875, 'mrr': 0.817}
+new_wording/en             {'n': 40, 'first': 0.9, 'in5': 0.975, 'mrr': 0.933}
+new_wording/en>bn          {'n': 16, 'first': 0.125, 'in5': 0.812, 'mrr': 0.308}
+paraphrase/en              {'n': 40, 'first': 0.55, 'in5': 0.825, 'mrr': 0.65}
+semantic/bn                {'n': 40, 'first': 0.85, 'in5': 1.0, 'mrr': 0.904}
+semantic/en                {'n': 40, 'first': 0.95, 'in5': 1.0, 'mrr': 0.975}
+semantic/mix               {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+table/en                   {'n': 40, 'first': 1.0, 'in5': 1.0, 'mrr': 1.0}
+no answer {'n': 31, 'said_so': 31}
+{'cross_language': {'p50': 465.3, 'p95': 844.9}, 'exact_id': {'p50': 35.0, 'p95': 55.6}, 'new_wording': {'p50': 429.7, 'p95': 788.2}, 'no_answer': {'p50': 210.1, 'p95': 484.9}, 'paraphrase': {'p50': 337.1, 'p95': 492.5}, 'semantic': {'p50': 454.3, 'p95': 821.5}, 'table': {'p50': 30.9, 'p95': 52.2}}
+cross_language bn>en মোংলা এর হিমাগার এর চলার সময়সীমা কত? | record_EQ-1919.pdf | [('record_EQ-1208.pdf', 'হিমাগার নথি EQ-1208\nযশোর কেন্দ্রের হিমাগার EQ-1208 এর চলার স'), ('record_EQ-1732.json', 'হিমাগার নথি EQ-1732\nরংপুর কেন্দ্রের হিমাগার EQ-1732 এর চলার ')]
+cross_language bn>en দিনাজপুর এর ওজন সেতু এর চলার সময়সীমা কত? | record_EQ-1155.md | [('record_EQ-1249_v2.pdf', 'ওজন সেতু নথি EQ-1249 v2\nদিনাজপুর কেন্দ্রের ওজন সেতু EQ-1249 '), ('record_EQ-1381.pdf', 'ওজন সেতু নথি EQ-1381\nদিনাজপুর কেন্দ্রের ওজন সেতু EQ-1381 এর ')]
+cross_language bn>en মোংলা এর হিমাগার এর বীমাকৃত মূল্য কত? | record_EQ-1594.json | [('record_EQ-1495.pdf', 'হিমাগার নথি EQ-1495\nবগুড়া কেন্দ্রের হিমাগার EQ-1495 এর বীমা'), ('record_EQ-1665.pdf', 'Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site ')]
+cross_language bn>en বগুড়া এর হিমাগার এর দৈনিক উৎপাদন কত? | record_EQ-1844.pdf | [('copy_of_record_EQ-1657.pdf', 'হিমাগার নথি EQ-1657\nযশোর কেন্দ্রের হিমাগার EQ-1657 এর দৈনিক '), ('record_EQ-1640.docx', 'হিমাগার নথি EQ-1640\nদিনাজপুর কেন্দ্রের হিমাগার EQ-1640 এর দৈ')]
+cross_language en>bn How much is the daily output for the Jashore cold storage? | record_EQ-1657.pdf | [('record_EQ-1319.json', 'Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the '), ('record_EQ-1705.pdf', 'Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the ')]
+cross_language en>bn How much is the running hours limit for the Jashore cold storage? | record_EQ-1208.pdf | [('record_EQ-1505.docx', 'Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the '), ('record_EQ-1705.pdf', 'Cold Storage record EQ-1705\nThe cold storage EQ-1705 at the ')]
+new_wording bn>en মোংলার হিমাগার কত টাকার বিমা করা আছে? | record_EQ-1594.json | [('record_EQ-1587.md', 'Boiler record EQ-1587\nThe boiler EQ-1587 at the Mongla site '), ('record_EQ-1665.pdf', 'Boiler record EQ-1665\nThe boiler EQ-1665 at the Mongla site ')]
+new_wording bn>en মোংলার হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে? | record_EQ-1919.pdf | [('record_EQ-1132.docx', 'Forklift record EQ-1132\nThe forklift EQ-1132 at the Mongla s'), ('record_EQ-1559.pdf', 'Generator record EQ-1559\nThe generator EQ-1559 at the Mongla')]
+new_wording bn>en যশোরর পানির পাম্প দিনে কতটা উৎপাদন করে? | record_EQ-1597.json | [('record_EQ-1399.pdf', 'পানির পাম্প নথি চ0-1399\nযশোর কেন্দ্রের পানির পাম্প EQ-1399 এ'), ('record_EQ-1082.docx', 'পানির পাম্প নথি EQ-1082\nযশোর কেন্দ্রের পানির পাম্প EQ-1082 এ')]
+new_wording bn>en বগুড়ার হিমাগার দিনে কতটা উৎপাদন করে? | record_EQ-1844.pdf | [('record_EQ-1339.md', 'Forklift record EQ-1339\nThe forklift EQ-1339 at the Bogura s'), ('record_EQ-1180.md', 'Forklift record EQ-1180\nThe forklift EQ-1180 at the Bogura s')]
+new_wording bn>en সিলেটর হিমাগার সর্বোচ্চ কত ঘণ্টা চালানো যাবে? | record_EQ-1504.pdf | [('record_EQ-1223.pptx', 'Boiler record EQ-1223\nThe boiler EQ-1223 at the Sylhet site '), ('record_EQ-1868.pdf', 'Generator record EQ-1868\nThe generator EQ-1868 at the Sylhet')]
+new_wording en In one day, how much does the water pump in Jashore deliver? | record_EQ-1597.json | [('record_EQ-1759.docx', 'Water Pump record EQ-1759\nThe water pump EQ-1759 at the Jash'), ('record_EQ-1331.docx', 'Water Pump record EQ-1331\nThe water pump EQ-1331 at the Jash')]
+new_wording en>bn In one day, how much does the cold storage in Jashore deliver? | record_EQ-1657.pdf | [('record_EQ-1319.json', 'Cold Storage record EQ-1319\nThe cold storage EQ-1319 at the '), ('record_EQ-1505.docx', 'Cold Storage record EQ-1505\nThe cold storage EQ-1505 at the ')]
+new_wording en>bn In one day, how much does the boiler in Mongla deliver? | record_EQ-1855.md | [('record_EQ-1714.pptx', 'Boiler record EQ-1714\nThe boiler EQ-1714 at the Mongla site '), ('record_EQ-1447.pdf', 'Boiler record EQ-1447\nThe boiler EQ-1447 at the Mongla site ')]

@@ -1,0 +1,194 @@
+{
+ "checks": [
+  [
+   "setup",
+   true,
+   null
+  ],
+  [
+   "add a folder",
+   true,
+   null
+  ],
+  [
+   "an overlapping folder is refused",
+   true,
+   null
+  ],
+  [
+   "files found by the watcher",
+   true,
+   "after 3.4 s"
+  ],
+  [
+   "a new user sees nothing",
+   true,
+   null
+  ],
+  [
+   "after the right was given",
+   true,
+   null
+  ],
+  [
+   "search",
+   true,
+   null
+  ],
+  [
+   "Bangla document, English question",
+   true,
+   null
+  ],
+  [
+   "a new file is found without doing anything",
+   true,
+   "after 1.1 s"
+  ],
+  [
+   "a changed file too",
+   true,
+   "after 5.2 s"
+  ],
+  [
+   "connect refuses a name that nobody has",
+   true,
+   null
+  ],
+  [
+   "connect keeps the end date",
+   true,
+   null
+  ],
+  [
+   "connect prints the line for Claude Code",
+   true,
+   null
+  ],
+  [
+   "status",
+   true,
+   null
+  ],
+  [
+   "folders",
+   true,
+   null
+  ],
+  [
+   "a backup into a watched folder is refused",
+   true,
+   null
+  ],
+  [
+   "backup",
+   true,
+   null
+  ],
+  [
+   "before: the plan can be read",
+   true,
+   null
+  ],
+  [
+   "restore",
+   true,
+   null
+  ],
+  [
+   "a restriction made after the copy still holds",
+   true,
+   null
+  ],
+  [
+   "search after restoring",
+   true,
+   null
+  ],
+  [
+   "lost originals come back",
+   true,
+   null
+  ],
+  [
+   "second copy only adds what is new",
+   true,
+   null
+  ],
+  [
+   "a damaged original in the copy, of the same size, is noticed and replaced",
+   true,
+   null
+  ],
+  [
+   "a backup cannot be taken in as documents: \\copies",
+   true,
+   null
+  ],
+  [
+   "a backup cannot be taken in as documents: \\copies\\originals",
+   true,
+   null
+  ],
+  [
+   "a backup cannot be taken in as documents: \\copies\\20261226-062928",
+   true,
+   null
+  ],
+  [
+   "a damaged copy is refused",
+   true,
+   null
+  ],
+  [
+   "doctor",
+   true,
+   null
+  ],
+  [
+   "doctor notices a stopped service",
+   true,
+   null
+  ],
+  [
+   "stop and start",
+   true,
+   null
+  ],
+  [
+   "forget",
+   true,
+   null
+  ],
+  [
+   "documents stay",
+   true,
+   null
+  ],
+  [
+   "update",
+   true,
+   null
+  ],
+  [
+   "answers after the update",
+   true,
+   null
+  ],
+  [
+   "rollback",
+   true,
+   null
+  ],
+  [
+   "answers after going back",
+   true,
+   null
+  ],
+  [
+   "an unknown command is explained",
+   true,
+   null
+  ]
+ ]
+}

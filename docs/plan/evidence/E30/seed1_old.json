@@ -1,0 +1,422 @@
+{
+ "label": "old",
+ "seed": 1,
+ "documents": 62,
+ "planted_found": {
+  "version": "4/4",
+  "references": "21/21",
+  "duplicate": "1/1",
+  "joins_table": "0/1",
+  "conflict": "3/3",
+  "translation (named as such)": "0/3"
+ },
+ "named_and_true": {
+  "changed_value": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  },
+  "conflicts_with": {
+   "named": 93,
+   "true": 3,
+   "share": 0.03
+  },
+  "duplicate": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "near_duplicate": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "references": {
+   "named": 30,
+   "true": 30,
+   "share": 1.0
+  },
+  "shares_codes": {
+   "named": 46,
+   "true": 46,
+   "share": 1.0
+  },
+  "similar": {
+   "named": 99,
+   "true": 91,
+   "share": 0.92
+  },
+  "version_of": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  }
+ },
+ "newer_right": "0/4",
+ "newer_wrong": 0,
+ "related_ms": {
+  "p50": 2.9,
+  "p95": 4.6
+ },
+ "wrong": [
+  [
+   "conflicts_with",
+   "সরবরাহকারীর বিল পরিশোধ.docx",
+   "দাপ্তরিক ভ্রমণ.docx",
+   {
+    "other": "12-2-2,025 তারিখ থেকে কার্যকর ।",
+    "this": "18-2-2,025 তারিখ থেকে কার্যকর ।"
+   }
+  ],
+  [
+   "conflicts_with",
+   "সরবরাহকারীর বিল পরিশোধ.docx",
+   "উচ্চতায় কাজ.docx",
+   {
+    "other": "22-2-2,025 তারিখ থেকে কার্যকর ।",
+    "this": "18-2-2,025 তারিখ থেকে কার্যকর ।"
+   }
+  ],
+  [
+   "conflicts_with",
+   "উচ্চতায় কাজ.docx",
+   "দাপ্তরিক ভ্রমণ.docx",
+   {
+    "other": "12-2-2,025 তারিখ থেকে কার্যকর ।",
+    "this": "22-2-2,025 তারিখ থেকে কার্যকর ।"
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Turag Security CT-2025-274 2025-02-10.md",
+   {
+    "other": "Delivery takes place within 21 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Turag Security CT-2025-274 2025-05-20.md",
+   {
+    "other": "Delivery takes place within 21 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Gorai Instruments CT-2025-961.md",
+   {
+    "other": "Delivery takes place within 30 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "copy of Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "other": "Delivery takes place within 86 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "other": "Delivery takes place within 86 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Kushiyara Roofing CT-2025-714.docx",
+   {
+    "other": "Delivery takes place within 101 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Halda Filters CT-2025-916.docx",
+   {
+    "other": "Delivery takes place within 64 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v1.docx",
+   "Bangshi Logistics CT-2025-667.docx",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Turag Security CT-2025-274 2025-02-10.md",
+   {
+    "other": "Delivery takes place within 21 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Turag Security CT-2025-274 2025-05-20.md",
+   {
+    "other": "Delivery takes place within 21 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Gorai Instruments CT-2025-961.md",
+   {
+    "other": "Delivery takes place within 30 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "copy of Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "other": "Delivery takes place within 86 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "other": "Delivery takes place within 86 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Kushiyara Roofing CT-2025-714.docx",
+   {
+    "other": "Delivery takes place within 101 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Halda Filters CT-2025-916.docx",
+   {
+    "other": "Delivery takes place within 64 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Teesta Packaging CT-2025-661 v2.docx",
+   "Bangshi Logistics CT-2025-667.docx",
+   {
+    "other": "Delivery takes place within 82 days of signature.",
+    "this": "Delivery takes place within 31 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "Turag Security CT-2025-274 2025-02-10.md",
+   {
+    "other": "Delivery takes place within 21 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "Turag Security CT-2025-274 2025-05-20.md",
+   {
+    "other": "Delivery takes place within 21 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "Gorai Instruments CT-2025-961.md",
+   {
+    "other": "Delivery takes place within 30 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "copy of Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "other": "Delivery takes place within 86 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "other": "Delivery takes place within 86 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "Kushiyara Roofing CT-2025-714.docx",
+   {
+    "other": "Delivery takes place within 101 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "Halda Filters CT-2025-916.docx",
+   {
+    "other": "Delivery takes place within 64 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "Bangshi Logistics CT-2025-667.docx",
+   {
+    "other": "For every week of delay 13 percent of the price is deducted.",
+    "this": "For every week of delay 2 percent of the price is deducted."
+   }
+  ],
+  [
+   "similar",
+   "Matamuhuri Cables CT-2025-960 v1.docx",
+   "copy of Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "similarity": 0.909
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   "Turag Security CT-2025-274 2025-02-10.md",
+   {
+    "other": "Delivery takes place within 21 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   "Turag Security CT-2025-274 2025-05-20.md",
+   {
+    "other": "Delivery takes place within 21 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   "Gorai Instruments CT-2025-961.md",
+   {
+    "other": "Delivery takes place within 30 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   "copy of Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "other": "Delivery takes place within 86 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   "Karnaphuli Pumps CT-2025-902.docx",
+   {
+    "other": "Delivery takes place within 86 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   "Kushiyara Roofing CT-2025-714.docx",
+   {
+    "other": "Delivery takes place within 101 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   "Halda Filters CT-2025-916.docx",
+   {
+    "other": "Delivery takes place within 64 days of signature.",
+    "this": "Delivery takes place within 82 days of signature."
+   }
+  ],
+  [
+   "conflicts_with",
+   "Matamuhuri Cables CT-2025-960 v2.docx",
+   "Bangshi Logistics CT-2025-667.docx",
+   {
+    "other": "For every week of delay 13 percent of the price is deducted.",
+    "this": "For every week of delay 2 percent of the price is deducted."
+   }
+  ]
+ ]
+}

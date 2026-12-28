@@ -1,0 +1,110 @@
+{
+ "label": "final",
+ "seed": 6,
+ "documents": 62,
+ "planted_found": {
+  "version": "4/4",
+  "references": "21/21",
+  "duplicate": "1/1",
+  "joins_table": "1/1",
+  "conflict": "3/3",
+  "translation (named as such)": "3/3"
+ },
+ "named_and_true": {
+  "changed_value": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  },
+  "conflicts_with": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  },
+  "duplicate": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "joins_table": {
+   "named": 1,
+   "true": 1,
+   "share": 1.0
+  },
+  "references": {
+   "named": 27,
+   "true": 27,
+   "share": 1.0
+  },
+  "shares_codes": {
+   "named": 46,
+   "true": 46,
+   "share": 1.0
+  },
+  "similar": {
+   "named": 68,
+   "true": 65,
+   "share": 0.96
+  },
+  "translation_of": {
+   "named": 3,
+   "true": 3,
+   "share": 1.0
+  },
+  "version_of": {
+   "named": 4,
+   "true": 4,
+   "share": 1.0
+  }
+ },
+ "newer_right": "4/4",
+ "newer_wrong": 0,
+ "related_ms": {
+  "p50": 4.3,
+  "p95": 6.8
+ },
+ "wrong": [
+  [
+   "similar",
+   "survey Pabna guard post.docx",
+   "safety walk Pabna.docx",
+   {
+    "similarity": 0.713,
+    "words_in_common": [
+     "guard",
+     "post",
+     "has",
+     "was"
+    ]
+   }
+  ],
+  [
+   "similar",
+   "survey Satkhira water tank.docx",
+   "safety walk Satkhira.docx",
+   {
+    "similarity": 0.755,
+    "words_in_common": [
+     "sensor",
+     "tank",
+     "water",
+     "has"
+    ]
+   }
+  ],
+  [
+   "similar",
+   "survey Feni loading dock.docx",
+   "safety walk Feni.docx",
+   {
+    "similarity": 0.743,
+    "words_in_common": [
+     "অংশ",
+     "আছে",
+     "ওঠানো",
+     "কারখানা"
+    ]
+   }
+  ]
+ ]
+}

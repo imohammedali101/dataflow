@@ -1,0 +1,58 @@
+[
+  {"id": "claude-code", "name": "Claude Code", "models": "Claude", "cloud": true,
+   "steps": [
+     {"text": "Open PowerShell and paste this line. It finds Claude Code, also the one inside VS Code.", "code": "$c=(Get-Command claude -ErrorAction SilentlyContinue).Source; if(-not $c){$c=(Get-ChildItem \"$env:USERPROFILE\\.vscode\\extensions\\anthropic.claude-code-*\\resources\\native-binary\\claude.exe\" | Sort-Object LastWriteTime | Select-Object -Last 1).FullName}; & $c mcp remove --scope user knowledge 2>$null; & $c mcp add --scope user --transport http knowledge {url} --header \"Authorization: Bearer {token}\""},
+     {"text": "Start a new Claude Code conversation and ask: what is in my library?"}
+   ]},
+  {"id": "codex", "name": "Codex", "models": "GPT", "cloud": true,
+   "steps": [
+     {"text": "Open the file %USERPROFILE%\\.codex\\config.toml and add these lines at the end. If it already has a [mcp_servers.knowledge] part, replace that part.", "code": "[mcp_servers.knowledge]\nurl = \"{url}\"\nhttp_headers = { Authorization = \"Bearer {token}\" }"},
+     {"text": "Restart Codex and ask: what is in my library?"}
+   ]},
+  {"id": "copilot", "name": "VS Code Copilot", "models": "GPT, Claude and others", "cloud": true,
+   "steps": [
+     {"text": "In VS Code, press Ctrl+Shift+P, run \"MCP: Open User Configuration\", and paste this. If the file already lists servers, add only the knowledge entry to the list.", "code": "{\n  \"servers\": {\n    \"knowledge\": {\n      \"type\": \"http\",\n      \"url\": \"{url}\",\n      \"headers\": { \"Authorization\": \"Bearer {token}\" }\n    }\n  }\n}"},
+     {"text": "In Copilot Chat, choose Agent and ask: what is in my library?"}
+   ]},
+  {"id": "cursor", "name": "Cursor", "models": "GPT, Claude and others", "cloud": true,
+   "steps": [
+     {"text": "Open %USERPROFILE%\\.cursor\\mcp.json and paste this. If the file already has mcpServers, add only the knowledge entry to it.", "code": "{\n  \"mcpServers\": {\n    \"knowledge\": {\n      \"url\": \"{url}\",\n      \"headers\": { \"Authorization\": \"Bearer {token}\" }\n    }\n  }\n}"},
+     {"text": "Restart Cursor and ask: what is in my library?"}
+   ]},
+  {"id": "gemini", "name": "Gemini CLI", "models": "Gemini", "cloud": true,
+   "steps": [
+     {"text": "Open %USERPROFILE%\\.gemini\\settings.json and paste this. If the file already has mcpServers, add only the knowledge entry to it.", "code": "{\n  \"mcpServers\": {\n    \"knowledge\": {\n      \"httpUrl\": \"{url}\",\n      \"headers\": { \"Authorization\": \"Bearer {token}\" }\n    }\n  }\n}"},
+     {"text": "Start Gemini and ask: what is in my library?"}
+   ]},
+  {"id": "cline", "name": "Cline", "models": "Your choice, also DeepSeek", "cloud": true,
+   "steps": [
+     {"text": "In Cline, open MCP Servers, choose Configure, and paste this. For DeepSeek, pick DeepSeek as Cline's model provider and enter your DeepSeek key there.", "code": "{\n  \"mcpServers\": {\n    \"knowledge\": {\n      \"type\": \"streamableHttp\",\n      \"url\": \"{url}\",\n      \"headers\": { \"Authorization\": \"Bearer {token}\" }\n    }\n  }\n}"},
+     {"text": "Start a new task and ask: what is in my library?"}
+   ]},
+  {"id": "roo", "name": "Roo Code", "models": "Your choice, also DeepSeek", "cloud": true,
+   "steps": [
+     {"text": "In Roo Code, open MCP settings, choose to edit the settings file, and paste this.", "code": "{\n  \"mcpServers\": {\n    \"knowledge\": {\n      \"type\": \"streamable-http\",\n      \"url\": \"{url}\",\n      \"headers\": { \"Authorization\": \"Bearer {token}\" }\n    }\n  }\n}"},
+     {"text": "Start a new task and ask: what is in my library?"}
+   ]},
+  {"id": "opencode", "name": "OpenCode", "models": "Your choice, also DeepSeek", "cloud": true,
+   "steps": [
+     {"text": "Open your opencode.jsonc settings file and add this.", "code": "{\n  \"mcp\": {\n    \"knowledge\": {\n      \"type\": \"remote\",\n      \"url\": \"{url}\",\n      \"oauth\": false,\n      \"headers\": { \"Authorization\": \"Bearer {token}\" }\n    }\n  }\n}"},
+     {"text": "Restart OpenCode and ask: what is in my library?"}
+   ]},
+  {"id": "lmstudio", "name": "LM Studio", "models": "Models on this laptop", "cloud": false,
+   "steps": [
+     {"text": "In LM Studio, open the Program tab, choose Edit mcp.json, and paste this.", "code": "{\n  \"mcpServers\": {\n    \"knowledge\": {\n      \"url\": \"{url}\",\n      \"headers\": { \"Authorization\": \"Bearer {token}\" }\n    }\n  }\n}"},
+     {"text": "Load a model that can use tools and ask: what is in my library?"}
+   ]},
+  {"id": "claude-desktop", "name": "Claude Desktop", "models": "Claude", "cloud": true,
+   "steps": [
+     {"text": "Install Node.js if you do not have it. Claude Desktop needs a small bridge program that runs on it."},
+     {"text": "In Claude Desktop, open Settings, Developer, Edit Config, and paste this. If the file already has mcpServers, add only the knowledge entry to it.", "code": "{\n  \"mcpServers\": {\n    \"knowledge\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"mcp-remote\", \"{url}\", \"--allow-http\", \"--header\", \"Authorization:${AUTH_HEADER}\"],\n      \"env\": { \"AUTH_HEADER\": \"Bearer {token}\" }\n    }\n  }\n}"},
+     {"text": "Quit Claude Desktop fully, open it again and ask: what is in my library?"}
+   ]},
+  {"id": "other", "name": "Another MCP program", "models": "Any", "cloud": true,
+   "steps": [
+     {"text": "Choose the connection type HTTP (also called Streamable HTTP) and give it this address.", "code": "{url}"},
+     {"text": "Add this header.", "code": "Authorization: Bearer {token}"}
+   ]}
+]

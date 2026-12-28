@@ -1,0 +1,5 @@
+{"passages": 1475, "places": 7473, "correct": 7473, "by_format": {"csv/native": {"passages": 127, "places": 828, "correct": 828}, "docx/native": {"passages": 195, "places": 1428, "correct": 1428}, "html/native": {"passages": 59, "places": 409, "correct": 409}, "json/native": {"passages": 73, "places": 706, "correct": 706}, "md/native": {"passages": 43, "places": 308, "correct": 308}, "pdf/native": {"passages": 231, "places": 1624, "correct": 1624}, "pdf/ocr": {"passages": 30, "places": 193, "correct": 193}, "png/ocr": {"passages": 7, "places": 26, "correct": 26}, "pptx/native": {"passages": 113, "places": 404, "correct": 404}, "txt/native": {"passages": 400, "places": 400, "correct": 400}, "xlsx/chart_xml": {"passages": 7, "places": 9, "correct": 9}, "xlsx/native": {"passages": 190, "places": 1138, "correct": 1138}}, "ocr_similarity_min": 0.904}
+found after 0.2 s
+new version found after 0.0 s
+{'old_text_kept': True, 'marked_not_current': True, 'search_returns_only_new': True, 'versions': [1, 2], 'old_citation_dies_when_restricted': True}
+pass True

@@ -1,0 +1,73 @@
+# The whole system. Only the gateway has a port, and only on this computer. Programs that touch documents have no network at all.
+name: ${KG_PROJECT:-kg}
+x-safe: &safe
+  restart: unless-stopped
+  read_only: true
+  user: "65532:65532"
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  init: true
+  stop_grace_period: 15s
+  logging: {driver: local, options: {max-size: 5m, max-file: "3"}}
+x-core: &core
+  <<: *safe
+  image: kg-core:${KG_TAG:-dev}
+  network_mode: none
+services:
+  gateway:
+    <<: *safe
+    image: kg-gateway:${KG_TAG:-dev}
+    init: false
+    ports: ["127.0.0.1:${KG_PORT:-8800}:8800"]
+    networks: [inside, door]
+    environment: {KG_BRAIN: "http://brain:9000", GOMEMLIMIT: 900MiB, SQLITE_TMPDIR: /data, TEST_PAUSE: "${TEST_PAUSE:-0s}", KG_RATE: "${KG_RATE:-20}", KG_HOSTS: "${KG_HOSTS:-}"}
+    volumes: ["data:/data", "${KG_BACKUPS:-backups}:/backups"]
+    cpu_shares: 2048
+    mem_limit: ${KG_GATEWAY_MEM:-1200m}
+    pids_limit: 200
+    healthcheck: {test: ["CMD", "/kg", "healthy"], interval: 20s, timeout: 10s, retries: 3, start_period: 120s}
+  brain:
+    <<: *safe
+    image: kg-core:${KG_TAG:-dev}
+    command: python brain.py
+    networks: [inside]
+    volumes: ["models:/models:ro"]
+    environment: {BRAIN_THREADS: "${BRAIN_THREADS:-1}", BRAIN_INTER: "${BRAIN_INTER:-3}"}
+    tmpfs: [/tmp]
+    cpu_shares: 2048
+    mem_limit: 1400m
+    pids_limit: 100
+  reader:
+    <<: *core
+    command: python reader.py
+    volumes: ["originals:/originals:ro", "run:/run/kg", "models:/models:ro"]
+    tmpfs: ["/tmp:size=600m"]
+    cpu_shares: 128
+    mem_limit: 1800m
+    pids_limit: 60
+  importer:
+    <<: *core
+    command: python importer.py
+    environment: {READERS: "${READERS:-3}", ORIGINALS: /originals, TRACE_SCANS: "${TRACE_SCANS:-}", REPAIR_EVERY: "${REPAIR_EVERY:-3600}", YIELD: "${YIELD:-1}"}
+    volumes: ["data:/data", "originals:/originals", "run:/run/kg"]
+    tmpfs: [/tmp]
+    cpu_shares: 256
+    mem_limit: 1100m
+    depends_on: [reader]
+  vectors:
+    <<: *core
+    command: python vectors.py
+    environment: {ORIGINALS: /originals, VECTOR_WORKERS: "${VECTOR_WORKERS:-3}", TRACE_SCANS: "${TRACE_SCANS:-}", REPAIR_EVERY: "${REPAIR_EVERY:-3600}", YIELD: "${YIELD:-1}"}
+    volumes: ["data:/data", "models:/models:ro"]
+    tmpfs: [/tmp]
+    cpu_shares: 64
+    mem_limit: 900m
+networks:
+  inside: {internal: true}
+  door: {driver_opts: {com.docker.network.bridge.enable_ip_masquerade: "false"}} # a way in from this computer, but no way out to the internet
+volumes:
+  data:
+  originals:
+  run:
+  backups:
+  models: {external: true, name: "${KG_MODELS:-kg_models}"}

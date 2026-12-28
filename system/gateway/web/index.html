@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Library</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="side">
+  <a class="brand" href="#home"><span class="logo" aria-hidden="true"></span>Library</a>
+  <button id="find" class="findbtn" type="button"><span>Search</span><kbd>Ctrl K</kbd></button>
+  <nav id="nav" aria-label="Sections"></nav>
+  <div class="foot">
+    <span id="health" class="health" role="status"></span>
+    <button id="stop" class="btn" type="button" hidden></button>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="layer"></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

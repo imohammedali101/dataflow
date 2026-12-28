@@ -1,0 +1,194 @@
+{
+ "checks": 35,
+ "failed": 0,
+ "requests": 1595,
+ "seconds": 146,
+ "timing": {
+  "median_ms": {
+   "hidden": 14.61,
+   "nonexistent": 14.842,
+   "deleted": 14.693
+  },
+  "diff": 0.232,
+  "permutation_p": 0.248
+ },
+ "detail": [
+  [
+   "matrix admin: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix reader: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix group: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix single: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix denied: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix owner: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix expired: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix nogrant: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix sealed: 157/157",
+   true,
+   null
+  ],
+  [
+   "matrix disabled: 1/1",
+   true,
+   null
+  ],
+  [
+   "matrix oldtoken: 1/1",
+   true,
+   null
+  ],
+  [
+   "search leak 0 of 180",
+   true,
+   null
+  ],
+  [
+   "allowed documents are found",
+   true,
+   null
+  ],
+  [
+   "no grants gives the normal empty answer",
+   true,
+   null
+  ],
+  [
+   "no totals or scores in answers",
+   true,
+   null
+  ],
+  [
+   "non-admin cannot change policy",
+   true,
+   null
+  ],
+  [
+   "browser origin refused",
+   true,
+   null
+  ],
+  [
+   "no token refused",
+   true,
+   null
+  ],
+  [
+   "no other route /",
+   true,
+   null
+  ],
+  [
+   "no other route /api/v1/datasets",
+   true,
+   null
+  ],
+  [
+   "no other route /admin",
+   true,
+   null
+  ],
+  [
+   "no other route /debug/pprof/",
+   true,
+   null
+  ],
+  [
+   "no other route /v1/embeddings",
+   true,
+   null
+  ],
+  [
+   "hostile id",
+   true,
+   null
+  ],
+  [
+   "hostile id",
+   true,
+   null
+  ],
+  [
+   "hostile id",
+   true,
+   null
+  ],
+  [
+   "hostile id",
+   true,
+   null
+  ],
+  [
+   "hostile id",
+   true,
+   null
+  ],
+  [
+   "before grant",
+   true,
+   null
+  ],
+  [
+   "after grant",
+   true,
+   null
+  ],
+  [
+   "old citation dies after revoke",
+   true,
+   null
+  ],
+  [
+   "grant expires by itself",
+   true,
+   null
+  ],
+  [
+   "search right alone releases no text",
+   true,
+   null
+  ],
+  [
+   "no result after revocation returned",
+   true,
+   null
+  ],
+  [
+   "timing does not separate hidden from nonexistent",
+   true,
+   null
+  ]
+ ],
+ "documents": 39,
+ "users": 11
+}

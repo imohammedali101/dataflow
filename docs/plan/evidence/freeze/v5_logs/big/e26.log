@@ -1,0 +1,19 @@
+ok   the right token opens  1s
+ok   385 changed, shortened and random tokens are refused [401] 11s
+ok   every refusal is the same  11s
+ok   no token, or two that differ 401 11s
+ok   a token in the address or in a cookie does not count  11s
+ok   a replaced token is dead at once 401 11s
+ok   4040 changed and random citations open nothing 0 23s
+ok   real citations in the hands of somebody without rights open nothing 0 28s
+ok   odd citations ["{'evidence': {'document': 'ghmtf3c7zgxfmgyqu7zjkpm7im', 'evi"] 28s
+ok   27 broken and huge requests: no crash [400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 400, 413] 29s
+ok   other methods and addresses, answered with [307, 404, 405]: nothing of the library in them  30s
+ok   web pages are refused [403, 403, 403, 403, 403] 30s
+ok   a foreign host name is refused (DNS rebinding) [421, 421, 421, 421] 30s
+ok   60 connections that never finish their request hinder nobody 3.6 30s
+ok   time says nothing: opening a citation 3000 each, hidden 2.346 ms, invented 2.337 ms, p=0.448 49s
+ok   time says nothing: naming a document 3000 each, hidden 1.964 ms, invented 1.964 ms, p=0.999 66s
+ok   time says nothing: searching a code 1500 each, hidden 7.277 ms, invented 7.193 ms, p=0.223 95s
+ok   the system is well afterwards  96s
+50.08MiB / 1.172GiB failed: 0 of 18

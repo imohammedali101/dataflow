@@ -1,0 +1,16 @@
+{
+ "documents": 1000,
+ "ms_p50": 155,
+ "ms_p95": 226,
+ "ms_first_100": 162,
+ "ms_last_100": 166,
+ "links": {
+  "similar": 9689,
+  "references": 212,
+  "near_duplicate": 153,
+  "duplicate": 18,
+  "shares_codes": 41,
+  "changed_value": 27,
+  "version_of": 27
+ }
+}

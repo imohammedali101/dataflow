@@ -1,0 +1,11 @@
+ok   right values are supported 76/76
+ok   one changed digit is always noticed 76/76
+ok   true quotations pass 76/76
+ok   changed quotations fail 76/76
+[]
+ok   the picture itself is returned 
+ok   and only when asked for 
+ok   no picture of a restricted document 
+ok   older and newer versions are named together 27/27
+ok   changed values are shown with both numbers 11/12
+failed 0 of 9

@@ -1,0 +1,7 @@
+"""Links all active documents of a collection again from the stored text (no files are read, nothing is embedded). args: collection OUT"""
+import sys,json,time; sys.path.insert(0,'/work/prototype/extractor'); sys.path.insert(0,'/work/prototype/tests'); import numpy as np,linker,importer
+c=importer.db(); k=c.cursor(); k.execute('SELECT d.id,d.title,d.active_version FROM docs d WHERE d.collection=%s AND NOT d.deleted AND d.active_version IS NOT NULL ORDER BY d.id',(int(sys.argv[1]),)); D=k.fetchall(); c.commit(); ms=[]
+for did,ti,v in D:
+    k.execute('SELECT kind,txt,unit FROM spans WHERE version=%s ORDER BY i',(v,)); sp=[dict(k=r[0],t=r[1],u=r[2]) for r in k.fetchall()]; k.execute('SELECT t,cols,data FROM tabs WHERE version=%s',(v,)); tb=[dict(id=r[0],columns=json.loads(r[1]),rows=json.loads(r[2])) for r in k.fetchall()]; k.execute('SELECT vec FROM sig WHERE version=%s',(v,)); r=k.fetchone(); vec=np.frombuffer(r[0],dtype='<f4') if r and r[0] else None
+    t=time.time(); linker.link(k,did,v,linker.features(ti,dict(tables=tb),sp),vec); c.commit(); ms.append((time.time()-t)*1000)
+s=sorted(ms); k.execute('SELECT type,COUNT(*) FROM links GROUP BY type'); o=dict(documents=len(D),ms_p50=round(s[len(s)//2]),ms_p95=round(s[int(len(s)*.95)]),ms_first_100=round(sum(ms[:100])/100),ms_last_100=round(sum(ms[-100:])/100),links=dict(k.fetchall())); json.dump(o,open(sys.argv[2],'w'),indent=1); print(o)
